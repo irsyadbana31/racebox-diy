@@ -1,8 +1,8 @@
 # Laporan Audit BOM v2 & Rekonsiliasi Skematik v3 — RaceBox DIY Compact
 
 **Tanggal:** 2026-12-22  
-**File BOM:** [racebox-diy-bom-v2.csv](file:///data/user/0/id.vern.antigravity.turbo/files/home/repos/racebox-diy/hardware/bom/racebox-diy-bom-v2.csv)  
-**File Skematik PDF (6 Sheet A3):** [racebox-diy-schematic-v3.pdf](file:///data/user/0/id.vern.antigravity.turbo/files/home/repos/racebox-diy/hardware/output/v3/racebox-diy-schematic-v3.pdf)  
+**File BOM:** [racebox-diy-bom-v2.csv](racebox-diy-bom-v2.csv)  
+**File Skematik PDF (6 Sheet A3):** [racebox-diy-schematic-v3.pdf](../output/v3/racebox-diy-schematic-v3.pdf)  
 **Status Live Stock JLCPCB (`auditBomAndStock`, `strictLiveStock: true`, `minStock: 10`):** **`0 error, 0 warning`**
 
 ---
