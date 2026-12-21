@@ -75,3 +75,23 @@ Kumpulan potongan (*crop*) rapi **17 diagram resmi** dari datasheet JLCPCB + **u
 ### 4.4 `MLT-5020` (`C94598`) — Recommended Driving Circuit (p.2)
 *(Catatan: datasheet menampilkan blok driver 4-pin ilustratif; pada RaceBox DIY v3 dikendarai oleh `Q4 AO3400A` + `R33 1k` + dioda flyback wajib `D6 1N4148WS`.)*
 ![MLT-5020 Buzzer Drive Circuit](17_MLT-5020_Buzzer_Drive_Circuit.png)
+
+---
+
+## 5. Display Module `MSP3520` (3.5" SPI `ILI9488` + `XPT2046`, Manual / Non-PCBA)
+
+Sumber resmi LCDWiki: [`MSP3520_Schematic.pdf`](../pdf/MSP3520_Schematic.pdf) · [`MSP3520_Size.pdf`](../pdf/MSP3520_Size.pdf) · [`MSP3520_User_Manual_EN.pdf`](../pdf/MSP3520_User_Manual_EN.pdf) · [ILI9488 Datasheet (`10.8 MB`, eksternal)](https://www.lcdwiki.com/res/MSP3520/ILI9488%20Data%20Sheet.pdf).
+
+### 5.1 `MSP3520` Module Schematic (Full)
+- **Terverifikasi 100% sesuai Skematik v3:**
+  - `J1` (**`0R`**) **wajib OPEN** saat `VCC = 5V_LCD` (`U1 XC6206` menurunkan ke `3.3V`).
+  - `LED` (Pin 8) masuk ke **`R6 1K` → `Q1 S8050` NPN** (*`TFT_BL 高电平使能` / active-HIGH enable*).
+  - `TP_IRQ` (Pin 14) sudah memiliki **`R4 10K`** pull-up internal ke `VCC3.3`.
+  - Seluruh urutan pin **`J2` (14-pin)** cocok 14/14 dengan Skematik v3 Sheet 5.
+![MSP3520 Module Schematic](18_MSP3520_Module_Schematic.png)
+
+### 5.2 `MSP3520` Mechanical Outline & Mounting Holes (`V1.0`, 2024-04-17)
+- **PCB:** `98.00 × 56.34 mm` · **4× Mounting Holes:** `Ø3.20 mm` (`Ø4.70 mm` keepout), jarak `92.00 × 49.50 mm` (inset `3.00 mm` × `3.42 mm`).
+- **Header 14-pin:** span pusat-ke-pusat `13 × 2.54 = 33.02 mm`, offset `11.66 mm` dari tepi, inset `2.00 mm` dari ujung PCB.
+- **Tebal:** `5.80 mm` tanpa header / `14.18 mm` termasuk header.
+![MSP3520 Outline Dimensions](19_MSP3520_Outline_Dimensions.png)

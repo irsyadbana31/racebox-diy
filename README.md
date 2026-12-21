@@ -27,7 +27,7 @@ Standalone GPS lap timer, drag meter, and racing-line telemetry logger for motor
   - [`hardware/output/v3/erc-verification-report-v3.txt`](hardware/output/v3/erc-verification-report-v3.txt)
 - **Datasheets (54/57 BOM v2 lines, 36 unique PDFs straight from JLCPCB) + Typical Circuits:**
   - [`hardware/datasheets/README.md`](hardware/datasheets/README.md) (`48.09 MB`, indexed by designator, LCSC code, and source)
-  - [`hardware/datasheets/typical-circuits/README.md`](hardware/datasheets/typical-circuits/README.md) (17 cropped diagrams: GPS antenna circuits, CPWG 50 Ω, ESP32-S3, ICM-42688-P, BQ25601, MAX17048, TPS63020, LP5907, TPS61023, DW01A, USBLC6, SK6812, TF-01A, MLT-5020 + [`PDF booklet`](hardware/datasheets/typical-circuits/typical-circuits-reference.pdf))
+  - [`hardware/datasheets/typical-circuits/README.md`](hardware/datasheets/typical-circuits/README.md) (19 cropped diagrams: GPS antenna circuits, CPWG 50 Ω, ESP32-S3, ICM-42688-P, BQ25601, MAX17048, TPS63020, LP5907, TPS61023, DW01A, USBLC6, SK6812, TF-01A, MLT-5020, **MSP3520 schematic & dimensions** + [`PDF booklet`](hardware/datasheets/typical-circuits/typical-circuits-reference.pdf))
 - **PCB Stackup & 50 Ω CPWG Spec:**
   - [`hardware/pcb/l-shape-outline-and-cpwg-50ohm-spec.md`](hardware/pcb/l-shape-outline-and-cpwg-50ohm-spec.md)
 - **Design Specs & Implementation Plans:**

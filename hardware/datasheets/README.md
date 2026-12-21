@@ -78,4 +78,8 @@ Indeks datasheet untuk **57 baris unik BOM v2** (`115` komponen SMD) yang diambi
 ## Part Manual / Non-PCBA (Tidak di BOM SMD)
 
 - **`J_BAT`:** Klip baterai `21700` *unprotected flat-top* (terpasang pada casing 3D, kabel silikon `20 AWG`).
-- **`J_LCD`:** Modul layar `MSP3520` 3.5" SPI (`ILI9488` + `XPT2046`, jumper `J1` dibiarkan **OPEN** saat disuplai `5V_LCD`).
+- **`J_LCD`:** Modul layar `MSP3520` 3.5" SPI (`ILI9488` + `XPT2046`, jumper `J1` dibiarkan **OPEN** saat disuplai `5V_LCD`):
+  - Skematik resmi: [`pdf/MSP3520_Schematic.pdf`](pdf/MSP3520_Schematic.pdf) (`36 KB`) · gambar [`typical-circuits/18_MSP3520_Module_Schematic.png`](typical-circuits/18_MSP3520_Module_Schematic.png)
+  - Dimensi & lubang baut M3: [`pdf/MSP3520_Size.pdf`](pdf/MSP3520_Size.pdf) (`285 KB`) · gambar [`typical-circuits/19_MSP3520_Outline_Dimensions.png`](typical-circuits/19_MSP3520_Outline_Dimensions.png)
+  - User manual (EN): [`pdf/MSP3520_User_Manual_EN.pdf`](pdf/MSP3520_User_Manual_EN.pdf) (`967 KB`)
+  - Driver IC `ILI9488` datasheet (`10.8 MB`, tautan eksternal agar repo ringan): [LCDWiki `ILI9488 Data Sheet.pdf`](https://www.lcdwiki.com/res/MSP3520/ILI9488%20Data%20Sheet.pdf)

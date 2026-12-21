@@ -84,3 +84,13 @@
 #line(length: 100%, stroke: 0.6pt + rgb("#cbd5e1"))
 #v(6pt)
 #align(center + horizon)[#image("17_MLT-5020_Buzzer_Drive_Circuit.png", width: 100%, height: 85%, fit: "contain")]
+#pagebreak()
+#block(below: 6pt)[#text(weight: "bold", size: 13pt, fill: rgb("#1e3a8a"))[5.1 MSP3520 3.5" SPI TFT — Official Module Schematic (LCDWiki)]]
+#line(length: 100%, stroke: 0.6pt + rgb("#cbd5e1"))
+#v(6pt)
+#align(center + horizon)[#image("18_MSP3520_Module_Schematic.png", width: 100%, height: 85%, fit: "contain")]
+#pagebreak()
+#block(below: 6pt)[#text(weight: "bold", size: 13pt, fill: rgb("#1e3a8a"))[5.2 MSP3520 — Mechanical Outline & Mounting Holes (98.00 × 56.34 mm)]]
+#line(length: 100%, stroke: 0.6pt + rgb("#cbd5e1"))
+#v(6pt)
+#align(center + horizon)[#image("19_MSP3520_Outline_Dimensions.png", width: 100%, height: 85%, fit: "contain")]

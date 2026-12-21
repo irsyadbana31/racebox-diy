@@ -22,8 +22,9 @@ Titik asal `(0, 0)` berada di **sudut kiri-bawah** PCB (tampak atas / Top Layer)
 
 - **Luas *bounding box*:** `98,0 × 56,0 mm` (di bawah batas promo JLCPCB `100 × 100 mm`).
 - **Rongga Baterai `21700` (*cutout*):** `79,0 × 23,5 mm` (menampung sel `21700` *unprotected flat-top* `Ø21,2 × 70,5 mm` tidur horizontal + klip pegas daun *case-mounted*).
-- **Zona Bebas Header 14-Pin `MSP3520`:** Deretan 14-pin pitch `2,54 mm` sepanjang **`35,56 mm`** di sepanjang sisi kiri (`X ≈ 2,5–7,5 mm`, memanjang dari kaki samping masuk ke sisi kiri dek atas). Seluruh komponen SMD `ESP32-S3` dan `USB-C` ditempatkan di sebelah kanan zona ini.
-- **Lubang Baut M3 (3 titik):** Mengikuti 3 sudut modul layar `MSP3520` (kiri-atas, kanan-atas, kiri-bawah). **Wajib ukur ulang dengan jangka sorong (*caliper*) pada modul fisik `MSP3520` sebelum ekspor Gerber final.**
+- **Zona Bebas Header 14-Pin `MSP3520` (terverifikasi `MSP3520_Size.pdf` V1.0):** Span pusat-ke-pusat Pin 1–14 = **`33,02 mm`** (`13 × 2,54 mm`; margin badan konektor `~35,6 mm`), offset **`11,66 mm`** dari tepi, inset **`2,00 mm`** dari ujung pendek PCB (`98,00 × 56,34 mm`). Seluruh komponen SMD `ESP32-S3` dan `USB-C` ditempatkan di luar zona ini.
+- **Lubang Baut M3 (terverifikasi `MSP3520_Size.pdf` V1.0):** **`4× Ø3,20 mm`** (ring *keepout* `Ø4,70 mm`), pola **`92,00 × 49,50 mm`** (inset **`3,00 mm`** dari ujung kiri/kanan dan **`3,42 mm`** dari tepi atas/bawah; sesuaikan 3 lubang yang masuk di bentuk-L). Tetap cek cepat kecocokan unit fisik saat modul tiba (`toleransi umum ±0,2 mm`).
+- **Tebal Modul `MSP3520`:** `5,80 mm` tanpa header / `14,18 mm` termasuk header `1×14P`.
 
 ---
 
