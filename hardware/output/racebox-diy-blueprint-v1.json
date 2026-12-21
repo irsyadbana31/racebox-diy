@@ -409,13 +409,13 @@
             {
               "number": "1",
               "name": "VBUS_IN",
-              "side": "left",
+              "side": "top",
               "electricalType": "power_in"
             },
             {
               "number": "13",
               "name": "BAT",
-              "side": "left",
+              "side": "top",
               "electricalType": "power_in"
             },
             {
@@ -457,7 +457,7 @@
             {
               "number": "24",
               "name": "REGN",
-              "side": "top",
+              "side": "right",
               "electricalType": "power_out"
             },
             {
@@ -530,7 +530,7 @@
             {
               "number": "3",
               "name": "VDD",
-              "side": "top",
+              "side": "right",
               "electricalType": "power_in"
             },
             {
@@ -564,7 +564,7 @@
             {
               "number": "10",
               "name": "VIN",
-              "side": "left",
+              "side": "top",
               "electricalType": "power_in"
             },
             {
@@ -594,7 +594,7 @@
             {
               "number": "6",
               "name": "FB",
-              "side": "right",
+              "side": "left",
               "electricalType": "input"
             },
             {
@@ -704,7 +704,7 @@
             {
               "number": "1",
               "name": "VIN",
-              "side": "left",
+              "side": "top",
               "electricalType": "power_in"
             },
             {
@@ -738,7 +738,7 @@
             {
               "number": "1",
               "name": "VIN",
-              "side": "left",
+              "side": "top",
               "electricalType": "power_in"
             },
             {
@@ -762,7 +762,7 @@
             {
               "number": "5",
               "name": "FB",
-              "side": "right",
+              "side": "left",
               "electricalType": "input"
             },
             {
@@ -1474,7 +1474,7 @@
             {
               "number": "22",
               "name": "V_BCKP",
-              "side": "top",
+              "side": "right",
               "electricalType": "power_in"
             },
             {
@@ -1843,7 +1843,7 @@
             {
               "number": "1",
               "name": "SPI_MISO",
-              "side": "left",
+              "side": "right",
               "electricalType": "bidirectional"
             },
             {
@@ -2000,31 +2000,31 @@
             {
               "number": "10",
               "name": "T_CLK",
-              "side": "left",
+              "side": "right",
               "electricalType": "input"
             },
             {
               "number": "11",
               "name": "T_CS",
-              "side": "left",
+              "side": "right",
               "electricalType": "input"
             },
             {
               "number": "12",
               "name": "T_DIN",
-              "side": "left",
+              "side": "right",
               "electricalType": "input"
             },
             {
               "number": "13",
               "name": "T_DO",
-              "side": "left",
+              "side": "right",
               "electricalType": "bidirectional"
             },
             {
               "number": "14",
               "name": "T_IRQ",
-              "side": "left",
+              "side": "right",
               "electricalType": "output"
             }
           ],

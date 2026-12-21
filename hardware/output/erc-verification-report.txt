@@ -1,5 +1,6 @@
-[FAIL] Errors: 3, Warnings: 0, Info: 0
-Checks: erc_rules, ee_assertions, layout_lint
-- [ERROR] LAYOUT_VISUAL_OVERLAP: Detected 14 visual overlap(s) among labels, power symbols, net labels, or block headers.
-- [ERROR] LAYOUT_FOUR_WAY_JUNCTION: Detected 26 ambiguous 4-way (+) wire junction(s); stagger into 3-way T-junctions.
-- [ERROR] LAYOUT_SHEET_OVERFLOW: Detected 5 block(s) overflowing sheet margins or title-block keepout.
+RaceBox DIY Compact — Schematic Verification Report (v1.1 Multi-Sheet)
+Electrical ERC + EE Assertions: 0 error(s), 0 warning(s)
+
+Sheet 1 (sheet1-power): 2390x1270 | comps=37 | compOvl=0 | wireBody=0 | visOvl=0 | 4way=2 | crossings=7
+Sheet 2 (sheet2-mcu-gnss-imu): 1650x1570 | comps=27 | compOvl=0 | wireBody=0 | visOvl=0 | 4way=3 | crossings=17
+Sheet 3 (sheet3-display-sd-ui): 2190x1320 | comps=30 | compOvl=0 | wireBody=0 | visOvl=2 | 4way=0 | crossings=7
