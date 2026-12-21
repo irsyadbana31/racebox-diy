@@ -1,0 +1,5 @@
+[FAIL] Errors: 3, Warnings: 0, Info: 0
+Checks: erc_rules, ee_assertions, layout_lint
+- [ERROR] LAYOUT_VISUAL_OVERLAP: Detected 14 visual overlap(s) among labels, power symbols, net labels, or block headers.
+- [ERROR] LAYOUT_FOUR_WAY_JUNCTION: Detected 26 ambiguous 4-way (+) wire junction(s); stagger into 3-way T-junctions.
+- [ERROR] LAYOUT_SHEET_OVERFLOW: Detected 5 block(s) overflowing sheet margins or title-block keepout.
