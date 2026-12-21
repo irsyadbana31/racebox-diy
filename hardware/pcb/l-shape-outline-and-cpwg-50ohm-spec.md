@@ -1,9 +1,9 @@
-# Spesifikasi Outline PCB 4-Layer Bentuk-L & CPWG 50 Ω — RaceBox DIY v1
+# Spesifikasi Outline PCB 4-Layer Bentuk-L & CPWG 50 Ω — RaceBox DIY v2 (Synced v3 Schematic)
 
-**Tanggal:** 2026-12-21  
+**Tanggal:** 2026-12-22  
 **Target Pabrikasi:** JLCPCB 4-Layer FR4 `1,6 mm`, Single-Sided SMD PCBA (Top Layer)  
 **Stackup Standar:** **`JLC04161H-3313`** (Controlled Impedance `±10%`)  
-**Referensi Skematik:** `hardware/output/racebox-diy-blueprint-v1.json` (ERC: 0 error elektrik, 0 warning)  
+**Referensi Skematik:** `hardware/output/racebox-diy-blueprint-v2.json` & `hardware/output/v3/racebox-diy-schematic-v3.pdf` (6 Sheet A3, BOM v2 `115` SMD 1-to-1)  
 
 ---
 
@@ -56,22 +56,22 @@ Rangkaian RF L1 (`1575,42 MHz`) di pojok kanan-atas Dek Atas:
 
 ---
 
-## 4. Aturan Layout Kritis & Power Stage
+## 4. Aturan Layout Kritis, Isolasi `B_NEG` & Power Stage (v3)
 
-1. **Pad Baterai `21700` (`BAT+` / `BAT-`):** Letakkan di tepi bawah Dek Atas tepat di atas rongga baterai, lebar jalur `BAT_RAW`/`VBAT_PROT`/`VSYS` **`≥ 1,0 mm` (40 mil)** untuk arus cas `2 A` + margin puncak.
-2. **Resistor Damping `LCD_CLK` (`R2 = 22 Ω`):** Tempatkan **`≤ 5 mm`** dari `U1 Pin 20 (GPIO12)`.
-3. **Kapasitor *Decoupling* & RF Bias-Tee:** Semua kapasitor `100 nF` (`0402`) diletakkan **`≤ 2 mm`** dari pin `VCC` IC masing-masing; `R1`/`C21`/`L4` dirangkai rapat tepat di sebelah `C15` dan `J2`.
-4. **Orientasi Komponen Tepi Atas:**
-   - `LED1–LED5` (`SK6812SIDE-A`) di **tepi paling atas (`Y = 56,0 mm`)** menghadap ke luar (`+Y`).
-   - `SW1` (Action) & `SW2` (Power `QON`) di sisi tepi yang mudah dijangkau sarung tangan.
-   - `J1` (USB-C) rata tepi untuk akses kabel cas tanpa menghalangi header 14-pin maupun rongga `21700`.
+1. **Pad Baterai `21700` & Isolasi `B_NEG`:** Letakkan pad `BAT+` (`BAT_RAW`) / `BAT-` (**`B_NEG`**) di tepi bawah Dek Atas tepat di atas rongga baterai. **JANGAN hubungkan `B_NEG` ke plane `GND`!** Hanya pin `Q1.S1(1)`, `U9.GND(6)`, `C18(-)`, `D2.Anode`, dan `J_BAT.2` yang masuk ke pulau net `B_NEG`; sisi sistem terhubung ke `GND` melalui `Q1.S2(3)` dan `R8 (1k)`. Lebar jalur `BAT_RAW`/`BAT_FUSED`/`VBAT_PROT`/`VSYS` **`≥ 1,0 mm` (40 mil)**.
+2. **Proteksi Polaritas Terbalik & Charger (`U2 BQ25601`):** Letakkan **`F1` (`SMD1206P250TF`)** dan **`D2` (`SS34` SMA)** tepat di sebelah pad baterai, lalu `Q2` (`AO4407A`). Pada `U2`, tempatkan **`C30` (`47 nF`)** tepat di `BTST(21)–SW(19,20)`, **`C17` (`4,7 µF`)** tepat di `REGN(22)`, **`C3` (`10 µF`)** di `PMID(23)`, **`C32` (`1 µF`)** di `VBUS(24)`, serta `RT1` (`10k NTC`) sedekat mungkin dengan bodi sel `21700` (jaringan JEITA `R34 5.23k / R35 30.1k`).
+3. **Resistor Damping `LCD_CLK` (`R2 = 22 Ω`) & Backlight (`R32 = 330 Ω`):** Tempatkan `R2` **`≤ 5 mm`** dari `U1 Pin 20 (GPIO12)`. **`Q3` telah dihapus** — hubungkan `GPIO4` langsung lewat `R32` + `R19 (10k PD)` ke `J_LCD Pin 8 (LED)` (biarkan jumper `J1` pada `MSP3520` terbuka!).
+4. **LED Bar 5V & Level Shifter (`U10`):** Tempatkan **`U10` (`SN74AHCT1G125DBVR`)** + `C26 (100 nF)` + `R31 (330 Ω)` di sisi masukan `LED1`; pasang **`C33–C37` (`5× 100 nF`)** `≤ 2 mm` dari pin `VDD(2)` tiap `SK6812SIDE-A`.
+5. **Buzzer `MLT-5020` + Flyback `D6`:** Tempatkan **`D6` (`1N4148WS`)** rapat paralel di samping pad koil `BZ1` untuk meredam lonjakan induktif agar tidak merusak `Q4 (AO3400A)` atau membocorkan noise ke rail RF.
+6. **Kapasitor *Decoupling*, RF ESD & Orientasi Tepi:** Semua `100 nF` (`0402`) diletakkan **`≤ 2 mm`** dari pin daya IC (`U5` pin `7` & `9` langsung ke `GND`, `2/3/10/11` dibiarkan float). **`D7` (`PESD5V0U1BL`, `0,3 pF`)** tepat di samping `J2 u.FL` (opsional `DNP`). `LED1–LED5` di tepi atas (`Y = 56,0 mm`) menghadap `+Y`; `J1` (USB-C) & `SW1`/`SW2` mudah diakses.
+7. **Baterai Backup GNSS `BT1`:** Gunakan **hanya sel primer `CR1220`** (`D3 BAT54CLT1G`, `R7 = 0 Ω`). Jangan pasang `ML1220`.
 
 ---
 
 ## 5. Checklist Sinkronisasi ke EasyEDA Pro V4 (AGY Box)
 
 1. Buka proyek baru 4-layer di EasyEDA Pro V4 pada AGY Box (bridge `.eext` port `8765`).
-2. Jalankan `ee_apply_schematic` dengan input `hardware/output/racebox-diy-blueprint-v1.json` (`confirmWrite: true`) — *catatan: periksa 3 warning/error kosmetik layout SVG (`LAYOUT_VISUAL_OVERLAP`, `LAYOUT_FOUR_WAY_JUNCTION`, `LAYOUT_SHEET_OVERFLOW`) bila menggunakan render sheet otomatis, karena secara elektrik `erc_rules` & `ee_assertions` sudah **0 error & 0 warning***.
+2. Jalankan `ee_apply_schematic` dengan input `hardware/output/racebox-diy-blueprint-v2.json` (`confirmWrite: true`) — sudah tersinkronisasi 1-to-1 dengan 6-sheet PDF v3 (`hardware/output/v3/racebox-diy-schematic-v3.pdf`) dan BOM v2 (`115` SMD + `2` manual).
 3. Impor outline PCB bentuk-L di atas ke layer `BoardOutLine`, verifikasi koordinat 3 lubang M3 terhadap modul fisik `MSP3520`.
-4. Tempatkan komponen 1-sisi (Top Layer), route 4-layer sesuai aturan CPWG 50 Ω & `JLC04161H-3313`.
-5. Jalankan `sidecar_audit_snapshot` (cek DFM/EMC, `90°` bends, *keepout* antena, *decoupling* distance) → jalankan `DRC` native EasyEDA Pro → ekspor Gerber 4-layer + `BOM_RaceBox_DIY_JLCPCB_v1.csv` + Pick-and-Place CPL → verifikasi fisik arsip dengan `sidecar_verify_disk_artifacts`.
+4. Tempatkan komponen 1-sisi (Top Layer), route 4-layer sesuai aturan CPWG 50 Ω, isolasi `B_NEG`, dan `JLC04161H-3313`.
+5. Jalankan `sidecar_audit_snapshot` → jalankan `DRC` native EasyEDA Pro → ekspor Gerber 4-layer + **`BOM_RaceBox_DIY_JLCPCB_v2.csv`** + Pick-and-Place CPL → verifikasi fisik arsip dengan `sidecar_verify_disk_artifacts`.

@@ -1,0 +1,5378 @@
+{
+  "title": "RaceBox DIY Compact — ESP32-S3 + NEO-M9N-00B + ICM-42688-P + MSP3520 (Rev 2.0)",
+  "revision": "2.0",
+  "author": "RaceBox DIY · EE Audit v3",
+  "paper": "A3",
+  "blocks": [
+    {
+      "id": "sheet1_input_protection",
+      "title": "USB-C Input, ESD & 21700 Removable Battery Protection",
+      "role": "input",
+      "column": 0,
+      "components": [
+        {
+          "ref": "J1",
+          "kind": "connector",
+          "value": "TYPE-C-16P",
+          "footprint": "USB-C-16P-SMD",
+          "lcsc": "C2765186",
+          "partName": "16P SMD",
+          "pins": [
+            {
+              "number": "A4/B4",
+              "name": "VBUS",
+              "side": "top",
+              "electricalType": "power_out"
+            },
+            {
+              "number": "A5",
+              "name": "CC1",
+              "side": "right",
+              "electricalType": "passive"
+            },
+            {
+              "number": "B5",
+              "name": "CC2",
+              "side": "right",
+              "electricalType": "passive"
+            },
+            {
+              "number": "A6/B6",
+              "name": "D+",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "A7/B7",
+              "name": "D-",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "A1/B1",
+              "name": "GND",
+              "side": "bottom",
+              "electricalType": "gnd"
+            },
+            {
+              "number": "SHLD",
+              "name": "SH",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "R11",
+          "kind": "resistor",
+          "value": "5.1k 1%",
+          "footprint": "0402",
+          "lcsc": "C25905",
+          "partName": "CC1 Rd",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "R12",
+          "kind": "resistor",
+          "value": "5.1k 1%",
+          "footprint": "0402",
+          "lcsc": "C25905",
+          "partName": "CC2 Rd",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "D1",
+          "kind": "diode",
+          "value": "USBLC6-2SC6",
+          "footprint": "SOT-23-6L",
+          "lcsc": "C7519",
+          "partName": "Flow-through ESD",
+          "pins": [
+            {
+              "number": "5",
+              "name": "VBUS",
+              "side": "top",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "1",
+              "name": "IO1_A",
+              "side": "left",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "3",
+              "name": "IO2_A",
+              "side": "left",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "6",
+              "name": "IO1_B",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "4",
+              "name": "IO2_B",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "2",
+              "name": "GND",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "J_BAT",
+          "kind": "connector",
+          "value": "21700_PADS",
+          "footprint": "PAD-2P-BAT",
+          "partName": "Case Clips 20AWG",
+          "pins": [
+            {
+              "number": "1",
+              "name": "CELL+",
+              "side": "right",
+              "electricalType": "power_out"
+            },
+            {
+              "number": "2",
+              "name": "CELL-",
+              "side": "right",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "F1",
+          "kind": "resistor",
+          "value": "PTC 2.5A/6V",
+          "footprint": "1206",
+          "lcsc": "C20803",
+          "partName": "SMD1206P250TF",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "D2",
+          "kind": "diode",
+          "value": "SS34 3A/40V",
+          "footprint": "SMA(DO-214AC)",
+          "lcsc": "C8678",
+          "partName": "Crowbar (A=B_NEG, K=BAT+)",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "Q2",
+          "kind": "mosfet",
+          "value": "AO4407A",
+          "footprint": "SOIC-8",
+          "lcsc": "C16072",
+          "partName": "SOIC-8 (All parallel pins)",
+          "pins": [
+            {
+              "number": "1",
+              "name": "SRC",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "5",
+              "name": "DRN",
+              "side": "right",
+              "electricalType": "power_out"
+            },
+            {
+              "number": "4",
+              "name": "GATE",
+              "side": "bottom",
+              "electricalType": "input"
+            }
+          ]
+        },
+        {
+          "ref": "R28",
+          "kind": "resistor",
+          "value": "100k",
+          "footprint": "0402",
+          "lcsc": "C25741",
+          "partName": "Gate PD",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "R3",
+          "kind": "resistor",
+          "value": "100R",
+          "footprint": "0402",
+          "lcsc": "C25076",
+          "partName": "VCC filter",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "C18",
+          "kind": "capacitor",
+          "value": "100nF",
+          "footprint": "0402",
+          "lcsc": "C1525",
+          "partName": "to B_NEG!",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "U9",
+          "kind": "ic",
+          "value": "DW01A",
+          "footprint": "SOT-23-6L",
+          "lcsc": "C351410",
+          "partName": "SOT-23-6L",
+          "pins": [
+            {
+              "number": "5",
+              "name": "VCC",
+              "side": "left",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "6",
+              "name": "GND",
+              "side": "bottom",
+              "electricalType": "gnd"
+            },
+            {
+              "number": "4",
+              "name": "TD",
+              "side": "bottom",
+              "electricalType": "nc"
+            },
+            {
+              "number": "3",
+              "name": "OC",
+              "side": "right",
+              "electricalType": "output"
+            },
+            {
+              "number": "1",
+              "name": "OD",
+              "side": "right",
+              "electricalType": "output"
+            },
+            {
+              "number": "2",
+              "name": "CS",
+              "side": "right",
+              "electricalType": "input"
+            }
+          ]
+        },
+        {
+          "ref": "R8",
+          "kind": "resistor",
+          "value": "1k",
+          "footprint": "0402",
+          "lcsc": "C11702",
+          "partName": "CS sense to GND",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "Q1",
+          "kind": "mosfet",
+          "value": "FS8205A",
+          "footprint": "SOT-23-6L",
+          "lcsc": "C908265",
+          "partName": "Dual N-MOS (SOT-23-6L)",
+          "pins": [
+            {
+              "number": "6",
+              "name": "G1 (CHG)",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "4",
+              "name": "G2 (DSG)",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "1",
+              "name": "S1 (B-)",
+              "side": "right",
+              "electricalType": "passive"
+            },
+            {
+              "number": "3",
+              "name": "S2 (P-)",
+              "side": "right",
+              "electricalType": "gnd"
+            },
+            {
+              "number": "2",
+              "name": "D1/D2",
+              "side": "bottom",
+              "electricalType": "nc"
+            }
+          ]
+        },
+        {
+          "ref": "C1",
+          "kind": "cap_polarized",
+          "value": "100uF 10V",
+          "footprint": "CASE-B-3528-19",
+          "lcsc": "C129567",
+          "partName": "Tantalum B",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C2",
+          "kind": "cap_polarized",
+          "value": "100uF 10V",
+          "footprint": "CASE-B-3528-19",
+          "lcsc": "C129567",
+          "partName": "Tantalum B",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C31",
+          "kind": "capacitor",
+          "value": "10uF 25V",
+          "footprint": "0805",
+          "lcsc": "C15850",
+          "partName": "MLCC 0805",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C38",
+          "kind": "capacitor",
+          "value": "100nF",
+          "footprint": "0402",
+          "lcsc": "C1525",
+          "partName": "HF bypass",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sheet2_power_management",
+      "title": "Power Management: BQ25601 Charger, MAX17048, 3.38V / 3.30V_RF / 5.0V",
+      "role": "power",
+      "column": 1,
+      "components": [
+        {
+          "ref": "U2",
+          "kind": "ic",
+          "value": "BQ25601RTWR",
+          "footprint": "QFN-24-EP_4x4mm",
+          "lcsc": "C468236",
+          "partName": "WQFN-24-EP (4x4mm)",
+          "pins": [
+            {
+              "number": "1",
+              "name": "VAC",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "24",
+              "name": "VBUS",
+              "side": "left",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "23",
+              "name": "PMID",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "PSEL",
+              "side": "left",
+              "electricalType": "gnd"
+            },
+            {
+              "number": "9",
+              "name": "CE#",
+              "side": "left",
+              "electricalType": "gnd"
+            },
+            {
+              "number": "5",
+              "name": "SCL",
+              "side": "left",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "6",
+              "name": "SDA",
+              "side": "left",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "12",
+              "name": "QON#",
+              "side": "left",
+              "electricalType": "input"
+            },
+            {
+              "number": "3",
+              "name": "PG#",
+              "side": "top",
+              "electricalType": "nc"
+            },
+            {
+              "number": "4",
+              "name": "STAT",
+              "side": "top",
+              "electricalType": "nc"
+            },
+            {
+              "number": "7",
+              "name": "INT#",
+              "side": "top",
+              "electricalType": "nc"
+            },
+            {
+              "number": "8",
+              "name": "NC",
+              "side": "top",
+              "electricalType": "nc"
+            },
+            {
+              "number": "13",
+              "name": "BAT",
+              "side": "right",
+              "electricalType": "passive"
+            },
+            {
+              "number": "15",
+              "name": "SYS",
+              "side": "right",
+              "electricalType": "power_out"
+            },
+            {
+              "number": "19",
+              "name": "SW",
+              "side": "right",
+              "electricalType": "passive"
+            },
+            {
+              "number": "21",
+              "name": "BTST",
+              "side": "right",
+              "electricalType": "passive"
+            },
+            {
+              "number": "22",
+              "name": "REGN",
+              "side": "right",
+              "electricalType": "passive"
+            },
+            {
+              "number": "11",
+              "name": "TS",
+              "side": "right",
+              "electricalType": "input"
+            },
+            {
+              "number": "17",
+              "name": "GND",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C32",
+          "kind": "capacitor",
+          "value": "1uF 25V",
+          "footprint": "0402",
+          "lcsc": "C52923",
+          "partName": "VBUS",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C3",
+          "kind": "capacitor",
+          "value": "10uF 25V",
+          "footprint": "0805",
+          "lcsc": "C15850",
+          "partName": "PMID",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "L1",
+          "kind": "inductor",
+          "value": "2.2uH",
+          "footprint": "SMD_4x4mm",
+          "lcsc": "C135262",
+          "partName": "SMNR4020",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "C30",
+          "kind": "capacitor",
+          "value": "47nF 25V",
+          "footprint": "0402",
+          "lcsc": "C77017",
+          "partName": "BTST",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "C17",
+          "kind": "capacitor",
+          "value": "4.7uF 10V",
+          "footprint": "0603",
+          "lcsc": "C1705",
+          "partName": "REGN",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "R34",
+          "kind": "resistor",
+          "value": "5.23k 1%",
+          "footprint": "0402",
+          "lcsc": "C25907",
+          "partName": "TS Top",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "R35",
+          "kind": "resistor",
+          "value": "30.1k 1%",
+          "footprint": "0402",
+          "lcsc": "C29402",
+          "partName": "TS Bot",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "RT1",
+          "kind": "resistor",
+          "value": "10k NTC",
+          "footprint": "0603",
+          "lcsc": "C2892547",
+          "partName": "B3950 @ 21700",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C6",
+          "kind": "capacitor",
+          "value": "22uF",
+          "footprint": "0603",
+          "lcsc": "C59461",
+          "partName": "VSYS",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "U3",
+          "kind": "ic",
+          "value": "MAX17048G+T10",
+          "footprint": "DFN-8-EP_2x2mm",
+          "lcsc": "C2682616",
+          "partName": "DFN-8-EP",
+          "pins": [
+            {
+              "number": "2",
+              "name": "CELL",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "3",
+              "name": "VDD",
+              "side": "top",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "1",
+              "name": "CTG",
+              "side": "left",
+              "electricalType": "gnd"
+            },
+            {
+              "number": "6",
+              "name": "QSTRT",
+              "side": "left",
+              "electricalType": "gnd"
+            },
+            {
+              "number": "8",
+              "name": "SDA",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "7",
+              "name": "SCL",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "5",
+              "name": "ALRT#",
+              "side": "right",
+              "electricalType": "nc"
+            },
+            {
+              "number": "4",
+              "name": "GND",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C4",
+          "kind": "capacitor",
+          "value": "10uF",
+          "footprint": "0805",
+          "lcsc": "C15850",
+          "partName": "VBAT",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C19",
+          "kind": "capacitor",
+          "value": "100nF",
+          "footprint": "0402",
+          "lcsc": "C1525",
+          "partName": "VDD",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "U6",
+          "kind": "ic",
+          "value": "TPS63020DSJR",
+          "footprint": "VSON-14-EP_3x4mm",
+          "lcsc": "C15483",
+          "partName": "VSON-14-EP (3x4mm)",
+          "pins": [
+            {
+              "number": "10",
+              "name": "VIN",
+              "side": "top",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "1",
+              "name": "VINA",
+              "side": "top",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "12",
+              "name": "EN",
+              "side": "left",
+              "electricalType": "input"
+            },
+            {
+              "number": "13",
+              "name": "PS/SYNC",
+              "side": "left",
+              "electricalType": "gnd"
+            },
+            {
+              "number": "3",
+              "name": "FB",
+              "side": "left",
+              "electricalType": "input"
+            },
+            {
+              "number": "8",
+              "name": "L1",
+              "side": "right",
+              "electricalType": "passive"
+            },
+            {
+              "number": "6",
+              "name": "L2",
+              "side": "right",
+              "electricalType": "passive"
+            },
+            {
+              "number": "4",
+              "name": "VOUT",
+              "side": "right",
+              "electricalType": "power_out"
+            },
+            {
+              "number": "14",
+              "name": "PG",
+              "side": "right",
+              "electricalType": "nc"
+            },
+            {
+              "number": "2",
+              "name": "GND/PGND",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C39",
+          "kind": "capacitor",
+          "value": "100nF",
+          "footprint": "0402",
+          "lcsc": "C1525",
+          "partName": "VINA",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "R29",
+          "kind": "resistor",
+          "value": "576k 1%",
+          "footprint": "0402",
+          "lcsc": "C27012",
+          "partName": "FB Top",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "R26",
+          "kind": "resistor",
+          "value": "100k 1%",
+          "footprint": "0402",
+          "lcsc": "C25741",
+          "partName": "FB Bot",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "L2",
+          "kind": "inductor",
+          "value": "1.5uH",
+          "footprint": "SMD_4x4mm",
+          "lcsc": "C354573",
+          "partName": "CKCS4018",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "C7",
+          "kind": "capacitor",
+          "value": "22uF",
+          "footprint": "0603",
+          "lcsc": "C59461",
+          "partName": "3V3_SYS",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C9",
+          "kind": "capacitor",
+          "value": "22uF",
+          "footprint": "0603",
+          "lcsc": "C59461",
+          "partName": "3V3_SYS",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "FB1",
+          "kind": "inductor",
+          "value": "600R@100M",
+          "footprint": "0603",
+          "lcsc": "C1002",
+          "partName": "RF Filter",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "U7",
+          "kind": "ic",
+          "value": "LP5907MFX-3.3",
+          "footprint": "SOT-23-5",
+          "lcsc": "C80670",
+          "partName": "SOT-23-5 (6.5uVrms)",
+          "pins": [
+            {
+              "number": "1",
+              "name": "IN",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "3",
+              "name": "EN",
+              "side": "left",
+              "electricalType": "input"
+            },
+            {
+              "number": "5",
+              "name": "OUT",
+              "side": "right",
+              "electricalType": "power_out"
+            },
+            {
+              "number": "4",
+              "name": "NC",
+              "side": "right",
+              "electricalType": "nc"
+            },
+            {
+              "number": "2",
+              "name": "GND",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C11",
+          "kind": "capacitor",
+          "value": "1uF",
+          "footprint": "0402",
+          "lcsc": "C52923",
+          "partName": "RF_IN",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C12",
+          "kind": "capacitor",
+          "value": "1uF",
+          "footprint": "0402",
+          "lcsc": "C52923",
+          "partName": "3V3_RF",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "U8",
+          "kind": "ic",
+          "value": "TPS61023DRLR",
+          "footprint": "SOT-563",
+          "lcsc": "C919459",
+          "partName": "SOT-563",
+          "pins": [
+            {
+              "number": "3",
+              "name": "VIN",
+              "side": "top",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "2",
+              "name": "EN",
+              "side": "left",
+              "electricalType": "input"
+            },
+            {
+              "number": "1",
+              "name": "FB",
+              "side": "left",
+              "electricalType": "input"
+            },
+            {
+              "number": "5",
+              "name": "SW",
+              "side": "right",
+              "electricalType": "passive"
+            },
+            {
+              "number": "6",
+              "name": "VOUT",
+              "side": "right",
+              "electricalType": "power_out"
+            },
+            {
+              "number": "4",
+              "name": "GND",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "L3",
+          "kind": "inductor",
+          "value": "2.2uH",
+          "footprint": "SMD_4x4mm",
+          "lcsc": "C135262",
+          "partName": "SMNR4020",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "R30",
+          "kind": "resistor",
+          "value": "732k 1%",
+          "footprint": "0402",
+          "lcsc": "C27016",
+          "partName": "FB Top",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "R27",
+          "kind": "resistor",
+          "value": "100k 1%",
+          "footprint": "0402",
+          "lcsc": "C25741",
+          "partName": "FB Bot",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C8",
+          "kind": "capacitor",
+          "value": "22uF",
+          "footprint": "0603",
+          "lcsc": "C59461",
+          "partName": "5V_LCD",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sheet3_esp32s3_core",
+      "title": "MCU Core: ESP32-S3-WROOM-1-N16R8 (16MB Flash / 8MB Octal PSRAM)",
+      "role": "processing",
+      "column": 2,
+      "components": [
+        {
+          "ref": "U1",
+          "kind": "ic",
+          "value": "ESP32-S3-WROOM-1-N16R8",
+          "footprint": "ESP32-S3-WROOM-1",
+          "lcsc": "C2913202",
+          "partName": "Module PCB Antenna — All-layer Keep-Out!",
+          "pins": [
+            {
+              "number": "2",
+              "name": "3V3",
+              "side": "top",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "3",
+              "name": "EN (CHIP_PU)",
+              "side": "left",
+              "electricalType": "input"
+            },
+            {
+              "number": "27",
+              "name": "IO0 (BOOT)",
+              "side": "left",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "13",
+              "name": "IO19 (USB_D-)",
+              "side": "left",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "14",
+              "name": "IO20 (USB_D+)",
+              "side": "left",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "12",
+              "name": "IO8 (I2C_SDA)",
+              "side": "left",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "17",
+              "name": "IO9 (I2C_SCL)",
+              "side": "left",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "39",
+              "name": "IO1 (BUZZER)",
+              "side": "left",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "38",
+              "name": "IO2 (RGB_LED)",
+              "side": "left",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "4",
+              "name": "IO4 (BL_PWM)",
+              "side": "left",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "5",
+              "name": "IO5 (BTN_ACT)",
+              "side": "left",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "6",
+              "name": "IO6 (LCD_RST)",
+              "side": "left",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "7",
+              "name": "IO7 (LCD_DC)",
+              "side": "left",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "18",
+              "name": "IO10 (LCD_CS)",
+              "side": "left",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "19",
+              "name": "IO11 (LCD_MOSI)",
+              "side": "left",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "20",
+              "name": "IO12 (LCD_CLK)",
+              "side": "left",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "21",
+              "name": "IO13 (SPI3_CLK)",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "22",
+              "name": "IO14 (SPI3_MOSI)",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "8",
+              "name": "IO15 (SPI3_MISO)",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "9",
+              "name": "IO16 (TOUCH_CS)",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "23",
+              "name": "IO21 (TOUCH_IRQ)",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "31",
+              "name": "IO38 (IMU_CS)",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "32",
+              "name": "IO39 (IMU_INT1)",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "10",
+              "name": "IO17 (GPS_RX)",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "11",
+              "name": "IO18 (GPS_TX)",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "33",
+              "name": "IO40 (GPS_PPS)",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "34",
+              "name": "IO41 (GPS_RST#)",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "35",
+              "name": "IO42 (SD_CLK)",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "24",
+              "name": "IO47 (SD_CMD)",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "25",
+              "name": "IO48 (SD_D0)",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "37",
+              "name": "IO43 (EXT_IO1)",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "36",
+              "name": "IO44 (EXT_IO2)",
+              "side": "right",
+              "electricalType": "bidirectional"
+            },
+            {
+              "number": "1",
+              "name": "GND / EPAD",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "R13",
+          "kind": "resistor",
+          "value": "10k",
+          "footprint": "0402",
+          "lcsc": "C25744",
+          "partName": "EN PU",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "C13",
+          "kind": "capacitor",
+          "value": "1uF",
+          "footprint": "0402",
+          "lcsc": "C52923",
+          "partName": "POR delay",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "SW3",
+          "kind": "connector",
+          "value": "RST",
+          "footprint": "SMD-4P_5.2x5.2mm",
+          "lcsc": "C42420254",
+          "partName": "TS-1187A",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "R14",
+          "kind": "resistor",
+          "value": "10k",
+          "footprint": "0402",
+          "lcsc": "C25744",
+          "partName": "BOOT PU",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "SW4",
+          "kind": "connector",
+          "value": "BOOT",
+          "footprint": "SMD-4P_5.2x5.2mm",
+          "lcsc": "C42420254",
+          "partName": "TS-1187A",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "R9",
+          "kind": "resistor",
+          "value": "4.7k",
+          "footprint": "0402",
+          "lcsc": "C25900",
+          "partName": "SDA PU",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "R10",
+          "kind": "resistor",
+          "value": "4.7k",
+          "footprint": "0402",
+          "lcsc": "C25900",
+          "partName": "SCL PU",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "C5",
+          "kind": "capacitor",
+          "value": "10uF 25V",
+          "footprint": "0805",
+          "lcsc": "C15850",
+          "partName": "Bulk @ Pin 2",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C20",
+          "kind": "capacitor",
+          "value": "100nF",
+          "footprint": "0402",
+          "lcsc": "C1525",
+          "partName": "HF @ Pin 2",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sheet4_gnss_imu",
+      "title": "Sensors: u-blox NEO-M9N-00B (25Hz), 50Ω RF Bias-Tee & ICM-42688-P IMU",
+      "role": "interface",
+      "column": 0,
+      "components": [
+        {
+          "ref": "U4",
+          "kind": "ic",
+          "value": "NEO-M9N-00B",
+          "footprint": "LCC-24_12.2x16.0mm",
+          "lcsc": "C5119087",
+          "partName": "LCC-24 (12.2x16.0mm)",
+          "pins": [
+            {
+              "number": "23",
+              "name": "VCC",
+              "side": "top",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "22",
+              "name": "V_BCKP",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "20",
+              "name": "TXD (UART1)",
+              "side": "left",
+              "electricalType": "output"
+            },
+            {
+              "number": "21",
+              "name": "RXD (UART1)",
+              "side": "left",
+              "electricalType": "input"
+            },
+            {
+              "number": "3",
+              "name": "TIMEPULSE",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "8",
+              "name": "RESET_N",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "D_SEL",
+              "side": "left",
+              "electricalType": "nc"
+            },
+            {
+              "number": "1",
+              "name": "SAFEBOOT#",
+              "side": "left",
+              "electricalType": "nc"
+            },
+            {
+              "number": "9",
+              "name": "VCC_RF",
+              "side": "right",
+              "electricalType": "power_out"
+            },
+            {
+              "number": "11",
+              "name": "RF_IN (50Ω)",
+              "side": "right",
+              "electricalType": "passive"
+            },
+            {
+              "number": "10",
+              "name": "GND (x4)",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "R4",
+          "kind": "resistor",
+          "value": "100R",
+          "footprint": "0402",
+          "lcsc": "C25076",
+          "partName": "UART damping",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "R1",
+          "kind": "resistor",
+          "value": "10R",
+          "footprint": "0402",
+          "lcsc": "C25077",
+          "partName": "LNA current limit",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "C21",
+          "kind": "capacitor",
+          "value": "100nF",
+          "footprint": "0402",
+          "lcsc": "C1525",
+          "partName": "RF bypass",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "L4",
+          "kind": "inductor",
+          "value": "27nH",
+          "footprint": "0402",
+          "lcsc": "C12669",
+          "partName": "RF choke",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "C15",
+          "kind": "capacitor",
+          "value": "100pF C0G",
+          "footprint": "0402",
+          "lcsc": "C106200",
+          "partName": "DC-Block",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "D7",
+          "kind": "tvs",
+          "value": "PESD5V0U1BL",
+          "footprint": "DFN1006-2",
+          "lcsc": "C2922533",
+          "partName": "0.3pF (opt. DNP)",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "J2",
+          "kind": "connector",
+          "value": "IPEX-1 (u.FL)",
+          "footprint": "UFL-SMD",
+          "lcsc": "C47986640",
+          "partName": "50Ω Active Ant.",
+          "pins": [
+            {
+              "number": "1",
+              "name": "RF_SIG",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "GND",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "R7",
+          "kind": "resistor",
+          "value": "0R",
+          "footprint": "0402",
+          "lcsc": "C17168",
+          "partName": "Link (CR1220)",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "BT1",
+          "kind": "connector",
+          "value": "CR1220 PRIMARY",
+          "footprint": "CR1220-SMD-HOLDER",
+          "lcsc": "C48601334",
+          "partName": "CR1220-A1 SMD Holder",
+          "pins": [
+            {
+              "number": "1",
+              "name": "BAT+",
+              "side": "right",
+              "electricalType": "power_out"
+            },
+            {
+              "number": "2",
+              "name": "BAT-",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "D3",
+          "kind": "diode",
+          "value": "BAT54CLT1G",
+          "footprint": "SOT-23",
+          "lcsc": "C14308",
+          "partName": "Common Cathode",
+          "pins": [
+            {
+              "number": "1",
+              "name": "A1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "A2",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "3",
+              "name": "K (V_BCKP)",
+              "side": "right",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "C23",
+          "kind": "capacitor",
+          "value": "100nF",
+          "footprint": "0402",
+          "lcsc": "C1525",
+          "partName": "V_BCKP",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "U5",
+          "kind": "ic",
+          "value": "ICM-42688-P",
+          "footprint": "LGA-14_2.5x3.0mm",
+          "lcsc": "C1850418",
+          "partName": "LGA-14 (2.5x3.0mm)",
+          "pins": [
+            {
+              "number": "8",
+              "name": "VDD",
+              "side": "top",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "5",
+              "name": "VDDIO",
+              "side": "top",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "12",
+              "name": "AP_CS",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "13",
+              "name": "AP_SCLK",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "14",
+              "name": "AP_SDI (MOSI)",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "1",
+              "name": "AP_SDO (MISO)",
+              "side": "right",
+              "electricalType": "passive"
+            },
+            {
+              "number": "4",
+              "name": "INT1",
+              "side": "right",
+              "electricalType": "output"
+            },
+            {
+              "number": "6",
+              "name": "GND/RESV/INT2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "R15",
+          "kind": "resistor",
+          "value": "10k",
+          "footprint": "0402",
+          "lcsc": "C25744",
+          "partName": "CS PU",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "C10",
+          "kind": "capacitor",
+          "value": "10uF 25V",
+          "footprint": "0805",
+          "lcsc": "C15850",
+          "partName": "GNSS bulk",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C22",
+          "kind": "capacitor",
+          "value": "100nF",
+          "footprint": "0402",
+          "lcsc": "C1525",
+          "partName": "GNSS HF",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C14",
+          "kind": "capacitor",
+          "value": "1uF",
+          "footprint": "0402",
+          "lcsc": "C52923",
+          "partName": "IMU VDD",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C24",
+          "kind": "capacitor",
+          "value": "100nF",
+          "footprint": "0402",
+          "lcsc": "C1525",
+          "partName": "IMU VDDIO",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sheet5_display_microsd",
+      "title": "Display & Storage: MSP3520 3.5\" TFT (ILI9488 + XPT2046) & microSD Slot",
+      "role": "output",
+      "column": 1,
+      "components": [
+        {
+          "ref": "J_LCD",
+          "kind": "connector",
+          "value": "MSP3520-14P",
+          "footprint": "HDR-14P-2.54",
+          "partName": "14P 2.54mm Bottom-Entry",
+          "pins": [
+            {
+              "number": "1",
+              "name": "VCC (5V)",
+              "side": "top",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "3",
+              "name": "LCD_CS",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "4",
+              "name": "LCD_RST",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "5",
+              "name": "LCD_DC",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "6",
+              "name": "LCD_MOSI",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "7",
+              "name": "LCD_SCK",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "8",
+              "name": "LED (BL_HI)",
+              "side": "left",
+              "electricalType": "input"
+            },
+            {
+              "number": "9",
+              "name": "SDO (MISO)",
+              "side": "right",
+              "electricalType": "nc"
+            },
+            {
+              "number": "10",
+              "name": "T_CLK",
+              "side": "right",
+              "electricalType": "input"
+            },
+            {
+              "number": "11",
+              "name": "T_CS",
+              "side": "right",
+              "electricalType": "input"
+            },
+            {
+              "number": "12",
+              "name": "T_DIN",
+              "side": "right",
+              "electricalType": "input"
+            },
+            {
+              "number": "13",
+              "name": "T_DO",
+              "side": "right",
+              "electricalType": "output"
+            },
+            {
+              "number": "14",
+              "name": "T_IRQ",
+              "side": "right",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "GND",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "R16",
+          "kind": "resistor",
+          "value": "10k",
+          "footprint": "0402",
+          "lcsc": "C25744",
+          "partName": "LCD_CS PU",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "R2",
+          "kind": "resistor",
+          "value": "22R",
+          "footprint": "0402",
+          "lcsc": "C25092",
+          "partName": "CLK damp",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "R32",
+          "kind": "resistor",
+          "value": "330R",
+          "footprint": "0402",
+          "lcsc": "C25104",
+          "partName": "BL series",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "R19",
+          "kind": "resistor",
+          "value": "10k",
+          "footprint": "0402",
+          "lcsc": "C25744",
+          "partName": "BL boot PD",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "R17",
+          "kind": "resistor",
+          "value": "10k",
+          "footprint": "0402",
+          "lcsc": "C25744",
+          "partName": "T_CS PU",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "R18",
+          "kind": "resistor",
+          "value": "10k",
+          "footprint": "0402",
+          "lcsc": "C25744",
+          "partName": "T_IRQ PU",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "J3",
+          "kind": "connector",
+          "value": "TF-01A",
+          "footprint": "TF-CARD-PUSH-SMD",
+          "lcsc": "C91145",
+          "partName": "Push-Push SMD Slot",
+          "pins": [
+            {
+              "number": "4",
+              "name": "VDD",
+              "side": "top",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "5",
+              "name": "CLK",
+              "side": "left",
+              "electricalType": "output"
+            },
+            {
+              "number": "3",
+              "name": "CMD",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "7",
+              "name": "DAT0",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "8",
+              "name": "DAT1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "1",
+              "name": "DAT2",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "DAT3/CD",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "6",
+              "name": "VSS/SH",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "R20",
+          "kind": "resistor",
+          "value": "10k",
+          "footprint": "0402",
+          "lcsc": "C25744",
+          "partName": "CMD",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "R21",
+          "kind": "resistor",
+          "value": "10k",
+          "footprint": "0402",
+          "lcsc": "C25744",
+          "partName": "D0",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "R36",
+          "kind": "resistor",
+          "value": "10k",
+          "footprint": "0402",
+          "lcsc": "C25744",
+          "partName": "D1",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "R37",
+          "kind": "resistor",
+          "value": "10k",
+          "footprint": "0402",
+          "lcsc": "C25744",
+          "partName": "D2",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "R38",
+          "kind": "resistor",
+          "value": "10k",
+          "footprint": "0402",
+          "lcsc": "C25744",
+          "partName": "D3",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "C16",
+          "kind": "capacitor",
+          "value": "10uF 25V",
+          "footprint": "0805",
+          "lcsc": "C15850",
+          "partName": "SD bulk",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C25",
+          "kind": "capacitor",
+          "value": "100nF",
+          "footprint": "0402",
+          "lcsc": "C1525",
+          "partName": "SD HF",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sheet6_racing_ui_expansion",
+      "title": "Racing UI: 5x Side-Emitting RGB LEDs (5V Shifted), Buttons, Buzzer & Expansion",
+      "role": "output",
+      "column": 2,
+      "components": [
+        {
+          "ref": "U10",
+          "kind": "ic",
+          "value": "SN74AHCT1G125",
+          "footprint": "SOT-23-5",
+          "lcsc": "C7484",
+          "partName": "3.3->5V",
+          "pins": [
+            {
+              "number": "5",
+              "name": "VCC (5V)",
+              "side": "top",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "1",
+              "name": "OE#",
+              "side": "left",
+              "electricalType": "gnd"
+            },
+            {
+              "number": "3",
+              "name": "A (IN)",
+              "side": "left",
+              "electricalType": "input"
+            },
+            {
+              "number": "4",
+              "name": "Y (OUT)",
+              "side": "right",
+              "electricalType": "output"
+            },
+            {
+              "number": "2",
+              "name": "GND",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C26",
+          "kind": "capacitor",
+          "value": "100nF",
+          "footprint": "0402",
+          "lcsc": "C1525",
+          "partName": "U10 VCC",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "R31",
+          "kind": "resistor",
+          "value": "330R",
+          "footprint": "0402",
+          "lcsc": "C25104",
+          "partName": "DIN damp",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "LED1",
+          "kind": "ic",
+          "value": "SK6812SIDE-A",
+          "footprint": "SMD-4P_4x1.6mm",
+          "lcsc": "C5378721",
+          "partName": "Side-Emit 4020",
+          "pins": [
+            {
+              "number": "2",
+              "name": "VDD",
+              "side": "top",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "1",
+              "name": "DIN",
+              "side": "left",
+              "electricalType": "input"
+            },
+            {
+              "number": "3",
+              "name": "DOUT",
+              "side": "right",
+              "electricalType": "output"
+            },
+            {
+              "number": "4",
+              "name": "VSS",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "LED2",
+          "kind": "ic",
+          "value": "SK6812SIDE-A",
+          "footprint": "SMD-4P_4x1.6mm",
+          "lcsc": "C5378721",
+          "partName": "Side-Emit 4020",
+          "pins": [
+            {
+              "number": "2",
+              "name": "VDD",
+              "side": "top",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "1",
+              "name": "DIN",
+              "side": "left",
+              "electricalType": "input"
+            },
+            {
+              "number": "3",
+              "name": "DOUT",
+              "side": "right",
+              "electricalType": "output"
+            },
+            {
+              "number": "4",
+              "name": "VSS",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "LED3",
+          "kind": "ic",
+          "value": "SK6812SIDE-A",
+          "footprint": "SMD-4P_4x1.6mm",
+          "lcsc": "C5378721",
+          "partName": "Side-Emit 4020",
+          "pins": [
+            {
+              "number": "2",
+              "name": "VDD",
+              "side": "top",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "1",
+              "name": "DIN",
+              "side": "left",
+              "electricalType": "input"
+            },
+            {
+              "number": "3",
+              "name": "DOUT",
+              "side": "right",
+              "electricalType": "output"
+            },
+            {
+              "number": "4",
+              "name": "VSS",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "LED4",
+          "kind": "ic",
+          "value": "SK6812SIDE-A",
+          "footprint": "SMD-4P_4x1.6mm",
+          "lcsc": "C5378721",
+          "partName": "Side-Emit 4020",
+          "pins": [
+            {
+              "number": "2",
+              "name": "VDD",
+              "side": "top",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "1",
+              "name": "DIN",
+              "side": "left",
+              "electricalType": "input"
+            },
+            {
+              "number": "3",
+              "name": "DOUT",
+              "side": "right",
+              "electricalType": "output"
+            },
+            {
+              "number": "4",
+              "name": "VSS",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "LED5",
+          "kind": "ic",
+          "value": "SK6812SIDE-A",
+          "footprint": "SMD-4P_4x1.6mm",
+          "lcsc": "C5378721",
+          "partName": "Side-Emit 4020",
+          "pins": [
+            {
+              "number": "2",
+              "name": "VDD",
+              "side": "top",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "1",
+              "name": "DIN",
+              "side": "left",
+              "electricalType": "input"
+            },
+            {
+              "number": "3",
+              "name": "DOUT",
+              "side": "right",
+              "electricalType": "nc"
+            },
+            {
+              "number": "4",
+              "name": "VSS",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C33",
+          "kind": "capacitor",
+          "value": "100nF",
+          "footprint": "0402",
+          "lcsc": "C1525",
+          "partName": "LED1",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C34",
+          "kind": "capacitor",
+          "value": "100nF",
+          "footprint": "0402",
+          "lcsc": "C1525",
+          "partName": "LED2",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C35",
+          "kind": "capacitor",
+          "value": "100nF",
+          "footprint": "0402",
+          "lcsc": "C1525",
+          "partName": "LED3",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C36",
+          "kind": "capacitor",
+          "value": "100nF",
+          "footprint": "0402",
+          "lcsc": "C1525",
+          "partName": "LED4",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C37",
+          "kind": "capacitor",
+          "value": "100nF",
+          "footprint": "0402",
+          "lcsc": "C1525",
+          "partName": "LED5",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "R22",
+          "kind": "resistor",
+          "value": "10k",
+          "footprint": "0402",
+          "lcsc": "C25744",
+          "partName": "ACT PU",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "SW1",
+          "kind": "connector",
+          "value": "ACTION",
+          "footprint": "SMD-4P_6x6mm",
+          "lcsc": "C83916",
+          "partName": "K2-1102SP 6x6",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "C27",
+          "kind": "capacitor",
+          "value": "100nF",
+          "footprint": "0402",
+          "lcsc": "C1525",
+          "partName": "debounce",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "SW2",
+          "kind": "connector",
+          "value": "PWR QON",
+          "footprint": "SMD-4P_5.2x5.2mm",
+          "lcsc": "C42420254",
+          "partName": "Hold 2s ShipMode",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "BZ1",
+          "kind": "connector",
+          "value": "MLT-5020",
+          "footprint": "SMD_5.2x5.2mm",
+          "lcsc": "C94598",
+          "partName": "4kHz ~12Ω",
+          "pins": [
+            {
+              "number": "2",
+              "name": "COIL+",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "1",
+              "name": "COIL-",
+              "side": "bottom",
+              "electricalType": "passive"
+            },
+            {
+              "number": "3",
+              "name": "ANCHOR",
+              "side": "right",
+              "electricalType": "nc"
+            }
+          ]
+        },
+        {
+          "ref": "D6",
+          "kind": "diode",
+          "value": "1N4148WS",
+          "footprint": "SOD-323",
+          "lcsc": "C2128",
+          "partName": "FLYBACK!",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "R33",
+          "kind": "resistor",
+          "value": "1k",
+          "footprint": "0402",
+          "lcsc": "C11702",
+          "partName": "Gate limit",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "R23",
+          "kind": "resistor",
+          "value": "10k",
+          "footprint": "0402",
+          "lcsc": "C25744",
+          "partName": "Gate PD",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "Q4",
+          "kind": "mosfet",
+          "value": "AO3400A",
+          "footprint": "SOT-23",
+          "lcsc": "C20917",
+          "partName": "SOT-23 N-FET",
+          "pins": [
+            {
+              "number": "3",
+              "name": "D",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "1",
+              "name": "G",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "S",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "J4",
+          "kind": "connector",
+          "value": "JST-SH-4P",
+          "footprint": "JST-SH-4P-RA-SMD",
+          "lcsc": "C160404",
+          "partName": "SM04B-SRSS-TB",
+          "pins": [
+            {
+              "number": "1",
+              "name": "3V3_OUT",
+              "side": "top",
+              "electricalType": "power_in"
+            },
+            {
+              "number": "3",
+              "name": "EXT_IO1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "4",
+              "name": "EXT_IO2",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "GND",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "R5",
+          "kind": "resistor",
+          "value": "220R",
+          "footprint": "0402",
+          "lcsc": "C25091",
+          "partName": "IO1 prot",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "R6",
+          "kind": "resistor",
+          "value": "220R",
+          "footprint": "0402",
+          "lcsc": "C25091",
+          "partName": "IO2 prot",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "left",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "right",
+              "electricalType": "passive"
+            }
+          ]
+        },
+        {
+          "ref": "D4",
+          "kind": "tvs",
+          "value": "PESD3V3S1BA",
+          "footprint": "SOD-323",
+          "lcsc": "C7472904",
+          "partName": "3.3V clamp",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        },
+        {
+          "ref": "D5",
+          "kind": "tvs",
+          "value": "PESD3V3S1BA",
+          "footprint": "SOD-323",
+          "lcsc": "C7472904",
+          "partName": "3.3V clamp",
+          "pins": [
+            {
+              "number": "1",
+              "name": "1",
+              "side": "top",
+              "electricalType": "passive"
+            },
+            {
+              "number": "2",
+              "name": "2",
+              "side": "bottom",
+              "electricalType": "gnd"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "nets": [
+    {
+      "name": "VBUS",
+      "kind": "power",
+      "connections": [
+        {
+          "ref": "J1",
+          "pin": "A4/B4"
+        },
+        {
+          "ref": "D1",
+          "pin": "5"
+        },
+        {
+          "ref": "U2",
+          "pin": "1"
+        },
+        {
+          "ref": "U2",
+          "pin": "24"
+        },
+        {
+          "ref": "C32",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "USB_CC1",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "J1",
+          "pin": "A5"
+        },
+        {
+          "ref": "R11",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "USB_CC2",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "J1",
+          "pin": "B5"
+        },
+        {
+          "ref": "R12",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "USB_DP",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "J1",
+          "pin": "A6/B6"
+        },
+        {
+          "ref": "D1",
+          "pin": "1"
+        },
+        {
+          "ref": "D1",
+          "pin": "6"
+        },
+        {
+          "ref": "U1",
+          "pin": "14"
+        }
+      ]
+    },
+    {
+      "name": "USB_DM",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "J1",
+          "pin": "A7/B7"
+        },
+        {
+          "ref": "D1",
+          "pin": "3"
+        },
+        {
+          "ref": "D1",
+          "pin": "4"
+        },
+        {
+          "ref": "U1",
+          "pin": "13"
+        }
+      ]
+    },
+    {
+      "name": "GND",
+      "kind": "gnd",
+      "connections": [
+        {
+          "ref": "J1",
+          "pin": "A1/B1"
+        },
+        {
+          "ref": "J1",
+          "pin": "SHLD"
+        },
+        {
+          "ref": "R11",
+          "pin": "2"
+        },
+        {
+          "ref": "R12",
+          "pin": "2"
+        },
+        {
+          "ref": "D1",
+          "pin": "2"
+        },
+        {
+          "ref": "R28",
+          "pin": "2"
+        },
+        {
+          "ref": "R8",
+          "pin": "2"
+        },
+        {
+          "ref": "Q1",
+          "pin": "3"
+        },
+        {
+          "ref": "C1",
+          "pin": "2"
+        },
+        {
+          "ref": "C2",
+          "pin": "2"
+        },
+        {
+          "ref": "C31",
+          "pin": "2"
+        },
+        {
+          "ref": "C38",
+          "pin": "2"
+        },
+        {
+          "ref": "U2",
+          "pin": "2"
+        },
+        {
+          "ref": "U2",
+          "pin": "9"
+        },
+        {
+          "ref": "U2",
+          "pin": "17"
+        },
+        {
+          "ref": "C32",
+          "pin": "2"
+        },
+        {
+          "ref": "C3",
+          "pin": "2"
+        },
+        {
+          "ref": "C17",
+          "pin": "2"
+        },
+        {
+          "ref": "R35",
+          "pin": "2"
+        },
+        {
+          "ref": "RT1",
+          "pin": "2"
+        },
+        {
+          "ref": "C6",
+          "pin": "2"
+        },
+        {
+          "ref": "U3",
+          "pin": "1"
+        },
+        {
+          "ref": "U3",
+          "pin": "6"
+        },
+        {
+          "ref": "U3",
+          "pin": "4"
+        },
+        {
+          "ref": "C4",
+          "pin": "2"
+        },
+        {
+          "ref": "C19",
+          "pin": "2"
+        },
+        {
+          "ref": "U6",
+          "pin": "13"
+        },
+        {
+          "ref": "U6",
+          "pin": "2"
+        },
+        {
+          "ref": "C39",
+          "pin": "2"
+        },
+        {
+          "ref": "R26",
+          "pin": "2"
+        },
+        {
+          "ref": "C7",
+          "pin": "2"
+        },
+        {
+          "ref": "C9",
+          "pin": "2"
+        },
+        {
+          "ref": "U7",
+          "pin": "2"
+        },
+        {
+          "ref": "C11",
+          "pin": "2"
+        },
+        {
+          "ref": "C12",
+          "pin": "2"
+        },
+        {
+          "ref": "U8",
+          "pin": "4"
+        },
+        {
+          "ref": "R27",
+          "pin": "2"
+        },
+        {
+          "ref": "C8",
+          "pin": "2"
+        },
+        {
+          "ref": "U1",
+          "pin": "1"
+        },
+        {
+          "ref": "C13",
+          "pin": "2"
+        },
+        {
+          "ref": "SW3",
+          "pin": "2"
+        },
+        {
+          "ref": "SW4",
+          "pin": "2"
+        },
+        {
+          "ref": "C5",
+          "pin": "2"
+        },
+        {
+          "ref": "C20",
+          "pin": "2"
+        },
+        {
+          "ref": "U4",
+          "pin": "10"
+        },
+        {
+          "ref": "C21",
+          "pin": "2"
+        },
+        {
+          "ref": "D7",
+          "pin": "2"
+        },
+        {
+          "ref": "J2",
+          "pin": "2"
+        },
+        {
+          "ref": "BT1",
+          "pin": "2"
+        },
+        {
+          "ref": "C23",
+          "pin": "2"
+        },
+        {
+          "ref": "U5",
+          "pin": "6"
+        },
+        {
+          "ref": "C10",
+          "pin": "2"
+        },
+        {
+          "ref": "C22",
+          "pin": "2"
+        },
+        {
+          "ref": "C14",
+          "pin": "2"
+        },
+        {
+          "ref": "C24",
+          "pin": "2"
+        },
+        {
+          "ref": "J_LCD",
+          "pin": "2"
+        },
+        {
+          "ref": "R19",
+          "pin": "2"
+        },
+        {
+          "ref": "J3",
+          "pin": "6"
+        },
+        {
+          "ref": "C16",
+          "pin": "2"
+        },
+        {
+          "ref": "C25",
+          "pin": "2"
+        },
+        {
+          "ref": "U10",
+          "pin": "1"
+        },
+        {
+          "ref": "U10",
+          "pin": "2"
+        },
+        {
+          "ref": "C26",
+          "pin": "2"
+        },
+        {
+          "ref": "LED1",
+          "pin": "4"
+        },
+        {
+          "ref": "LED2",
+          "pin": "4"
+        },
+        {
+          "ref": "LED3",
+          "pin": "4"
+        },
+        {
+          "ref": "LED4",
+          "pin": "4"
+        },
+        {
+          "ref": "LED5",
+          "pin": "4"
+        },
+        {
+          "ref": "C33",
+          "pin": "2"
+        },
+        {
+          "ref": "C34",
+          "pin": "2"
+        },
+        {
+          "ref": "C35",
+          "pin": "2"
+        },
+        {
+          "ref": "C36",
+          "pin": "2"
+        },
+        {
+          "ref": "C37",
+          "pin": "2"
+        },
+        {
+          "ref": "SW1",
+          "pin": "2"
+        },
+        {
+          "ref": "C27",
+          "pin": "2"
+        },
+        {
+          "ref": "SW2",
+          "pin": "2"
+        },
+        {
+          "ref": "R23",
+          "pin": "2"
+        },
+        {
+          "ref": "Q4",
+          "pin": "2"
+        },
+        {
+          "ref": "J4",
+          "pin": "2"
+        },
+        {
+          "ref": "D4",
+          "pin": "2"
+        },
+        {
+          "ref": "D5",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "BAT_RAW",
+      "kind": "power",
+      "connections": [
+        {
+          "ref": "J_BAT",
+          "pin": "1"
+        },
+        {
+          "ref": "F1",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "B_NEG",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "J_BAT",
+          "pin": "2"
+        },
+        {
+          "ref": "D2",
+          "pin": "2"
+        },
+        {
+          "ref": "C18",
+          "pin": "2"
+        },
+        {
+          "ref": "U9",
+          "pin": "6"
+        },
+        {
+          "ref": "Q1",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "BAT_FUSED",
+      "kind": "power",
+      "connections": [
+        {
+          "ref": "F1",
+          "pin": "2"
+        },
+        {
+          "ref": "D2",
+          "pin": "1"
+        },
+        {
+          "ref": "Q2",
+          "pin": "1"
+        },
+        {
+          "ref": "R3",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "VBAT_PROT",
+      "kind": "power",
+      "connections": [
+        {
+          "ref": "Q2",
+          "pin": "5"
+        },
+        {
+          "ref": "C1",
+          "pin": "1"
+        },
+        {
+          "ref": "C2",
+          "pin": "1"
+        },
+        {
+          "ref": "C31",
+          "pin": "1"
+        },
+        {
+          "ref": "C38",
+          "pin": "1"
+        },
+        {
+          "ref": "U2",
+          "pin": "13"
+        },
+        {
+          "ref": "U3",
+          "pin": "2"
+        },
+        {
+          "ref": "U3",
+          "pin": "3"
+        },
+        {
+          "ref": "C4",
+          "pin": "1"
+        },
+        {
+          "ref": "C19",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "RPP_GATE",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "Q2",
+          "pin": "4"
+        },
+        {
+          "ref": "R28",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "DW01_VCC",
+      "kind": "power",
+      "connections": [
+        {
+          "ref": "R3",
+          "pin": "2"
+        },
+        {
+          "ref": "C18",
+          "pin": "1"
+        },
+        {
+          "ref": "U9",
+          "pin": "5"
+        }
+      ]
+    },
+    {
+      "name": "DW01_OC",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U9",
+          "pin": "3"
+        },
+        {
+          "ref": "Q1",
+          "pin": "6"
+        }
+      ]
+    },
+    {
+      "name": "DW01_OD",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U9",
+          "pin": "1"
+        },
+        {
+          "ref": "Q1",
+          "pin": "4"
+        }
+      ]
+    },
+    {
+      "name": "DW01_CS",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U9",
+          "pin": "2"
+        },
+        {
+          "ref": "R8",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CHG_PMID",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U2",
+          "pin": "23"
+        },
+        {
+          "ref": "C3",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "I2C_SCL",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U2",
+          "pin": "5"
+        },
+        {
+          "ref": "U3",
+          "pin": "7"
+        },
+        {
+          "ref": "U1",
+          "pin": "17"
+        },
+        {
+          "ref": "R10",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "I2C_SDA",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U2",
+          "pin": "6"
+        },
+        {
+          "ref": "U3",
+          "pin": "8"
+        },
+        {
+          "ref": "U1",
+          "pin": "12"
+        },
+        {
+          "ref": "R9",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "QON_PWR_BTN",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U2",
+          "pin": "12"
+        },
+        {
+          "ref": "SW2",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "VSYS",
+      "kind": "power",
+      "connections": [
+        {
+          "ref": "U2",
+          "pin": "15"
+        },
+        {
+          "ref": "L1",
+          "pin": "2"
+        },
+        {
+          "ref": "C6",
+          "pin": "1"
+        },
+        {
+          "ref": "U6",
+          "pin": "10"
+        },
+        {
+          "ref": "U6",
+          "pin": "1"
+        },
+        {
+          "ref": "U6",
+          "pin": "12"
+        },
+        {
+          "ref": "C39",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CHG_SW",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U2",
+          "pin": "19"
+        },
+        {
+          "ref": "L1",
+          "pin": "1"
+        },
+        {
+          "ref": "C30",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CHG_BTST",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U2",
+          "pin": "21"
+        },
+        {
+          "ref": "C30",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "CHG_REGN",
+      "kind": "power",
+      "connections": [
+        {
+          "ref": "U2",
+          "pin": "22"
+        },
+        {
+          "ref": "C17",
+          "pin": "1"
+        },
+        {
+          "ref": "R34",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CHG_TS",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U2",
+          "pin": "11"
+        },
+        {
+          "ref": "R34",
+          "pin": "2"
+        },
+        {
+          "ref": "R35",
+          "pin": "1"
+        },
+        {
+          "ref": "RT1",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "BB_FB",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U6",
+          "pin": "3"
+        },
+        {
+          "ref": "R29",
+          "pin": "2"
+        },
+        {
+          "ref": "R26",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "BB_L1",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U6",
+          "pin": "8"
+        },
+        {
+          "ref": "L2",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "BB_L2",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U6",
+          "pin": "6"
+        },
+        {
+          "ref": "L2",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "3V3_SYS",
+      "kind": "power",
+      "connections": [
+        {
+          "ref": "U6",
+          "pin": "4"
+        },
+        {
+          "ref": "R29",
+          "pin": "1"
+        },
+        {
+          "ref": "C7",
+          "pin": "1"
+        },
+        {
+          "ref": "C9",
+          "pin": "1"
+        },
+        {
+          "ref": "FB1",
+          "pin": "1"
+        },
+        {
+          "ref": "U8",
+          "pin": "3"
+        },
+        {
+          "ref": "U8",
+          "pin": "2"
+        },
+        {
+          "ref": "L3",
+          "pin": "1"
+        },
+        {
+          "ref": "U1",
+          "pin": "2"
+        },
+        {
+          "ref": "R13",
+          "pin": "1"
+        },
+        {
+          "ref": "R14",
+          "pin": "1"
+        },
+        {
+          "ref": "R9",
+          "pin": "1"
+        },
+        {
+          "ref": "R10",
+          "pin": "1"
+        },
+        {
+          "ref": "C5",
+          "pin": "1"
+        },
+        {
+          "ref": "C20",
+          "pin": "1"
+        },
+        {
+          "ref": "R7",
+          "pin": "1"
+        },
+        {
+          "ref": "R15",
+          "pin": "1"
+        },
+        {
+          "ref": "R16",
+          "pin": "1"
+        },
+        {
+          "ref": "R17",
+          "pin": "1"
+        },
+        {
+          "ref": "R18",
+          "pin": "1"
+        },
+        {
+          "ref": "J3",
+          "pin": "4"
+        },
+        {
+          "ref": "R20",
+          "pin": "1"
+        },
+        {
+          "ref": "R21",
+          "pin": "1"
+        },
+        {
+          "ref": "R36",
+          "pin": "1"
+        },
+        {
+          "ref": "R37",
+          "pin": "1"
+        },
+        {
+          "ref": "R38",
+          "pin": "1"
+        },
+        {
+          "ref": "C16",
+          "pin": "1"
+        },
+        {
+          "ref": "C25",
+          "pin": "1"
+        },
+        {
+          "ref": "R22",
+          "pin": "1"
+        },
+        {
+          "ref": "BZ1",
+          "pin": "2"
+        },
+        {
+          "ref": "D6",
+          "pin": "1"
+        },
+        {
+          "ref": "J4",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "3V3_RF_IN",
+      "kind": "power",
+      "connections": [
+        {
+          "ref": "FB1",
+          "pin": "2"
+        },
+        {
+          "ref": "U7",
+          "pin": "1"
+        },
+        {
+          "ref": "U7",
+          "pin": "3"
+        },
+        {
+          "ref": "C11",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "3V3_RF",
+      "kind": "power",
+      "connections": [
+        {
+          "ref": "U7",
+          "pin": "5"
+        },
+        {
+          "ref": "C12",
+          "pin": "1"
+        },
+        {
+          "ref": "U4",
+          "pin": "23"
+        },
+        {
+          "ref": "U5",
+          "pin": "8"
+        },
+        {
+          "ref": "U5",
+          "pin": "5"
+        },
+        {
+          "ref": "C10",
+          "pin": "1"
+        },
+        {
+          "ref": "C22",
+          "pin": "1"
+        },
+        {
+          "ref": "C14",
+          "pin": "1"
+        },
+        {
+          "ref": "C24",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "BST_FB",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U8",
+          "pin": "1"
+        },
+        {
+          "ref": "R30",
+          "pin": "2"
+        },
+        {
+          "ref": "R27",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "BST_SW",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U8",
+          "pin": "5"
+        },
+        {
+          "ref": "L3",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "5V_LCD",
+      "kind": "power",
+      "connections": [
+        {
+          "ref": "U8",
+          "pin": "6"
+        },
+        {
+          "ref": "R30",
+          "pin": "1"
+        },
+        {
+          "ref": "C8",
+          "pin": "1"
+        },
+        {
+          "ref": "J_LCD",
+          "pin": "1"
+        },
+        {
+          "ref": "U10",
+          "pin": "5"
+        },
+        {
+          "ref": "C26",
+          "pin": "1"
+        },
+        {
+          "ref": "LED1",
+          "pin": "2"
+        },
+        {
+          "ref": "LED2",
+          "pin": "2"
+        },
+        {
+          "ref": "LED3",
+          "pin": "2"
+        },
+        {
+          "ref": "LED4",
+          "pin": "2"
+        },
+        {
+          "ref": "LED5",
+          "pin": "2"
+        },
+        {
+          "ref": "C33",
+          "pin": "1"
+        },
+        {
+          "ref": "C34",
+          "pin": "1"
+        },
+        {
+          "ref": "C35",
+          "pin": "1"
+        },
+        {
+          "ref": "C36",
+          "pin": "1"
+        },
+        {
+          "ref": "C37",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CHIP_EN",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "3"
+        },
+        {
+          "ref": "R13",
+          "pin": "2"
+        },
+        {
+          "ref": "C13",
+          "pin": "1"
+        },
+        {
+          "ref": "SW3",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "BTN_BOOT",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "27"
+        },
+        {
+          "ref": "R14",
+          "pin": "2"
+        },
+        {
+          "ref": "SW4",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "BUZZER_PWM",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "39"
+        },
+        {
+          "ref": "R33",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "LED_RGB_DATA",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "38"
+        },
+        {
+          "ref": "U10",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "name": "LCD_BL_PWM",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "4"
+        },
+        {
+          "ref": "R32",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "BTN_ACTION",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "5"
+        },
+        {
+          "ref": "R22",
+          "pin": "2"
+        },
+        {
+          "ref": "SW1",
+          "pin": "1"
+        },
+        {
+          "ref": "C27",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "LCD_RST",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "6"
+        },
+        {
+          "ref": "J_LCD",
+          "pin": "4"
+        }
+      ]
+    },
+    {
+      "name": "LCD_DC",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "7"
+        },
+        {
+          "ref": "J_LCD",
+          "pin": "5"
+        }
+      ]
+    },
+    {
+      "name": "LCD_CS",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "18"
+        },
+        {
+          "ref": "J_LCD",
+          "pin": "3"
+        },
+        {
+          "ref": "R16",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "LCD_MOSI",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "19"
+        },
+        {
+          "ref": "J_LCD",
+          "pin": "6"
+        }
+      ]
+    },
+    {
+      "name": "LCD_CLK_MCU",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "20"
+        },
+        {
+          "ref": "R2",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "SPI3_CLK",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "21"
+        },
+        {
+          "ref": "U5",
+          "pin": "13"
+        },
+        {
+          "ref": "J_LCD",
+          "pin": "10"
+        }
+      ]
+    },
+    {
+      "name": "SPI3_MOSI",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "22"
+        },
+        {
+          "ref": "U5",
+          "pin": "14"
+        },
+        {
+          "ref": "J_LCD",
+          "pin": "12"
+        }
+      ]
+    },
+    {
+      "name": "SPI3_MISO",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "8"
+        },
+        {
+          "ref": "U5",
+          "pin": "1"
+        },
+        {
+          "ref": "J_LCD",
+          "pin": "13"
+        }
+      ]
+    },
+    {
+      "name": "TOUCH_CS",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "9"
+        },
+        {
+          "ref": "J_LCD",
+          "pin": "11"
+        },
+        {
+          "ref": "R17",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "TOUCH_IRQ",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "23"
+        },
+        {
+          "ref": "J_LCD",
+          "pin": "14"
+        },
+        {
+          "ref": "R18",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "IMU_CS",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "31"
+        },
+        {
+          "ref": "U5",
+          "pin": "12"
+        },
+        {
+          "ref": "R15",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "IMU_INT1",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "32"
+        },
+        {
+          "ref": "U5",
+          "pin": "4"
+        }
+      ]
+    },
+    {
+      "name": "GPS_TXD",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "10"
+        },
+        {
+          "ref": "U4",
+          "pin": "20"
+        }
+      ]
+    },
+    {
+      "name": "GPS_RXD_MCU",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "11"
+        },
+        {
+          "ref": "R4",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "GPS_PPS",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "33"
+        },
+        {
+          "ref": "U4",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "name": "GPS_RST_N",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "34"
+        },
+        {
+          "ref": "U4",
+          "pin": "8"
+        }
+      ]
+    },
+    {
+      "name": "SD_CLK",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "35"
+        },
+        {
+          "ref": "J3",
+          "pin": "5"
+        }
+      ]
+    },
+    {
+      "name": "SD_CMD",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "24"
+        },
+        {
+          "ref": "J3",
+          "pin": "3"
+        },
+        {
+          "ref": "R20",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "SD_D0",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "25"
+        },
+        {
+          "ref": "J3",
+          "pin": "7"
+        },
+        {
+          "ref": "R21",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "EXT_IO1_MCU",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "37"
+        },
+        {
+          "ref": "R5",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "EXT_IO2_MCU",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U1",
+          "pin": "36"
+        },
+        {
+          "ref": "R6",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "V_BCKP",
+      "kind": "power",
+      "connections": [
+        {
+          "ref": "U4",
+          "pin": "22"
+        },
+        {
+          "ref": "D3",
+          "pin": "3"
+        },
+        {
+          "ref": "C23",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "GPS_RXD",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U4",
+          "pin": "21"
+        },
+        {
+          "ref": "R4",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "VCC_RF",
+      "kind": "power",
+      "connections": [
+        {
+          "ref": "U4",
+          "pin": "9"
+        },
+        {
+          "ref": "R1",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "GNSS_RF_IN",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U4",
+          "pin": "11"
+        },
+        {
+          "ref": "C15",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "GNSS_BIAS_NODE",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "R1",
+          "pin": "2"
+        },
+        {
+          "ref": "C21",
+          "pin": "1"
+        },
+        {
+          "ref": "L4",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "GNSS_RF_ANT",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "L4",
+          "pin": "2"
+        },
+        {
+          "ref": "C15",
+          "pin": "2"
+        },
+        {
+          "ref": "D7",
+          "pin": "1"
+        },
+        {
+          "ref": "J2",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "GNSS_BCKP_CHG",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "R7",
+          "pin": "2"
+        },
+        {
+          "ref": "D3",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "GNSS_BCKP_CELL",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "BT1",
+          "pin": "1"
+        },
+        {
+          "ref": "D3",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "LCD_CLK",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "J_LCD",
+          "pin": "7"
+        },
+        {
+          "ref": "R2",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "LCD_LED",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "J_LCD",
+          "pin": "8"
+        },
+        {
+          "ref": "R32",
+          "pin": "2"
+        },
+        {
+          "ref": "R19",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "SD_D1",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "J3",
+          "pin": "8"
+        },
+        {
+          "ref": "R36",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "SD_D2",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "J3",
+          "pin": "1"
+        },
+        {
+          "ref": "R37",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "SD_D3",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "J3",
+          "pin": "2"
+        },
+        {
+          "ref": "R38",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "LED_5V_PRE",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "U10",
+          "pin": "4"
+        },
+        {
+          "ref": "R31",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "LED_5V_DIN",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "R31",
+          "pin": "2"
+        },
+        {
+          "ref": "LED1",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "LED_CHAIN_12",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "LED1",
+          "pin": "3"
+        },
+        {
+          "ref": "LED2",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "LED_CHAIN_23",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "LED2",
+          "pin": "3"
+        },
+        {
+          "ref": "LED3",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "LED_CHAIN_34",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "LED3",
+          "pin": "3"
+        },
+        {
+          "ref": "LED4",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "LED_CHAIN_45",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "LED4",
+          "pin": "3"
+        },
+        {
+          "ref": "LED5",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "BUZZER_DRV",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "BZ1",
+          "pin": "1"
+        },
+        {
+          "ref": "D6",
+          "pin": "2"
+        },
+        {
+          "ref": "Q4",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "name": "BUZZER_GATE",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "R33",
+          "pin": "2"
+        },
+        {
+          "ref": "R23",
+          "pin": "1"
+        },
+        {
+          "ref": "Q4",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "EXT_IO1",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "J4",
+          "pin": "3"
+        },
+        {
+          "ref": "R5",
+          "pin": "2"
+        },
+        {
+          "ref": "D4",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "EXT_IO2",
+      "kind": "signal",
+      "connections": [
+        {
+          "ref": "J4",
+          "pin": "4"
+        },
+        {
+          "ref": "R6",
+          "pin": "2"
+        },
+        {
+          "ref": "D5",
+          "pin": "1"
+        }
+      ]
+    }
+  ]
+}

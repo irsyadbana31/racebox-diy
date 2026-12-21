@@ -1,0 +1,6 @@
+RaceBox DIY Compact — Schematic v3 / Blueprint v2 ERC Verification Report
+Generated: 2026-12-22 | Source: racebox-diy-schematic-v3.mjs (Single Source of Truth)
+Total blocks (sheets): 6 | Total symbols: 117 | Total nets: 83
+Electrical Errors: 0 | Electrical Warnings: 2
+  [WARN] ERC_MISSING_POWER_SOURCE: Power net "DW01_VCC" has power_in loads but no power_out source.
+  [WARN] ASSERT_IC_DECOUPLING: IC U9 (DW01A) on rail "DW01_VCC" has no decoupling capacitor to GND in block "sheet1_input_protection".

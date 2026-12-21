@@ -1,0 +1,483 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1650 1167" width="1650" height="1167" style="background:#ffffff;">
+<rect x="0" y="0" width="1650" height="1167" fill="#ffffff"/>
+<rect x="10" y="10" width="1630" height="1147" fill="none" stroke="#991b1b" stroke-width="1.6"/>
+<rect x="26" y="26" width="1598" height="1115" fill="none" stroke="#991b1b" stroke-width="1.1"/>
+<text x="159.16666666666666" y="22" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">1</text>
+<text x="159.16666666666666" y="1153" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">1</text>
+<line x1="292.3333333333333" y1="10" x2="292.3333333333333" y2="26" stroke="#991b1b" stroke-width="0.9"/>
+<line x1="292.3333333333333" y1="1141" x2="292.3333333333333" y2="1157" stroke="#991b1b" stroke-width="0.9"/>
+<text x="425.5" y="22" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">2</text>
+<text x="425.5" y="1153" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">2</text>
+<line x1="558.6666666666666" y1="10" x2="558.6666666666666" y2="26" stroke="#991b1b" stroke-width="0.9"/>
+<line x1="558.6666666666666" y1="1141" x2="558.6666666666666" y2="1157" stroke="#991b1b" stroke-width="0.9"/>
+<text x="691.8333333333333" y="22" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">3</text>
+<text x="691.8333333333333" y="1153" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">3</text>
+<line x1="825" y1="10" x2="825" y2="26" stroke="#991b1b" stroke-width="0.9"/>
+<line x1="825" y1="1141" x2="825" y2="1157" stroke="#991b1b" stroke-width="0.9"/>
+<text x="958.1666666666666" y="22" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">4</text>
+<text x="958.1666666666666" y="1153" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">4</text>
+<line x1="1091.3333333333333" y1="10" x2="1091.3333333333333" y2="26" stroke="#991b1b" stroke-width="0.9"/>
+<line x1="1091.3333333333333" y1="1141" x2="1091.3333333333333" y2="1157" stroke="#991b1b" stroke-width="0.9"/>
+<text x="1224.5" y="22" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">5</text>
+<text x="1224.5" y="1153" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">5</text>
+<line x1="1357.6666666666667" y1="10" x2="1357.6666666666667" y2="26" stroke="#991b1b" stroke-width="0.9"/>
+<line x1="1357.6666666666667" y1="1141" x2="1357.6666666666667" y2="1157" stroke="#991b1b" stroke-width="0.9"/>
+<text x="1490.8333333333335" y="22" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">6</text>
+<text x="1490.8333333333335" y="1153" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">6</text>
+<text x="18" y="168.875" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">A</text>
+<text x="1632" y="168.875" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">A</text>
+<line x1="10" y1="304.75" x2="26" y2="304.75" stroke="#991b1b" stroke-width="0.9"/>
+<line x1="1624" y1="304.75" x2="1640" y2="304.75" stroke="#991b1b" stroke-width="0.9"/>
+<text x="18" y="447.625" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">B</text>
+<text x="1632" y="447.625" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">B</text>
+<line x1="10" y1="583.5" x2="26" y2="583.5" stroke="#991b1b" stroke-width="0.9"/>
+<line x1="1624" y1="583.5" x2="1640" y2="583.5" stroke="#991b1b" stroke-width="0.9"/>
+<text x="18" y="726.375" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">C</text>
+<text x="1632" y="726.375" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">C</text>
+<line x1="10" y1="862.25" x2="26" y2="862.25" stroke="#991b1b" stroke-width="0.9"/>
+<line x1="1624" y1="862.25" x2="1640" y2="862.25" stroke="#991b1b" stroke-width="0.9"/>
+<text x="18" y="1005.125" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">D</text>
+<text x="1632" y="1005.125" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">D</text>
+<text x="50" y="48" font-size="15.5" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">SHEET 1/6: USB-C Input, ESD &amp; 21700 Removable Battery Protection</text>
+<text x="50" y="60" font-size="9.2" fill="#475569" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">Bidirectional charge/discharge safe protection (PTC + SS34 crowbar + DW01A/FS8205A)</text>
+<rect x="50" y="65" width="690" height="420" rx="5" fill="#f8fafc" fill-opacity="0.45" stroke="#475569" stroke-width="1.2" stroke-dasharray="7 4"/>
+<rect x="62" y="73" width="236.79999999999998" height="20" rx="3" fill="#eff6ff" stroke="#bfdbfe" stroke-width="0.8"/>
+<text x="72" y="87" font-size="11" font-weight="bold" fill="#1e40af" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">USB-C INPUT &amp; ESD PROTECTION</text>
+<rect x="780" y="65" width="820" height="420" rx="5" fill="#f8fafc" fill-opacity="0.45" stroke="#475569" stroke-width="1.2" stroke-dasharray="7 4"/>
+<rect x="792" y="73" width="411.59999999999997" height="20" rx="3" fill="#eff6ff" stroke="#bfdbfe" stroke-width="0.8"/>
+<text x="802" y="87" font-size="11" font-weight="bold" fill="#1e40af" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">21700 TERMINAL, PTC FUSE &amp; REVERSE-POLARITY CROWBAR</text>
+<rect x="50" y="520" width="960" height="375" rx="5" fill="#f8fafc" fill-opacity="0.45" stroke="#475569" stroke-width="1.2" stroke-dasharray="7 4"/>
+<rect x="62" y="528" width="442" height="20" rx="3" fill="#eff6ff" stroke="#bfdbfe" stroke-width="0.8"/>
+<text x="72" y="542" font-size="11" font-weight="bold" fill="#1e40af" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">1S LI-ION PROTECTION (DW01A + FS8205A — B_NEG ISOLATED)</text>
+<rect x="1050" y="520" width="550" height="375" rx="5" fill="#f8fafc" fill-opacity="0.45" stroke="#475569" stroke-width="1.2" stroke-dasharray="7 4"/>
+<rect x="1062" y="528" width="229.2" height="20" rx="3" fill="#eff6ff" stroke="#bfdbfe" stroke-width="0.8"/>
+<text x="1072" y="542" font-size="11" font-weight="bold" fill="#1e40af" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">ANTI-VIBRATION HOLD-UP BANK</text>
+<path d="M 210 155 L 210 120" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 190 355 L 190 390" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 235 355 L 235 390" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 270 195 L 350 195" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 350 235 L 350 260" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 270 225 L 420 225" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 420 265 L 420 290" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 270 270 L 525 270" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 270 310 L 525 310" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 585 235 L 585 200" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 585 355 L 585 390" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 645 270 L 670 270" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 645 310 L 670 310" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 995 220 L 1070 220" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1110 220 L 1365 220" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1245 220 L 1245 260" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1245 300 L 1245 345" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 995 260 L 1040 260" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1500 220 L 1525 220" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1430 275 L 1430 315" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1430 355 L 1430 385" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 130 630 L 165 630" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 205 630 L 370 630" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 295 630 L 295 675" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 295 715 L 295 790" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 415 740 L 415 790" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 495 635 L 730 635" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 495 675 L 730 675" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 495 715 L 560 715" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 600 715 L 640 715" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 865 640 L 905 640" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 865 685 L 905 685" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1160 630 L 1160 595 L 1480 595 L 1480 630" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1270 630 L 1270 595" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1380 630 L 1380 595" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1325 595 L 1325 575" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1160 670 L 1160 720 L 1480 720 L 1480 670" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1270 670 L 1270 720" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1380 670 L 1380 720" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1325 720 L 1325 750" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="comp" data-ref="J1">
+<rect x="152" y="157" width="120" height="200" rx="3" fill="#e2e8f0" opacity="0.65"/>
+<rect x="150" y="155" width="120" height="200" rx="3" fill="#fffdf7" stroke="#1e293b" stroke-width="1.6"/>
+<text x="200" y="134" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">J1</text>
+<text x="200" y="145" font-size="7.8" fill="#64748b" text-anchor="end" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">C2765186</text>
+<text x="220" y="139" font-size="9.8" font-weight="600" fill="#1d4ed8" text-anchor="start" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">TYPE-C-16P</text>
+<text x="249" y="368" font-size="7.8" font-style="italic" fill="#475569" text-anchor="start" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">16P SMD</text>
+<line x1="210" y1="155" x2="210" y2="149" stroke="#15803d" stroke-width="1.3"/>
+<text x="210" y="167" font-size="8.7" fill="#0f172a" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">VBUS</text>
+<text x="214" y="148" font-size="7.2" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">A4/B4</text>
+<line x1="270" y1="195" x2="276" y2="195" stroke="#15803d" stroke-width="1.3"/>
+<text x="264" y="198.5" font-size="9.5" fill="#0f172a" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">CC1</text>
+<text x="278" y="191.5" font-size="7.6" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">A5</text>
+<line x1="270" y1="225" x2="276" y2="225" stroke="#15803d" stroke-width="1.3"/>
+<text x="264" y="228.5" font-size="9.5" fill="#0f172a" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">CC2</text>
+<text x="278" y="221.5" font-size="7.6" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">B5</text>
+<line x1="270" y1="270" x2="276" y2="270" stroke="#15803d" stroke-width="1.3"/>
+<text x="264" y="273.5" font-size="9.5" fill="#0f172a" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">D+</text>
+<text x="278" y="266.5" font-size="7.6" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">A6/B6</text>
+<line x1="270" y1="310" x2="276" y2="310" stroke="#15803d" stroke-width="1.3"/>
+<text x="264" y="313.5" font-size="9.5" fill="#0f172a" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">D-</text>
+<text x="278" y="306.5" font-size="7.6" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">A7/B7</text>
+<line x1="190" y1="355" x2="190" y2="361" stroke="#15803d" stroke-width="1.3"/>
+<text x="190" y="350" font-size="8.7" fill="#0f172a" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">GND</text>
+<text x="195" y="365" font-size="7.2" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">A1/B1</text>
+<line x1="235" y1="355" x2="235" y2="361" stroke="#15803d" stroke-width="1.3"/>
+<text x="235" y="350" font-size="8.7" fill="#0f172a" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">SH</text>
+<text x="240" y="365" font-size="7.2" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">SHLD</text>
+</g>
+<g class="comp" data-ref="R11">
+<path d="M 350 195 L 350 202 L 355 205 L 345 210 L 355 215 L 345 220 L 355 225 L 350 228 L 350 235" fill="none" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="359" y="211" font-size="9.2" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">R11</text>
+<text x="359" y="221" font-size="8.4" fill="#1d4ed8" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">5.1k 1%</text>
+<text x="359" y="231" font-size="7.2" font-style="italic" fill="#64748b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">CC1 Rd</text>
+</g>
+<g class="comp" data-ref="R12">
+<path d="M 420 225 L 420 232 L 425 235 L 415 240 L 425 245 L 415 250 L 425 255 L 420 258 L 420 265" fill="none" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="429" y="241" font-size="9.2" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">R12</text>
+<text x="429" y="251" font-size="8.4" fill="#1d4ed8" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">5.1k 1%</text>
+<text x="429" y="261" font-size="7.2" font-style="italic" fill="#64748b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">CC2 Rd</text>
+</g>
+<g class="comp" data-ref="D1">
+<rect x="527" y="237" width="120" height="120" rx="3" fill="#e2e8f0" opacity="0.65"/>
+<rect x="525" y="235" width="120" height="120" rx="3" fill="#fffdf7" stroke="#1e293b" stroke-width="1.6"/>
+<text x="575" y="214" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">D1</text>
+<text x="575" y="225" font-size="7.8" fill="#64748b" text-anchor="end" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">C7519</text>
+<text x="595" y="219" font-size="9.8" font-weight="600" fill="#1d4ed8" text-anchor="start" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">USBLC6-2SC6</text>
+<text x="573" y="368" font-size="7.8" font-style="italic" fill="#475569" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">Flow-through ESD</text>
+<line x1="585" y1="235" x2="585" y2="229" stroke="#15803d" stroke-width="1.3"/>
+<text x="585" y="247" font-size="8.7" fill="#0f172a" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">VBUS</text>
+<text x="589" y="228" font-size="7.2" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">5</text>
+<line x1="525" y1="270" x2="519" y2="270" stroke="#15803d" stroke-width="1.3"/>
+<text x="531" y="273.5" font-size="9.5" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">IO1_A</text>
+<text x="517" y="266.5" font-size="7.6" fill="#475569" text-anchor="end" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">1</text>
+<line x1="525" y1="310" x2="519" y2="310" stroke="#15803d" stroke-width="1.3"/>
+<text x="531" y="313.5" font-size="9.5" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">IO2_A</text>
+<text x="517" y="306.5" font-size="7.6" fill="#475569" text-anchor="end" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">3</text>
+<line x1="645" y1="270" x2="651" y2="270" stroke="#15803d" stroke-width="1.3"/>
+<text x="639" y="273.5" font-size="9.5" fill="#0f172a" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">IO1_B</text>
+<text x="653" y="266.5" font-size="7.6" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">6</text>
+<line x1="645" y1="310" x2="651" y2="310" stroke="#15803d" stroke-width="1.3"/>
+<text x="639" y="313.5" font-size="9.5" fill="#0f172a" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">IO2_B</text>
+<text x="653" y="306.5" font-size="7.6" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">4</text>
+<line x1="585" y1="355" x2="585" y2="361" stroke="#15803d" stroke-width="1.3"/>
+<text x="585" y="350" font-size="8.7" fill="#0f172a" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">GND</text>
+<text x="590" y="365" font-size="7.2" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">2</text>
+</g>
+<g class="comp" data-ref="J_BAT">
+<rect x="867" y="187" width="130" height="110" rx="3" fill="#e2e8f0" opacity="0.65"/>
+<rect x="865" y="185" width="130" height="110" rx="3" fill="#fffdf7" stroke="#1e293b" stroke-width="1.6"/>
+<text x="865" y="163" font-size="11" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">J_BAT</text>
+<text x="909" y="163" font-size="10.2" font-weight="600" fill="#1d4ed8" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">21700_PADS</text>
+<text x="865" y="175" font-size="7.8" font-weight="bold" fill="#b45309" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">MANUAL / NON-PCBA</text>
+<text x="930" y="308" font-size="8.1" font-style="italic" fill="#475569" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">Case Clips 20AWG</text>
+<line x1="995" y1="220" x2="1001" y2="220" stroke="#15803d" stroke-width="1.3"/>
+<text x="989" y="223.5" font-size="9.5" fill="#0f172a" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">CELL+</text>
+<text x="1003" y="216.5" font-size="7.6" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">1</text>
+<line x1="995" y1="260" x2="1001" y2="260" stroke="#15803d" stroke-width="1.3"/>
+<text x="989" y="263.5" font-size="9.5" fill="#0f172a" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">CELL-</text>
+<text x="1003" y="256.5" font-size="7.6" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">2</text>
+</g>
+<g class="comp" data-ref="F1">
+<rect x="1074" y="213" width="32" height="14" rx="2" fill="#fffdf7" stroke="#1e293b" stroke-width="1.5"/>
+<path d="M 1070 220 L 1074 220 C 1082 211, 1090 229, 1106 220 L 1110 220" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<text x="1090" y="208" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">F1</text>
+<text x="1090" y="239" font-size="8.2" fill="#1d4ed8" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">PTC 2.5A/6V</text>
+<text x="1090" y="249" font-size="7.2" font-style="italic" fill="#64748b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">SMD1206P250TF</text>
+</g>
+<g class="comp" data-ref="D2">
+<line x1="1245" y1="260" x2="1245" y2="272" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="1236" y1="272" x2="1254" y2="272" stroke="#1e293b" stroke-width="2.1"/>
+<polygon points="1245,272 1237,287 1253,287" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="1245" y1="287" x2="1245" y2="300" stroke="#1e293b" stroke-width="1.5"/>
+<path d="M 1236 272 L 1236 275 L 1233 275 M 1254 272 L 1254 269 L 1257 269" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+<text x="1259" y="276" font-size="9.2" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">D2</text>
+<text x="1259" y="286" font-size="8.2" fill="#1d4ed8" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">SS34 3A/40V</text>
+<text x="1259" y="296" font-size="7.2" font-style="italic" fill="#64748b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">Crowbar (A=B_NEG, K=BAT+)</text>
+</g>
+<g class="comp" data-ref="Q2">
+<rect x="1367" y="167" width="135" height="110" rx="3" fill="#e2e8f0" opacity="0.65"/>
+<rect x="1365" y="165" width="135" height="110" rx="3" fill="#fffdf7" stroke="#1e293b" stroke-width="1.6"/>
+<text x="1365" y="143" font-size="11" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">Q2</text>
+<text x="1387.4" y="143" font-size="10.2" font-weight="600" fill="#1d4ed8" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">AO4407A</text>
+<text x="1365" y="155" font-size="8" fill="#64748b" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">C16072</text>
+<text x="1418" y="288" font-size="7.8" font-style="italic" fill="#475569" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">SOIC-8 (All parallel pins)</text>
+<line x1="1365" y1="220" x2="1359" y2="220" stroke="#15803d" stroke-width="1.3"/>
+<text x="1371" y="223.5" font-size="9.5" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">SRC</text>
+<text x="1357" y="216.5" font-size="7.6" fill="#475569" text-anchor="end" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">1,2,3</text>
+<line x1="1500" y1="220" x2="1506" y2="220" stroke="#15803d" stroke-width="1.3"/>
+<text x="1494" y="223.5" font-size="9.5" fill="#0f172a" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">DRN</text>
+<text x="1508" y="216.5" font-size="7.6" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">5,6,7,8</text>
+<line x1="1430" y1="275" x2="1430" y2="281" stroke="#15803d" stroke-width="1.3"/>
+<text x="1430" y="270" font-size="8.7" fill="#0f172a" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">GATE</text>
+<text x="1435" y="285" font-size="7.2" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">4</text>
+</g>
+<g class="comp" data-ref="R28">
+<path d="M 1430 315 L 1430 322 L 1435 325 L 1425 330 L 1435 335 L 1425 340 L 1435 345 L 1430 348 L 1430 355" fill="none" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="1439" y="331" font-size="9.2" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">R28</text>
+<text x="1439" y="341" font-size="8.4" fill="#1d4ed8" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">100k</text>
+<text x="1439" y="351" font-size="7.2" font-style="italic" fill="#64748b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">Gate PD</text>
+</g>
+<g class="comp" data-ref="R3">
+<path d="M 165 630 L 172 630 L 175 625 L 180 635 L 185 625 L 190 635 L 195 625 L 198 630 L 205 630" fill="none" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="185" y="620" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">R3</text>
+<text x="185" y="645" font-size="8.6" fill="#1d4ed8" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">100R</text>
+<text x="185" y="655" font-size="7.2" font-style="italic" fill="#64748b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">VCC filter</text>
+</g>
+<g class="comp" data-ref="C18">
+<line x1="295" y1="675" x2="295" y2="691" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="285" y1="691" x2="305" y2="691" stroke="#1e293b" stroke-width="2.1"/>
+<line x1="285" y1="699" x2="305" y2="699" stroke="#1e293b" stroke-width="2.1"/>
+<line x1="295" y1="699" x2="295" y2="715" stroke="#1e293b" stroke-width="1.5"/>
+<text x="308" y="692" font-size="9.2" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">C18</text>
+<text x="308" y="702" font-size="8.2" fill="#1d4ed8" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">100nF</text>
+<text x="308" y="712" font-size="7.2" font-style="italic" fill="#64748b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">to B_NEG!</text>
+</g>
+<g class="comp" data-ref="U9">
+<rect x="372" y="607" width="125" height="135" rx="3" fill="#e2e8f0" opacity="0.65"/>
+<rect x="370" y="605" width="125" height="135" rx="3" fill="#fffdf7" stroke="#1e293b" stroke-width="1.6"/>
+<text x="370" y="583" font-size="11" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">U9</text>
+<text x="392.4" y="583" font-size="10.2" font-weight="600" fill="#1d4ed8" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">DW01A</text>
+<text x="370" y="595" font-size="8" fill="#64748b" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">C351410</text>
+<text x="474" y="753" font-size="7.8" font-style="italic" fill="#475569" text-anchor="start" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">SOT-23-6L</text>
+<line x1="370" y1="630" x2="364" y2="630" stroke="#15803d" stroke-width="1.3"/>
+<text x="376" y="633.5" font-size="9.5" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">VCC</text>
+<text x="362" y="626.5" font-size="7.6" fill="#475569" text-anchor="end" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">5</text>
+<line x1="415" y1="740" x2="415" y2="746" stroke="#15803d" stroke-width="1.3"/>
+<text x="415" y="735" font-size="8.7" fill="#0f172a" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">GND</text>
+<text x="420" y="750" font-size="7.2" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">6</text>
+<line x1="460" y1="740" x2="460" y2="746" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="460" y="735" font-size="8.7" fill="#64748b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">TD</text>
+<text x="465" y="750" font-size="7.2" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">4</text>
+<g stroke="#dc2626" stroke-width="1.6" stroke-linecap="round"><line x1="456" y1="746" x2="464" y2="754"/><line x1="464" y1="746" x2="456" y2="754"/></g>
+<line x1="495" y1="635" x2="501" y2="635" stroke="#15803d" stroke-width="1.3"/>
+<text x="489" y="638.5" font-size="9.5" fill="#0f172a" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">OC</text>
+<text x="503" y="631.5" font-size="7.6" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">3</text>
+<line x1="495" y1="675" x2="501" y2="675" stroke="#15803d" stroke-width="1.3"/>
+<text x="489" y="678.5" font-size="9.5" fill="#0f172a" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">OD</text>
+<text x="503" y="671.5" font-size="7.6" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">1</text>
+<line x1="495" y1="715" x2="501" y2="715" stroke="#15803d" stroke-width="1.3"/>
+<text x="489" y="718.5" font-size="9.5" fill="#0f172a" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">CS</text>
+<text x="503" y="711.5" font-size="7.6" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">2</text>
+</g>
+<g class="comp" data-ref="R8">
+<path d="M 560 715 L 567 715 L 570 710 L 575 720 L 580 710 L 585 720 L 590 710 L 593 715 L 600 715" fill="none" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="580" y="705" font-size="9.5" font-weight="bold" fill="#0f172a" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">R8</text>
+<text x="580" y="730" font-size="8.6" fill="#1d4ed8" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">1k</text>
+<text x="580" y="740" font-size="7.2" font-style="italic" fill="#64748b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">CS sense to GND</text>
+</g>
+<g class="comp" data-ref="Q1">
+<rect x="732" y="607" width="135" height="140" rx="3" fill="#e2e8f0" opacity="0.65"/>
+<rect x="730" y="605" width="135" height="140" rx="3" fill="#fffdf7" stroke="#1e293b" stroke-width="1.6"/>
+<text x="730" y="583" font-size="11" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">Q1</text>
+<text x="752.4" y="583" font-size="10.2" font-weight="600" fill="#1d4ed8" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">FS8205A</text>
+<text x="730" y="595" font-size="8" fill="#64748b" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">C908265</text>
+<text x="783" y="758" font-size="7.8" font-style="italic" fill="#475569" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">Dual N-MOS (SOT-23-6L)</text>
+<line x1="730" y1="635" x2="724" y2="635" stroke="#15803d" stroke-width="1.3"/>
+<text x="736" y="638.5" font-size="9.5" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">G1 (CHG)</text>
+<text x="722" y="631.5" font-size="7.6" fill="#475569" text-anchor="end" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">6</text>
+<line x1="730" y1="675" x2="724" y2="675" stroke="#15803d" stroke-width="1.3"/>
+<text x="736" y="678.5" font-size="9.5" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">G2 (DSG)</text>
+<text x="722" y="671.5" font-size="7.6" fill="#475569" text-anchor="end" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">4</text>
+<line x1="865" y1="640" x2="871" y2="640" stroke="#15803d" stroke-width="1.3"/>
+<text x="859" y="643.5" font-size="9.5" fill="#0f172a" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">S1 (B-)</text>
+<text x="873" y="636.5" font-size="7.6" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">1</text>
+<line x1="865" y1="685" x2="871" y2="685" stroke="#15803d" stroke-width="1.3"/>
+<text x="859" y="688.5" font-size="9.5" fill="#0f172a" text-anchor="end" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">S2 (P-)</text>
+<text x="873" y="681.5" font-size="7.6" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">3</text>
+<line x1="795" y1="745" x2="795" y2="751" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="795" y="740" font-size="8.7" fill="#64748b" text-anchor="middle" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">D1/D2</text>
+<text x="800" y="755" font-size="7.2" fill="#475569" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">2,5</text>
+<g stroke="#dc2626" stroke-width="1.6" stroke-linecap="round"><line x1="791" y1="751" x2="799" y2="759"/><line x1="799" y1="751" x2="791" y2="759"/></g>
+</g>
+<g class="comp" data-ref="C1">
+<line x1="1160" y1="630" x2="1160" y2="646" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="1150" y1="646" x2="1170" y2="646" stroke="#1e293b" stroke-width="2.1"/>
+<path d="M 1150 656 Q 1160 651 1170 656" fill="none" stroke="#1e293b" stroke-width="2.1"/>
+<text x="1146" y="643" font-size="9" font-weight="bold" fill="#b91c1c" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">+</text>
+<line x1="1160" y1="654" x2="1160" y2="670" stroke="#1e293b" stroke-width="1.5"/>
+<text x="1173" y="647" font-size="9.2" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">C1</text>
+<text x="1173" y="657" font-size="8.2" fill="#1d4ed8" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">100uF 10V</text>
+<text x="1173" y="667" font-size="7.2" font-style="italic" fill="#64748b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">Tantalum B</text>
+</g>
+<g class="comp" data-ref="C2">
+<line x1="1270" y1="630" x2="1270" y2="646" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="1260" y1="646" x2="1280" y2="646" stroke="#1e293b" stroke-width="2.1"/>
+<path d="M 1260 656 Q 1270 651 1280 656" fill="none" stroke="#1e293b" stroke-width="2.1"/>
+<text x="1256" y="643" font-size="9" font-weight="bold" fill="#b91c1c" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">+</text>
+<line x1="1270" y1="654" x2="1270" y2="670" stroke="#1e293b" stroke-width="1.5"/>
+<text x="1283" y="647" font-size="9.2" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">C2</text>
+<text x="1283" y="657" font-size="8.2" fill="#1d4ed8" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">100uF 10V</text>
+<text x="1283" y="667" font-size="7.2" font-style="italic" fill="#64748b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">Tantalum B</text>
+</g>
+<g class="comp" data-ref="C31">
+<line x1="1380" y1="630" x2="1380" y2="646" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="1370" y1="646" x2="1390" y2="646" stroke="#1e293b" stroke-width="2.1"/>
+<line x1="1370" y1="654" x2="1390" y2="654" stroke="#1e293b" stroke-width="2.1"/>
+<line x1="1380" y1="654" x2="1380" y2="670" stroke="#1e293b" stroke-width="1.5"/>
+<text x="1393" y="647" font-size="9.2" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">C31</text>
+<text x="1393" y="657" font-size="8.2" fill="#1d4ed8" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">10uF 25V</text>
+<text x="1393" y="667" font-size="7.2" font-style="italic" fill="#64748b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">MLCC 0805</text>
+</g>
+<g class="comp" data-ref="C38">
+<line x1="1480" y1="630" x2="1480" y2="646" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="1470" y1="646" x2="1490" y2="646" stroke="#1e293b" stroke-width="2.1"/>
+<line x1="1470" y1="654" x2="1490" y2="654" stroke="#1e293b" stroke-width="2.1"/>
+<line x1="1480" y1="654" x2="1480" y2="670" stroke="#1e293b" stroke-width="1.5"/>
+<text x="1493" y="647" font-size="9.2" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">C38</text>
+<text x="1493" y="657" font-size="8.2" fill="#1d4ed8" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">100nF</text>
+<text x="1493" y="667" font-size="7.2" font-style="italic" fill="#64748b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">HF bypass</text>
+</g>
+<circle cx="1245" cy="220" r="3.2" fill="#166534"/>
+<circle cx="295" cy="630" r="3.2" fill="#166534"/>
+<circle cx="1270" cy="595" r="3.2" fill="#166534"/>
+<circle cx="1380" cy="595" r="3.2" fill="#166534"/>
+<circle cx="1325" cy="595" r="3.2" fill="#166534"/>
+<circle cx="1270" cy="720" r="3.2" fill="#166534"/>
+<circle cx="1380" cy="720" r="3.2" fill="#166534"/>
+<circle cx="1325" cy="720" r="3.2" fill="#166534"/>
+<g class="flag-pwr">
+<line x1="210" y1="120" x2="210" y2="110" stroke="#b91c1c" stroke-width="1.5"/>
+<line x1="201" y1="110" x2="219" y2="110" stroke="#b91c1c" stroke-width="2.1"/>
+<text x="210" y="106" font-size="8.6" font-weight="bold" fill="#b91c1c" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">VBUS</text>
+</g>
+<g class="flag-gnd">
+<line x1="190" y1="390" x2="190" y2="397" stroke="#15803d" stroke-width="1.4"/>
+<line x1="181" y1="397" x2="199" y2="397" stroke="#15803d" stroke-width="1.9"/>
+<line x1="184.5" y1="401" x2="195.5" y2="401" stroke="#15803d" stroke-width="1.6"/>
+<line x1="188" y1="405" x2="192" y2="405" stroke="#15803d" stroke-width="1.3"/>
+<text x="190" y="413" font-size="6.8" fill="#15803d" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">GND</text>
+</g>
+<g class="flag-gnd">
+<line x1="235" y1="390" x2="235" y2="397" stroke="#15803d" stroke-width="1.4"/>
+<line x1="226" y1="397" x2="244" y2="397" stroke="#15803d" stroke-width="1.9"/>
+<line x1="229.5" y1="401" x2="240.5" y2="401" stroke="#15803d" stroke-width="1.6"/>
+<line x1="233" y1="405" x2="237" y2="405" stroke="#15803d" stroke-width="1.3"/>
+<text x="235" y="413" font-size="6.8" fill="#15803d" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">GND</text>
+</g>
+<g class="flag-gnd">
+<line x1="350" y1="260" x2="350" y2="267" stroke="#15803d" stroke-width="1.4"/>
+<line x1="341" y1="267" x2="359" y2="267" stroke="#15803d" stroke-width="1.9"/>
+<line x1="344.5" y1="271" x2="355.5" y2="271" stroke="#15803d" stroke-width="1.6"/>
+<line x1="348" y1="275" x2="352" y2="275" stroke="#15803d" stroke-width="1.3"/>
+<text x="350" y="283" font-size="6.8" fill="#15803d" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">GND</text>
+</g>
+<g class="flag-gnd">
+<line x1="420" y1="290" x2="420" y2="297" stroke="#15803d" stroke-width="1.4"/>
+<line x1="411" y1="297" x2="429" y2="297" stroke="#15803d" stroke-width="1.9"/>
+<line x1="414.5" y1="301" x2="425.5" y2="301" stroke="#15803d" stroke-width="1.6"/>
+<line x1="418" y1="305" x2="422" y2="305" stroke="#15803d" stroke-width="1.3"/>
+<text x="420" y="313" font-size="6.8" fill="#15803d" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">GND</text>
+</g>
+<g class="flag-pwr">
+<line x1="585" y1="200" x2="585" y2="190" stroke="#b91c1c" stroke-width="1.5"/>
+<line x1="576" y1="190" x2="594" y2="190" stroke="#b91c1c" stroke-width="2.1"/>
+<text x="585" y="186" font-size="8.6" font-weight="bold" fill="#b91c1c" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">VBUS</text>
+</g>
+<g class="flag-gnd">
+<line x1="585" y1="390" x2="585" y2="397" stroke="#15803d" stroke-width="1.4"/>
+<line x1="576" y1="397" x2="594" y2="397" stroke="#15803d" stroke-width="1.9"/>
+<line x1="579.5" y1="401" x2="590.5" y2="401" stroke="#15803d" stroke-width="1.6"/>
+<line x1="583" y1="405" x2="587" y2="405" stroke="#15803d" stroke-width="1.3"/>
+<text x="585" y="413" font-size="6.8" fill="#15803d" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">GND</text>
+</g>
+<g class="flag-port">
+<polygon points="670,270 677,262.5 720,262.5 720,277.5 677,277.5" fill="#ecfdf5" stroke="#16a34a" stroke-width="1.2"/>
+<text x="680" y="273" font-size="8.2" font-weight="bold" fill="#166534" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">USB_DP</text>
+</g>
+<g class="flag-port">
+<polygon points="670,310 677,302.5 720,302.5 720,317.5 677,317.5" fill="#ecfdf5" stroke="#16a34a" stroke-width="1.2"/>
+<text x="680" y="313" font-size="8.2" font-weight="bold" fill="#166534" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">USB_DM</text>
+</g>
+<g class="flag-port">
+<polygon points="1040,260 1047,252.5 1086,252.5 1086,267.5 1047,267.5" fill="#ecfdf5" stroke="#16a34a" stroke-width="1.2"/>
+<text x="1050" y="263" font-size="8.2" font-weight="bold" fill="#166534" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">B_NEG</text>
+</g>
+<g class="flag-port">
+<line x1="1245" y1="345" x2="1245" y2="351" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="1222" y="351" width="46" height="15" rx="2" fill="#ecfdf5" stroke="#16a34a" stroke-width="1.2"/>
+<text x="1245" y="361.5" font-size="7.6" font-weight="bold" fill="#166534" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">B_NEG</text>
+</g>
+<g class="flag-port">
+<polygon points="1525,220 1532,212.5 1591,212.5 1591,227.5 1532,227.5" fill="#ecfdf5" stroke="#16a34a" stroke-width="1.2"/>
+<text x="1535" y="223" font-size="8.2" font-weight="bold" fill="#166534" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">VBAT_PROT</text>
+</g>
+<g class="flag-gnd">
+<line x1="1430" y1="385" x2="1430" y2="392" stroke="#15803d" stroke-width="1.4"/>
+<line x1="1421" y1="392" x2="1439" y2="392" stroke="#15803d" stroke-width="1.9"/>
+<line x1="1424.5" y1="396" x2="1435.5" y2="396" stroke="#15803d" stroke-width="1.6"/>
+<line x1="1428" y1="400" x2="1432" y2="400" stroke="#15803d" stroke-width="1.3"/>
+<text x="1430" y="408" font-size="6.8" fill="#15803d" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">GND</text>
+</g>
+<g class="flag-port">
+<polygon points="130,630 123,622.5 64,622.5 64,637.5 123,637.5" fill="#ecfdf5" stroke="#16a34a" stroke-width="1.2"/>
+<text x="120" y="633" font-size="8.2" font-weight="bold" fill="#166534" text-anchor="end" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">BAT_FUSED</text>
+</g>
+<g class="flag-port">
+<line x1="295" y1="790" x2="295" y2="796" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="272" y="796" width="46" height="15" rx="2" fill="#ecfdf5" stroke="#16a34a" stroke-width="1.2"/>
+<text x="295" y="806.5" font-size="7.6" font-weight="bold" fill="#166534" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">B_NEG</text>
+</g>
+<g class="flag-port">
+<line x1="415" y1="790" x2="415" y2="796" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="392" y="796" width="46" height="15" rx="2" fill="#ecfdf5" stroke="#16a34a" stroke-width="1.2"/>
+<text x="415" y="806.5" font-size="7.6" font-weight="bold" fill="#166534" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">B_NEG</text>
+</g>
+<g class="flag-gnd">
+<line x1="640" y1="715" x2="640" y2="722" stroke="#15803d" stroke-width="1.4"/>
+<line x1="631" y1="722" x2="649" y2="722" stroke="#15803d" stroke-width="1.9"/>
+<line x1="634.5" y1="726" x2="645.5" y2="726" stroke="#15803d" stroke-width="1.6"/>
+<line x1="638" y1="730" x2="642" y2="730" stroke="#15803d" stroke-width="1.3"/>
+<text x="640" y="738" font-size="6.8" fill="#15803d" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">GND</text>
+</g>
+<g class="flag-port">
+<polygon points="905,640 912,632.5 951,632.5 951,647.5 912,647.5" fill="#ecfdf5" stroke="#16a34a" stroke-width="1.2"/>
+<text x="915" y="643" font-size="8.2" font-weight="bold" fill="#166534" text-anchor="start" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">B_NEG</text>
+</g>
+<g class="flag-gnd">
+<line x1="905" y1="685" x2="905" y2="692" stroke="#15803d" stroke-width="1.4"/>
+<line x1="896" y1="692" x2="914" y2="692" stroke="#15803d" stroke-width="1.9"/>
+<line x1="899.5" y1="696" x2="910.5" y2="696" stroke="#15803d" stroke-width="1.6"/>
+<line x1="903" y1="700" x2="907" y2="700" stroke="#15803d" stroke-width="1.3"/>
+<text x="905" y="708" font-size="6.8" fill="#15803d" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">GND</text>
+</g>
+<g class="flag-pwr">
+<line x1="1325" y1="575" x2="1325" y2="565" stroke="#b91c1c" stroke-width="1.5"/>
+<line x1="1316" y1="565" x2="1334" y2="565" stroke="#b91c1c" stroke-width="2.1"/>
+<text x="1325" y="561" font-size="8.6" font-weight="bold" fill="#b91c1c" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">VBAT_PROT</text>
+</g>
+<g class="flag-gnd">
+<line x1="1325" y1="750" x2="1325" y2="757" stroke="#15803d" stroke-width="1.4"/>
+<line x1="1316" y1="757" x2="1334" y2="757" stroke="#15803d" stroke-width="1.9"/>
+<line x1="1319.5" y1="761" x2="1330.5" y2="761" stroke="#15803d" stroke-width="1.6"/>
+<line x1="1323" y1="765" x2="1327" y2="765" stroke="#15803d" stroke-width="1.3"/>
+<text x="1325" y="773" font-size="6.8" fill="#15803d" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">GND</text>
+</g>
+<g class="eng-notes">
+<rect x="50" y="955" width="955" height="170" rx="4" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<rect x="50" y="955" width="955" height="22" rx="3" fill="#e2e8f0" stroke="#334155" stroke-width="0.9"/>
+<text x="62" y="970" font-size="10" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">ENGINEERING DESIGN &amp; REVIEW NOTES</text>
+<text x="62" y="995" font-size="8.9" fill="#1e293b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">1. USB-C Sink Detection: R11 &amp; R12 (5.1k 1%) pull CC1/CC2 to GND for USB-C to C 5V/3A negotiation.</text>
+<text x="62" y="1013.5" font-size="8.9" fill="#1e293b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">2. Removable 21700 (Unprotected Flat-Top): B_NEG is strictly ISOLATED from system GND via Q1 (FS8205A).</text>
+<text x="62" y="1032" font-size="8.9" fill="#1e293b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">3. Reverse Polarity (Bidirectional Safe): If 21700 is inserted backwards (battery-only or USB-C plugged),</text>
+<text x="62" y="1050.5" font-size="8.9" fill="#1e293b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">   D2 (SS34 3A Schottky) clamps reverse voltage to -0.4V &amp; trips F1 (2.5A PTC). Q2 (AO4407A, Vgs&lt;=0 when</text>
+<text x="62" y="1069" font-size="8.9" fill="#1e293b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">   reversed) blocks reverse current to U2/U3/U6 if Q1 conducts; conducts normally during charge/discharge.</text>
+<text x="62" y="1087.5" font-size="8.9" fill="#1e293b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">4. DW01A + FS8205A: Over-discharge cutoff ~2.4V, overcharge ~4.3V, short-circuit via R8 (1k) sense.</text>
+<text x="62" y="1106" font-size="8.9" fill="#1e293b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">5. Anti-Bounce Hold-Up: C1 &amp; C2 (2x 100uF tantalum) stabilize VBAT_PROT against kart kerb vibration.</text>
+</g>
+<g class="title-block">
+<rect x="1030" y="1000" width="570" height="125" fill="#ffffff" stroke="#991b1b" stroke-width="1.5"/>
+<line x1="1030" y1="1030" x2="1600" y2="1030" stroke="#991b1b" stroke-width="0.9"/>
+<line x1="1030" y1="1060" x2="1600" y2="1060" stroke="#991b1b" stroke-width="0.9"/>
+<line x1="1030" y1="1090" x2="1600" y2="1090" stroke="#991b1b" stroke-width="0.9"/>
+<line x1="1385" y1="1030" x2="1385" y2="1125" stroke="#991b1b" stroke-width="0.9"/>
+<text x="1040" y="1020" font-size="11.2" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">USB-C Input, ESD &amp; 21700 Removable Battery Protection</text>
+<text x="1040" y="1049" font-size="9.5" fill="#991b1b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">Project:</text>
+<text x="1092" y="1049" font-size="9.8" font-weight="600" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">RaceBox DIY Compact (4L JLC04161H-3313 · 21700)</text>
+<text x="1040" y="1079" font-size="9.5" fill="#991b1b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">Author:</text>
+<text x="1092" y="1079" font-size="9.5" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">RaceBox DIY · EE Audit v3</text>
+<text x="1040" y="1111" font-size="9.5" font-weight="bold" fill="#1d4ed8" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">DATASHEET-VERIFIED · BOM v2 1-TO-1</text>
+<text x="1395" y="1049" font-size="9.5" fill="#991b1b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">REV:</text>
+<text x="1432" y="1049" font-size="10.2" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">2.0</text>
+<text x="1478" y="1049" font-size="9.5" fill="#991b1b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">SIZE:</text>
+<text x="1515" y="1049" font-size="10" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">A3 LAND.</text>
+<text x="1395" y="1079" font-size="9.5" fill="#991b1b" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">PAGE:</text>
+<text x="1438" y="1079" font-size="10.5" font-weight="bold" fill="#0f172a" font-family="'DejaVu Sans', 'Liberation Sans', 'Helvetica Neue', Arial, sans-serif">1 OF 6</text>
+<text x="1395" y="1111" font-size="8.6" fill="#475569" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace">2026-12-22 · v3 FINAL</text>
+</g>
+</svg>
