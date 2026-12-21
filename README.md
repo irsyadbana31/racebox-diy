@@ -25,6 +25,8 @@ Standalone GPS lap timer, drag meter, and racing-line telemetry logger for motor
 - **EasyEDA Pro V4 Blueprint & ERC Report:**
   - [`hardware/output/racebox-diy-blueprint-v2.json`](hardware/output/racebox-diy-blueprint-v2.json)
   - [`hardware/output/v3/erc-verification-report-v3.txt`](hardware/output/v3/erc-verification-report-v3.txt)
+- **Datasheets (54/57 BOM v2 lines, 36 unique PDFs straight from JLCPCB):**
+  - [`hardware/datasheets/README.md`](hardware/datasheets/README.md) (`48.09 MB`, indexed by designator, LCSC code, and source)
 - **PCB Stackup & 50 Ω CPWG Spec:**
   - [`hardware/pcb/l-shape-outline-and-cpwg-50ohm-spec.md`](hardware/pcb/l-shape-outline-and-cpwg-50ohm-spec.md)
 - **Design Specs & Implementation Plans:**
