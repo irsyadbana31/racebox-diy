@@ -5,6 +5,7 @@ Indeks datasheet untuk **57 baris unik BOM v2** (`115` komponen SMD) yang diambi
 - **Cakupan:** **54 / 57** baris BOM v2 terunduh & terverifikasi header `%PDF-` (**36** file PDF unik, total **48.09 MB**).
 - **Deduplikasi:** Resistor `UNI-ROYAL 0402WGF` (15 baris) berbagi [`UNI-ROYAL_0402WGF-Series_Shared.pdf`](pdf/UNI-ROYAL_0402WGF-Series_Shared.pdf) dan MLCC `SAMSUNG CL-Series` (5 baris) berbagi [`SAMSUNG_CL-Series_MLCC_Shared.pdf`](pdf/SAMSUNG_CL-Series_MLCC_Shared.pdf).
 - **Sinkronisasi ulang:** jalankan `node hardware/datasheets/fetch-datasheets.mjs`.
+- **Galeri *Typical Application Circuits* & Desain Antena GPS (17 gambar crop rapi + PDF booklet):** [`typical-circuits/README.md`](typical-circuits/README.md) · [`typical-circuits-reference.pdf`](typical-circuits/typical-circuits-reference.pdf) · u-blox Integration Manual [`pdf/UBLOX_NEO-M9N_IntegrationManual_UBX-19014286.pdf`](pdf/UBLOX_NEO-M9N_IntegrationManual_UBX-19014286.pdf).
 
 ## Tabel Lengkap Datasheet (57 Baris BOM v2)
 
