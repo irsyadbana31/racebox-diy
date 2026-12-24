@@ -2,41 +2,45 @@
 
 Standalone **25 Hz GPS lap timer, drag meter, and racing-line telemetry logger**
 for motorcycles, karts, and cars — **ESP32-S3-WROOM-1-N16R8**,
-**u-blox NEO-M9N-00B**, **ICM-42607-M**, **MSP3520 3.5" SPI TFT**,
-removable **21700** battery, compact 4-layer JLCPCB PCB.
+**u-blox NEO-M9N-00B**, **ST LSM6DSV32XTR**, **MSP3520 3.5" SPI TFT**,
+removable **21700** battery, compact 4-layer JLCPCB PCB (`110.0 × 79.5 mm`).
 
-> **Status (23 Dec 2026):** schematic draft, audited — **not yet ready for
-> layout/order**. Locked decisions and mandatory schematic fixes:
-> [`docs/2026-12-23-keputusan-terkini.md`](docs/2026-12-23-keputusan-terkini.md).
-> Schematic v3 / BOM v2 in this repo predate those decisions.
+> **Status (24 Dec 2026):** **Phase 1–3 complete** — all schematic audit fixes
+> applied (`ERC 0/0`), 4-layer PCB1 synced/routed/widened/stitched (`DRC 0/0`,
+> 0 open SMT via-in-pads), and JLCPCB Gerbers + `bom_jlc.csv` + `cpl.csv`
+> exported and raster-verified (`0.00000%` copper in `ESP32_ANT_KEEPOUT` across
+> all 4 layers). Ready for owner visual review and checkout decision.
+> Full gate report: [`docs/2026-12-24-phase1-to-3-release-gate.md`](docs/2026-12-24-phase1-to-3-release-gate.md).
 
-## Locked decisions (23 Dec 2026)
+## Locked architecture (24 Dec 2026)
 
 | Subsystem | Decision |
 |---|---|
 | MCU | ESP32-S3-WROOM-1-N16R8 (`C2913202`), **DNP + hand-solder castellated**, original pin map, EPAD optional |
-| GNSS | u-blox NEO-M9N-00B (`C5119087`), 25 Hz, 4-constellation |
-| IMU | **ICM-42607-M** (not ICM-42688-P / ICM-45686); LCSC + pinout to verify |
+| GNSS | u-blox NEO-M9N-00B (`C49652916` in `bom_jlc.csv`), 25 Hz, 4-constellation |
+| IMU | **ST LSM6DSV32XTR** (`C22461202`, `LGA-14L_L3.0-W2.5-P0.50-TL`, 4-wire SPI) |
 | Fuel gauge | MAX17048 retained |
 | Antenna | **QUESCAN QU1712B**: 1505–1606 MHz, GPS/GLONASS/Galileo/BeiDou/QZSS, LNA 30±2 dB, DC 3–6 V ≤40 mA, **SMA-J**, patch 25×25 mm |
+| Power | `3V3_SYS` trimmed to `3.450 V` (`R29` 590k `C46007`), KEMET KO-CAP polymer `C1/C2` (`C600583`), `DW01A` `OD`/`OC` fixed, `PSEL` pull-up (`R44`), local caps `C42–C45` |
 | Mounting | Parked, undecided |
 | S3 EPAD coupon | Parked, not run |
 
-## Mandatory schematic fixes before layout
+## Release artifacts (24 Dec 2026 — Phase 3)
 
-U10 SN74AHCT1G125 A/GND pins swapped in v3; soft-power cannot turn the unit
-off; reverse-polarity Q2 analysis/topology wrong; PTC F1 thermal derating
-below charge current; NEO-M9N V_USB must be GND; antenna bias-tee must be
-redesigned for SMA + QU1712B (current limit, ≥3 V at antenna, 34 dB total
-gain vs 30 dB M9N max). Details:
-[`docs/2026-12-23-keputusan-terkini.md`](docs/2026-12-23-keputusan-terkini.md),
-BOM deltas:
-[`hardware/bom/bom-v3-changes-20261223.md`](hardware/bom/bom-v3-changes-20261223.md).
+- **JLCPCB fabrication bundle (use this for checkout):** [`hardware/output/pcb1-phase3-20261224/`](hardware/output/pcb1-phase3-20261224/)
+  - `gerbers.zip` (4-layer + Excellon drills)
+  - `bom_jlc.csv` (56 rows / 131 populated refs, `U4` override `C49652916`)
+  - `cpl.csv` (137 refs, 0 live centroid mismatches)
+  - `gerber_verify_report.json` + `pcb1_live_audit_phase2_20261224.json` + `racebox_v3_native_netlist_phase1_20261224.asc`
+  - Visual previews: `hardware/output/pcb1-phase3-20261224/inspect/`
+- **Gate & decision logs:**
+  - [`docs/2026-12-24-phase1-to-3-release-gate.md`](docs/2026-12-24-phase1-to-3-release-gate.md)
+  - [`docs/2026-12-23-keputusan-terkini.md`](docs/2026-12-23-keputusan-terkini.md)
 
-## Existing artifacts (pre-decision draft)
+## Historical / reference artifacts (pre-Phase 1)
 
-- Schematic v3 PDF/SVG: `hardware/output/v3/`
-- BOM v2 CSV + audit: `hardware/bom/` — **do not order from BOM v2**
+- Schematic v3 PDF/SVG draft: `hardware/output/v3/`
+- Legacy BOM v2 CSV + audit: `hardware/bom/` — **do not order from BOM v2**
 - EasyEDA blueprint JSON: `hardware/output/racebox-diy-blueprint-v2.json`
 - PCB outline/CPWG spec: `hardware/pcb/`
 - Datasheets + typical circuits: `hardware/datasheets/`
@@ -45,7 +49,8 @@ BOM deltas:
 ## Roadmap
 
 - [x] Architecture + schematic draft v3 + BOM v2 + datasheet collection
-- [ ] Apply 23 Dec 2026 decisions + audit fixes in EasyEDA Pro, ERC/pin check
-- [ ] PCB layout 4-layer, DRC, Gerber/CPL, order
-- [ ] Firmware (UBX 25 Hz, ICM-42607-M fusion, SD logging, UI)
+- [x] Apply 23–24 Dec 2026 decisions + Phase 1 audit fixes in EasyEDA Pro (`ERC 0/0`)
+- [x] Phase 2–3 PCB1 4-layer layout, `DRC 0/0`, Gerber/`bom_jlc.csv`/`cpl.csv` export & raster verification
+- [ ] JLCPCB checkout & hardware bring-up
+- [ ] Firmware (UBX 25 Hz, LSM6DSV32XTR fusion, SD logging, UI)
 - [ ] Enclosure + mounting decision

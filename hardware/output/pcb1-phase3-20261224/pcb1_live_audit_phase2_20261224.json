@@ -1,0 +1,298 @@
+{
+  "ok": true,
+  "pcbUuid": "e28c279a3001edce",
+  "projectUuid": "d871f69816c848778a777c79a244f862",
+  "projectName": "muhammad.icat.albana/RaceBox DIY Compact v3",
+  "capabilities": {
+    "hasPads": true,
+    "hasSilkTexts": true,
+    "hasTracks": true,
+    "hasArcs": true,
+    "hasVias": true,
+    "hasFills": true,
+    "hasPours": true,
+    "hasPourIslands": false,
+    "hasRegions": true,
+    "hasPolylines": true,
+    "hasOutlineSegments": true
+  },
+  "summary": {
+    "componentCount": 137,
+    "padCount": 495,
+    "silkTextCount": 0,
+    "trackCount": 1108,
+    "arcCount": 0,
+    "viaCount": 183,
+    "pourCount": 4,
+    "fillCount": 0,
+    "regionCount": 4,
+    "silkPadOverlapCount": 0,
+    "padsOutsideOutlineCount": 0,
+    "notchCount": 1,
+    "keepoutStatus": "pour_island_unavailable",
+    "worstClearanceMm": null,
+    "worstDiffSkewMm": null
+  },
+  "silkToPad": {
+    "thresholdMm": 0.15,
+    "overlapCount": 0,
+    "rawViolationCount": 0,
+    "overlappingDesignators": [],
+    "freeTextOverlaps": [],
+    "allowedOverlaps": [],
+    "violations": [],
+    "rawTextCount": 0,
+    "skippedSilkTexts": 0
+  },
+  "outline": {
+    "hasOutline": true,
+    "status": "ok",
+    "bboxMil": {
+      "minX": 0,
+      "minY": 0,
+      "maxX": 4330.71,
+      "maxY": 3129.92
+    },
+    "bboxMm": {
+      "minX": 0,
+      "minY": 0,
+      "maxX": 110,
+      "maxY": 79.5
+    },
+    "widthMm": 110,
+    "heightMm": 79.5,
+    "segmentCount": 8,
+    "arcSegmentCount": 0,
+    "notchCount": 1,
+    "notches": [
+      {
+        "bboxMm": {
+          "minX": 13.4,
+          "minY": 76.4,
+          "maxX": 32.6,
+          "maxY": 79.5
+        },
+        "widthMm": 19.2,
+        "heightMm": 3.1,
+        "areaMm2": 59.521,
+        "source": "concave_indent"
+      }
+    ],
+    "padsOutsideOutline": []
+  },
+  "keepoutCopper": {
+    "status": "pour_island_unavailable",
+    "zones": [
+      {
+        "name": "ESP32_ANT_KEEPOUT",
+        "source": "option",
+        "bboxMm": {
+          "minX": 13.4,
+          "minY": 76.4,
+          "maxX": 32.6,
+          "maxY": 79.5
+        },
+        "copperStatus": "pour_island_unavailable",
+        "byLayer": [
+          {
+            "layer": 1,
+            "layerName": "TopLayer",
+            "copperPercent": null,
+            "source": "pour_island_unavailable",
+            "trackPadFillCopperPercent": 0,
+            "pourIslandCount": 0,
+            "notes": [
+              "pour_island_unavailable: live pour API returned source outline only (no post-pour copper islands)."
+            ]
+          },
+          {
+            "layer": 2,
+            "layerName": "BottomLayer",
+            "copperPercent": null,
+            "source": "pour_island_unavailable",
+            "trackPadFillCopperPercent": 0,
+            "pourIslandCount": 0,
+            "notes": [
+              "pour_island_unavailable: live pour API returned source outline only (no post-pour copper islands)."
+            ]
+          },
+          {
+            "layer": 15,
+            "layerName": "InnerLayer1",
+            "copperPercent": null,
+            "source": "pour_island_unavailable",
+            "trackPadFillCopperPercent": 0,
+            "pourIslandCount": 0,
+            "notes": [
+              "pour_island_unavailable: live pour API returned source outline only (no post-pour copper islands)."
+            ]
+          },
+          {
+            "layer": 16,
+            "layerName": "InnerLayer2",
+            "copperPercent": null,
+            "source": "pour_island_unavailable",
+            "trackPadFillCopperPercent": 0,
+            "pourIslandCount": 0,
+            "notes": [
+              "pour_island_unavailable: live pour API returned source outline only (no post-pour copper islands)."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "netClearances": [],
+  "diffPairs": [],
+  "vias": {
+    "totalCount": 183,
+    "byNet": {
+      "GND": 95,
+      "TOUCH_IRQ": 2,
+      "LCD_MOSI": 1,
+      "LCD_CS": 1,
+      "SPI3_MOSI": 4,
+      "CHIP_EN": 2,
+      "LCD_CLK": 1,
+      "EXT_IO1_MCU": 2,
+      "I2C_SDA": 4,
+      "LED_RGB_DATA": 2,
+      "SD_CMD": 2,
+      "SPI3_MISO": 2,
+      "SD_D0": 2,
+      "GPS_PPS": 2,
+      "GPS_RXD_MCU": 2,
+      "GPS_TXD": 2,
+      "VBUS": 2,
+      "PWR_BTN_SENSE": 2,
+      "3V3_SYS": 5,
+      "QON_PWR_BTN": 2,
+      "5V_LCD": 1,
+      "SPI3_CLK": 4,
+      "IMU_INT1": 2,
+      "GPS_RST_N": 2,
+      "I2C_SCL": 3,
+      "LCD_BL_PWM": 2,
+      "CHG_REGN": 3,
+      "EXT_IO1": 2,
+      "SD_CLK": 2,
+      "B_NEG": 4,
+      "DW01_OC": 2,
+      "IMU_CS": 3,
+      "TOUCH_CS": 1,
+      "VSYS": 5,
+      "BTN_ACTION": 2,
+      "USB_CC2": 2,
+      "USB_DP": 2,
+      "USB_DM": 2,
+      "DW01_OD": 2
+    },
+    "viaInPadCount": 7,
+    "viaInPadRefs": [
+      "J2.1",
+      "J2.2",
+      "J2.3",
+      "J2.4",
+      "U1.41",
+      "U2.25",
+      "U6.15"
+    ]
+  },
+  "diagnostics": [
+    {
+      "code": "PCB_KEEPOUT_POUR_ISLAND_UNAVAILABLE",
+      "severity": "warning",
+      "message": "Keepout copper % could not include post-pour copper islands on this runtime; copperPercent reported as null (trackPadFillCopperPercent is lower bound only)."
+    }
+  ],
+  "rawDiagnostics": {
+    "rawVsClean": {
+      "components": {
+        "raw": 137,
+        "kept": 137,
+        "skipped": 0
+      },
+      "pads": {
+        "raw": 990,
+        "kept": 495,
+        "skipped": 495
+      },
+      "silkTexts": {
+        "raw": 0,
+        "kept": 0,
+        "skipped": 0
+      },
+      "lines": {
+        "raw": 1108,
+        "kept": 1108,
+        "skipped": 0
+      },
+      "arcs": {
+        "raw": 0,
+        "kept": 0,
+        "skipped": 0
+      },
+      "polylines": {
+        "raw": 1,
+        "kept": 1,
+        "skipped": 0
+      },
+      "vias": {
+        "raw": 183,
+        "kept": 183,
+        "skipped": 0
+      },
+      "pours": {
+        "raw": 4,
+        "kept": 4,
+        "skipped": 0
+      },
+      "fills": {
+        "raw": 0,
+        "kept": 0,
+        "skipped": 0
+      },
+      "regions": {
+        "raw": 4,
+        "kept": 4,
+        "skipped": 0
+      }
+    },
+    "apiProbes": {
+      "pcb_PrimitiveComponent": true,
+      "pcb_PrimitivePad": true,
+      "pcb_PrimitiveString": true,
+      "pcb_PrimitiveLine": true,
+      "pcb_PrimitiveArc": true,
+      "pcb_PrimitivePolyline": true,
+      "pcb_PrimitiveVia": true,
+      "pcb_PrimitivePour": true,
+      "pcb_PrimitiveFill": true,
+      "pcb_PrimitiveRegion": true
+    },
+    "warnings": [],
+    "notes": [
+      "padRefResolution: state=0, prefix=495, compApi=0, compPads=0, upgraded=0, compFallbackSkipped=0, unresolved=0",
+      "pour_island_unavailable: 4 pour(s) exposed source outlines only; post-pour copper islands unavailable on this EasyEDA runtime."
+    ],
+    "frameDiagnostics": {
+      "coordinateFrame": "y_up_mil",
+      "padBBoxMil": {
+        "minX": 108.3,
+        "minY": 61,
+        "maxX": 4220.5,
+        "maxY": 3063
+      },
+      "outlineBBoxMil": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 4330.71,
+        "maxY": 3129.92
+      },
+      "outlineRawRectsExpanded": 0,
+      "outlineSourceKinds": {
+        "polyline_path": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "gko_mm": [
+    110.0,
+    79.5
+  ],
+  "keepout_copper": {
+    "L1 Top (GTL)": {
+      "vector_strict_inside": 6,
+      "raster_full_px": 0,
+      "raster_full_pct": 0.0,
+      "raster_interior_px": 0,
+      "raster_interior_pct": 0.0,
+      "exact_gap_mm": {
+        "south": 0.0485,
+        "left": 0.0025,
+        "right": 0.0009
+      },
+      "warnings": []
+    },
+    "L15 Inner1 (G1)": {
+      "vector_strict_inside": 12,
+      "raster_full_px": 3,
+      "raster_full_pct": 0.000205,
+      "raster_interior_px": 0,
+      "raster_interior_pct": 0.0,
+      "exact_gap_mm": {
+        "south": 0.0485,
+        "left": 0.0009,
+        "right": 0.0009
+      },
+      "warnings": []
+    },
+    "L16 Inner2 (G2)": {
+      "vector_strict_inside": 12,
+      "raster_full_px": 3,
+      "raster_full_pct": 0.000205,
+      "raster_interior_px": 0,
+      "raster_interior_pct": 0.0,
+      "exact_gap_mm": {
+        "south": 0.0485,
+        "left": 0.0009,
+        "right": 0.0009
+      },
+      "warnings": []
+    },
+    "L2 Bottom (GBL)": {
+      "vector_strict_inside": 10,
+      "raster_full_px": 4,
+      "raster_full_pct": 0.000274,
+      "raster_interior_px": 0,
+      "raster_interior_pct": 0.0,
+      "exact_gap_mm": {
+        "south": 0.0025,
+        "left": 0.0025,
+        "right": 0.0025
+      },
+      "warnings": []
+    }
+  },
+  "silk": {
+    "Top Silk (GTO)": {
+      "primitives": 5241,
+      "bbox_mm": [
+        0.098,
+        0.297,
+        119.519,
+        84.168
+      ],
+      "margins_mm": {
+        "L": 0.098,
+        "R": -9.519,
+        "B": 0.297,
+        "T": -4.668
+      },
+      "off_board_clusters": [
+        {
+          "ref": "J2",
+          "edge": "right",
+          "max_overhang_mm": 9.519,
+          "xy_mm": [
+            119.52,
+            68.84
+          ],
+          "bbox_dist_mm": 0.0
+        },
+        {
+          "ref": "U1",
+          "edge": "top",
+          "max_overhang_mm": 4.668,
+          "xy_mm": [
+            13.58,
+            84.17
+          ],
+          "bbox_dist_mm": 1.15
+        },
+        {
+          "ref": "U1",
+          "edge": "ant_notch",
+          "max_overhang_mm": 3.054,
+          "xy_mm": [
+            25.41,
+            79.45
+          ],
+          "bbox_dist_mm": 0.0
+        }
+      ],
+      "overlap_px": 2223,
+      "overlap_mm2": 3.5568,
+      "overlap_by_comp": [
+        [
+          "U1",
+          589,
+          0.9424
+        ],
+        [
+          "R44",
+          283,
+          0.4528
+        ],
+        [
+          "R29",
+          245,
+          0.392
+        ],
+        [
+          "R26",
+          235,
+          0.376
+        ],
+        [
+          "J1",
+          233,
+          0.3728
+        ],
+        [
+          "C13",
+          118,
+          0.1888
+        ],
+        [
+          "C30",
+          107,
+          0.1712
+        ],
+        [
+          "R13",
+          90,
+          0.144
+        ],
+        [
+          "C1",
+          85,
+          0.136
+        ],
+        [
+          "C3",
+          55,
+          0.088
+        ],
+        [
+          "L3",
+          51,
+          0.0816
+        ],
+        [
+          "U9",
+          38,
+          0.0608
+        ],
+        [
+          "R34",
+          36,
+          0.0576
+        ],
+        [
+          "C17",
+          27,
+          0.0432
+        ],
+        [
+          "J4",
+          11,
+          0.0176
+        ],
+        [
+          "J3",
+          8,
+          0.0128
+        ],
+        [
+          "J2",
+          5,
+          0.008
+        ],
+        [
+          "C18",
+          4,
+          0.0064
+        ],
+        [
+          "L2",
+          3,
+          0.0048
+        ]
+      ],
+      "silk_warnings": [],
+      "mask_warnings": []
+    },
+    "Bot Silk (GBO)": {
+      "empty": true,
+      "bytes": 637,
+      "mask_warnings": []
+    }
+  },
+  "drills": {
+    "Drill_PTH_Through.DRL": {
+      "count": 197,
+      "sizes_mm": [
+        0.24994,
+        0.29997,
+        0.30505,
+        0.6,
+        1.0
+      ],
+      "in_keepout": [],
+      "outside_bbox": []
+    },
+    "Drill_PTH_Through_Via.DRL": {
+      "count": 183,
+      "sizes_mm": [
+        0.24994,
+        0.29997,
+        0.30505
+      ],
+      "in_keepout": [],
+      "outside_bbox": []
+    },
+    "Drill_NPTH_Through.DRL": {
+      "count": 9,
+      "sizes_mm": [
+        0.70002,
+        1.0,
+        1.2,
+        2.24998,
+        3.99999
+      ],
+      "in_keepout": [],
+      "outside_bbox": []
+    }
+  },
+  "cpl": {
+    "rows": 137,
+    "outside_bbox": [],
+    "inside_notch": [],
+    "in_keepout": [],
+    "live_mismatches": []
+  }
+}
