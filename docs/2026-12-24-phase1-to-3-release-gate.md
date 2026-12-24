@@ -40,7 +40,8 @@ Release folder: [`hardware/output/pcb1-phase3-20261224/`](../hardware/output/pcb
 |---|---:|---|---|
 | [`gerbers.zip`](../hardware/output/pcb1-phase3-20261224/gerbers.zip) | 288,793 B | 18 files (4-layer + Excellon drills) | `9598f45b4a17899687cf9503fa5a209b4403613963b4a8c66fc470f997913390` |
 | [`bom.csv`](../hardware/output/pcb1-phase3-20261224/bom.csv) | 3,031 B | 56 rows / 131 populated refs (native) | `b6c65256d49754ca9205faa9be965cd53bf5de0be565954b5bae6f7ad6bc0a12` |
-| [`bom_jlc.csv`](../hardware/output/pcb1-phase3-20261224/bom_jlc.csv) | 2,622 B | 56 rows, **`U4` override `C5119087 → C49652916`** | `67adab5bb92aa1dc78d65f76997f34f138227dc4299c7d993896235faa6280b9` |
+| [`bom_jlc.csv`](../hardware/output/pcb1-phase3-20261224/bom_jlc.csv) | 2,622 B | 56 rows, **`U4` override `C5119087 → C49652916`** (15 Basic / 41 Extended) | `67adab5bb92aa1dc78d65f76997f34f138227dc4299c7d993896235faa6280b9` |
+| [`bom_jlc_basic_opt_20261224.csv`](../hardware/output/pcb1-phase3-20261224/bom_jlc_basic_opt_20261224.csv) | 2,621 B | **Checkout BOM:** 56 rows, `U4 → C49652916` + 2 exact Basic swaps (`C15 → C1546`, `C17 → C19666`); **17 Basic / 39 Extended** (`$117` feeder fees, `0` OOS). `FB1/FB2` kept as `C107335` (`C1002` rejected: 5× lower current margin). | `d9eb4eda9d7526a0b2a15f808b749d72be406d52d5928733a360d77ab5271989` |
 | [`cpl.csv`](../hardware/output/pcb1-phase3-20261224/cpl.csv) | 23,803 B | 137 components (131 SMT + 6 DNP: `D7, J2, J5, J6, TP1, U1`) | `510584269f35e6b652e674fee7a7760a1a13a407bb963391ea318ef1302244b6` |
 
 ### Gerber Raster & Parity Checks ([`gerber_verify_report.json`](../hardware/output/pcb1-phase3-20261224/gerber_verify_report.json))

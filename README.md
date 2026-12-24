@@ -29,7 +29,8 @@ removable **21700** battery, compact 4-layer JLCPCB PCB (`110.0 × 79.5 mm`).
 
 - **JLCPCB fabrication bundle (use this for checkout):** [`hardware/output/pcb1-phase3-20261224/`](hardware/output/pcb1-phase3-20261224/)
   - `gerbers.zip` (4-layer + Excellon drills)
-  - `bom_jlc.csv` (56 rows / 131 populated refs, `U4` override `C49652916`)
+  - `bom_jlc_basic_opt_20261224.csv` (**recommended checkout BOM:** 56 rows / 131 populated refs, `U4 → C49652916` + 2 exact Basic swaps `C15 → C1546`, `C17 → C19666`; 17 Basic / 39 Extended, 0 OOS; `FB1/FB2` kept as `C107335`)
+  - `bom_jlc.csv` (pre-Basic-swap baseline, 15 Basic / 41 Extended)
   - `cpl.csv` (137 refs, 0 live centroid mismatches)
   - `gerber_verify_report.json` + `pcb1_live_audit_phase2_20261224.json` + `racebox_v3_native_netlist_phase1_20261224.asc`
   - Visual previews: `hardware/output/pcb1-phase3-20261224/inspect/`
