@@ -1,0 +1,97 @@
+{
+  "phase": "Phase 4.1 (OPSI B: Direct-Mount MSP3520)",
+  "date": "2026-12-25",
+  "outline_mm": {
+    "min_x": 0.0,
+    "max_x": 110.00003,
+    "min_y": 0.0,
+    "max_y": 82.00009,
+    "width": 110.0,
+    "height": 82.0001
+  },
+  "rf_cpwg_width_mm": [
+    0.14503
+  ],
+  "esp32_ant_keepout_4layer": {
+    "Gerber_TopLayer.GTL": {
+      "max_y_mm": 75.8985,
+      "pullback_from_notch_mm": 0.5015,
+      "copper_pct_in_keepout": 0.0
+    },
+    "Gerber_InnerLayer1.G1": {
+      "max_y_mm": 75.39,
+      "pullback_from_notch_mm": 1.01,
+      "copper_pct_in_keepout": 0.0
+    },
+    "Gerber_InnerLayer2.G2": {
+      "max_y_mm": 75.8985,
+      "pullback_from_notch_mm": 0.5015,
+      "copper_pct_in_keepout": 0.0
+    },
+    "Gerber_BottomLayer.GBL": {
+      "max_y_mm": 75.39,
+      "pullback_from_notch_mm": 1.01,
+      "copper_pct_in_keepout": 0.0
+    }
+  },
+  "drills": {
+    "PTH_Through": 234,
+    "PTH_Through_Via": 216,
+    "NPTH_Through": 13
+  },
+  "m3_npth_holes_mm": [
+    [
+      5.0,
+      27.25
+    ],
+    [
+      97.0,
+      27.25
+    ],
+    [
+      5.0,
+      76.75
+    ],
+    [
+      97.0,
+      76.75
+    ]
+  ],
+  "j5_pegs_npth_mm": [
+    [
+      27.5,
+      52.5
+    ],
+    [
+      95.5,
+      35.5
+    ]
+  ],
+  "u2_u6_ep_vias_gbs_open": false,
+  "gto_gts_overlap": {
+    "before_px": 1794,
+    "before_mm2": 4.485,
+    "after_px": 809,
+    "after_mm2": 2.022
+  },
+  "native_drc": {
+    "errors": 0,
+    "warnings": 0,
+    "pours_rebuilt": "4/4"
+  },
+  "native_erc": {
+    "sheets_passed": "6/6",
+    "errors": 0,
+    "warnings": 0
+  },
+  "cpl_summary": {
+    "total": 137,
+    "top_count": 136,
+    "bottom_count": 1,
+    "bottom_refs": [
+      "J5"
+    ],
+    "smt_all_top": true,
+    "oob": 0
+  }
+}

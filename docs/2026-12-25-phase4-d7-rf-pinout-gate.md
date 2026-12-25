@@ -19,7 +19,7 @@ Project: **RaceBox DIY Compact v3** (`110.0 × 79.5 mm`, 4-layer JLCPCB `JLC0416
 ## 2. GNSS Antenna ESD Protection (`D7`) — Populated
 
 * **Change:** Replaced DNP `PESD5V0U1BL,315` (`C85389`, ~2.9 pF, `SOD-882`) with populated **Nexperia `PESD5V0R1BSFYL` (`C461221`)**:
-  * Specs: Bidirectional silicon TVS, $V_{\text{RWM}} = 5\text{ V}$ (safe for 5 V GNSS bias-tee), **$C_j = 0.10\text{ pF}$**, $V_{\text{clamp}} = 9.2\text{ V}$, $I_{pp} = 4.5\text{ A}$ (8/20 µs).
+  * Specs: Bidirectional silicon TVS, $V_{\text{RWM}} = 5\text{ V}$ (safe for 5 V GNSS bias-tee), **$C_j = 0.10\text{ pF}$**, $V_{\text{CL}} = 9.2\text{ V}$ @ 15 A TLP ($I_{pp} = 4.5\text{ A}$, 8/20 µs).
   * Footprint: `SOD-962_L0.6-W0.3-BI` (`DSN0603-2`), placed at `(103.60, 69.40) mm`, rotation `270°`, `addIntoBom: true`.
   * Nets verified: `D7.1 = GNSS_RF_ANT`, `D7.2 = GND`.
   * Schematic `P4_GNSS_IMU` native ERC: **0 errors, 0 warnings** (`passed: true`, 0 floating pins).

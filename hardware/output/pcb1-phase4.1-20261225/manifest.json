@@ -1,0 +1,61 @@
+{
+ "project": "RaceBox DIY Compact v3",
+ "project_id": "d871f69816c848778a777c79a244f862",
+ "phase": "Phase 4.1 (OPSI B: Direct-Mount MSP3520)",
+ "date": "2026-12-25",
+ "easyeda_version": "4.1.128",
+ "stackup": "JLC04161H-3313",
+ "board_size_mm": "110.00 x 82.00",
+ "bom_locked_parts": {
+  "R29": "C46007",
+  "R26": "C25741",
+  "D7": "C461221",
+  "C15": "C1546",
+  "C17": "C19666",
+  "U4": "C49652916",
+  "C1/C2": "C600583",
+  "U5": "C22461202"
+ },
+ "dnp_refs": [
+  "J2",
+  "J5",
+  "J6",
+  "TP1",
+  "U1"
+ ],
+ "files": {
+  "bom.csv": {
+   "bytes": 3087,
+   "sha256": "e2a2ef91ba3de49e741f9dbce8c7225c546d390c515c85a904aa254425213527"
+  },
+  "bom_jlc.csv": {
+   "bytes": 2669,
+   "sha256": "97aee5d11ae246913df869c4f6cb999d342c8a62b9d549911c30d099452272e5"
+  },
+  "bom_jlc_basic_opt_20261225.csv": {
+   "bytes": 2669,
+   "sha256": "97aee5d11ae246913df869c4f6cb999d342c8a62b9d549911c30d099452272e5"
+  },
+  "cpl.csv": {
+   "bytes": 23783,
+   "sha256": "c87cc43a034b2383ed34ede2b39cc18b41324f549f84c72944f6ffed6f1d4dec"
+  },
+  "gerber_verify_report.json": {
+   "bytes": 1715,
+   "sha256": "0b1b6d24edb219c82fa0b266338fb7d1cf24d3b469b1e062e3764d69917432f4"
+  },
+  "gerbers.zip": {
+   "bytes": 329053,
+   "sha256": "50775ee59e532cc5cfc7383703e3a67950f186b802aa62d2d003014a51bb4f4f"
+  },
+  "racebox_v3_native_netlist_phase4.1_20261225.asc": {
+   "bytes": 7922,
+   "sha256": "827956b5912a1fe0e0fec830d304a7e2cff6ba0ea412c746058736e03c896f89"
+  },
+  "racebox_v3_schematic_phase4.1_20261225.pdf": {
+   "bytes": 356946,
+   "sha256": "a1c01b31f754fd6f91428f19f98dd18d062169922de529bd5b9cdc070d0fab2c"
+  }
+ },
+ "gui_cold_reopen_check": "PASS 2026-12-25: Ctrl+S Save All, cold reopen x2, DRC 0/0, ERC 6/6 0/0, pours 4/4; bottom silk J5 Mirror fix promoted from pcb1-phase4.1-reopen-check-20261225"
+}
