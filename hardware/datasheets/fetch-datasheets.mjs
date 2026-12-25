@@ -5,11 +5,11 @@ import { fileURLToPath } from 'node:url';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repoRoot = resolve(here, '../..');
-const bomPath = resolve(repoRoot, 'hardware/bom/racebox-diy-bom-v2.csv');
+const bomPath = resolve(repoRoot, 'hardware/output/pcb1-phase4-20261225/bom_jlc_basic_opt_20261225.csv');
 const pdfDir = resolve(here, 'pdf');
 
-// Parse BOM v2
-const bomLines = readFileSync(bomPath, 'utf8').trim().split('\n').slice(1);
+// Parse Phase 4 BOM + key DNP parts (U1, J2, J5)
+const bomLines = readFileSync(bomPath, 'utf8').trim().split(/\r?\n/).slice(1);
 const parts = bomLines.map((line) => {
   const m = line.match(/^([^,]+),(?:"([^"]+)"|([^,]+)),([^,]+),([^,]+)$/);
   if (!m) throw new Error(`Cannot parse BOM line: ${line}`);
@@ -21,8 +21,16 @@ const parts = bomLines.map((line) => {
   };
 });
 
-// Clean old pdf/ on fresh sync
-if (existsSync(pdfDir)) rmSync(pdfDir, { recursive: true, force: true });
+// Append key DNP parts for complete hardware documentation
+const dnpParts = [
+  { comment: 'ESP32-S3-WROOM-1-N16R8 (DNP)', designator: 'U1', footprint: 'WIRELM-SMD_ESP32-S3-WROOM-1', lcsc: 'C2913202' },
+  { comment: 'KH-SMA-KE8-G (DNP)', designator: 'J2', footprint: 'CONN-SMD_KH-SMA-KE8-G', lcsc: 'C530661' },
+  { comment: 'BH-21700-B1BJ001 (DNP)', designator: 'J5', footprint: 'BAT-SMD_L82.5.5-W25-BH-21700-B1BJ001', lcsc: 'C20606791' },
+];
+for (const dp of dnpParts) {
+  if (!parts.some((p) => p.lcsc === dp.lcsc)) parts.push(dp);
+}
+
 mkdirSync(pdfDir, { recursive: true });
 
 function safeSlug(s) {
