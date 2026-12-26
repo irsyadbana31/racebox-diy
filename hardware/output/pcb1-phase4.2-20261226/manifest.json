@@ -28,32 +28,32 @@
  ],
  "files": {
   "Gerber_PCB1_2026-12-26.zip": {
-   "bytes": 427734,
-   "sha256": "838b0e3688f6b528ff1327443175ced8bcd1acfcc7661e96b2b3ef7d4408f094"
+   "bytes": 427836,
+   "sha256": "971acbf36b3e8f9053796f53c900d5f09de50b4e7e29e59cfef14ce841e4085a"
   },
   "bom.csv": {
-   "bytes": 7532,
-   "sha256": "6ec379f0a428775a4ff1201308c168c6d7ec729fbdd106790098fdc65291446f"
+   "bytes": 7533,
+   "sha256": "bae7aa0c1f48b1685a423ccc6710d712e4279e0e37a1706dada6c4c61c5a3df1"
   },
   "bom_jlc.csv": {
    "bytes": 2704,
-   "sha256": "f95894ee2fdf6a69aabae869aa706c7252b0fdfa3a8ced524d073ae7e3dd56cf"
+   "sha256": "3b269857e9bfda5d775bf644fd970ea73971100c9887e9f10e0a25cced1e81b9"
   },
   "bom_jlc_smt_only.csv": {
    "bytes": 2501,
-   "sha256": "949089e7995bd053a1c6a5313a3e8a574ed1a1e0d643cbb27b34c6e587773c4a"
+   "sha256": "20929b169d61ef788258fe6d1d69ffd14050c4e8a002a3433ecfc508461848d9"
   },
   "cpl.csv": {
    "bytes": 4437,
-   "sha256": "f91e47c1cbef6d4f518ca4b22d9e5f4e267e3e7c984149b09f54e19939d8fb8d"
+   "sha256": "7cd6b244c2687e966d64c9fd2eb0a8c07e38a77c3b98cca16738fcc4319e6ac1"
   },
   "cpl_jlc.csv": {
    "bytes": 4581,
-   "sha256": "c1beb576d97f35ec4a47e47f9ac6b6a36afc1264c9fa39f7ca4ae340a019c907"
+   "sha256": "085ddb31d00b012665252bebe3754550b4acf2a4f8defe0d2ce2f3816f384403"
   },
   "pnp.csv": {
    "bytes": 4307,
-   "sha256": "0fc24e8fb3f82c84683e7972887c8135ac18a1f56e77f4735e4a223033fa741a"
+   "sha256": "3363f0ee935fd8fe8da113fea2b299a0b0e063fe9ca829e57f3151a97d0c2018"
   },
   "racebox_v3_native_netlist_phase4.2_20261226.asc": {
    "bytes": 8004,

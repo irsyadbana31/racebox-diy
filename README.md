@@ -10,7 +10,7 @@ Standalone **25 Hz GPS lap timer, drag meter & telemetry logger** — **ESP32-S3
 | Subsystem | Spec |
 |---|---|
 | MCU | `ESP32-S3-WROOM-1-N16R8` (`C2913202`), **Bottom (`B`) DNP + hand-solder castellated** |
-| GNSS | `u-blox NEO-M9N-00B` (`C49652916`), 25 Hz, 4-constellation, `BT1` (`CR1220-A1`) **Bottom (`B`) DNP** |
+| GNSS | `u-blox NEO-M9N-00B-00` (`C49652916`), 25 Hz, 4-constellation, `BT1` (`CR1220-A1`) **Bottom (`B`) DNP** |
 | Antenna + RF | **QUESCAN QU1712B** (SMA-J, tepi atas `(88.0, 97.2) mm`, 3–6 V ≤40 mA, LNA 30 dB), `D7` `PESD5V0R1BSFYL` (`C461221`, 0.10 pF, `VRWM 5 V`, `V_CL = 9.2 V @ 15 A TLP`), 50 Ω CPWG (`0.145 mm` → `49.79 Ω` on `JLC04161H-3313`) + 13 via GND fence |
 | IMU | **ST `LSM6DSV32XTR`** (`C22461202`, `LGA-14L`, 4-wire SPI) |
 | Fuel gauge | `MAX17048G+T10` (`C2682616`) |
