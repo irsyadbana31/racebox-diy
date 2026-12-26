@@ -1,0 +1,64 @@
+{
+  "project": "RaceBox DIY Compact v3",
+  "project_id": "d871f69816c848778a777c79a244f862",
+  "phase": "Phase 4.3 (Zero non-EP SMT via-in-pad/overlap + 5x U2 thermal vias + clean manifests)",
+  "date": "2026-12-26",
+  "easyeda_version": "4.1.140",
+  "stackup": "JLC04161H-3313",
+  "board_size_mm": "100.00 x 100.00",
+  "dnp_refs": [
+    "BT1",
+    "J2",
+    "J5",
+    "J6",
+    "TP1",
+    "U1"
+  ],
+  "bom_locked_parts": {
+    "R29": "C46007",
+    "R26": "C25741",
+    "D7": "C461221",
+    "C15": "C1546",
+    "C17": "C19666",
+    "U4": "C49652916",
+    "C1/C2": "C600583",
+    "U5": "C22461202",
+    "Q2/Q3": "C15127",
+    "LED1-5": "C2886570"
+  },
+  "files": {
+    "Gerber_PCB1_2026-12-26.zip": {
+      "bytes": 428478,
+      "sha256": "5f33aa5259c9381dcb36eeff010aa114162f06cc4b33a0200c3eae23a24a72a0"
+    },
+    "bom.csv": {
+      "bytes": 7533,
+      "sha256": "bae7aa0c1f48b1685a423ccc6710d712e4279e0e37a1706dada6c4c61c5a3df1"
+    },
+    "bom_jlc.csv": {
+      "bytes": 2704,
+      "sha256": "3b269857e9bfda5d775bf644fd970ea73971100c9887e9f10e0a25cced1e81b9"
+    },
+    "bom_jlc_smt_only.csv": {
+      "bytes": 2501,
+      "sha256": "20929b169d61ef788258fe6d1d69ffd14050c4e8a002a3433ecfc508461848d9"
+    },
+    "cpl.csv": {
+      "bytes": 4437,
+      "sha256": "7cd6b244c2687e966d64c9fd2eb0a8c07e38a77c3b98cca16738fcc4319e6ac1"
+    },
+    "cpl_jlc.csv": {
+      "bytes": 4581,
+      "sha256": "085ddb31d00b012665252bebe3754550b4acf2a4f8defe0d2ce2f3816f384403"
+    },
+    "pnp.csv": {
+      "bytes": 4307,
+      "sha256": "3363f0ee935fd8fe8da113fea2b299a0b0e063fe9ca829e57f3151a97d0c2018"
+    },
+    "racebox_v3_native_netlist_phase4.3_20261226.asc": {
+      "bytes": 8004,
+      "sha256": "05807d0a48e553a8ddec67bfab2e2d98db0faf5d20ffb8daf2f0f914dcae949c"
+    }
+  },
+  "gui_cold_reopen_check": "PASS 2026-12-26: GUI Ctrl+S + API save + graceful close + reopen, 379 vias, 4/4 pours present, DRC 0/0"
+}

@@ -4,9 +4,11 @@ import argparse
 import csv
 import hashlib
 import json
+import math
 import os
 import re
 import sys
+import zipfile
 
 
 def parse_mm(val: str) -> float:
@@ -34,10 +36,56 @@ def find_tbd(obj, prefix=""):
     return hits
 
 
+def seg_hits_box(x1, y1, x2, y2, bx1, by1, bx2, by2):
+    if max(x1, x2) < bx1 or min(x1, x2) > bx2 or max(y1, y2) < by1 or min(y1, y2) > by2:
+        return False
+    dx, dy = x2 - x1, y2 - y1
+    t0, t1 = 0.0, 1.0
+    for p, q in [(-dx, x1 - bx1), (dx, bx2 - x1), (-dy, y1 - by1), (dy, by2 - y1)]:
+        if p == 0:
+            if q < 0:
+                return False
+        else:
+            r = q / p
+            if p < 0:
+                if r > t1:
+                    return False
+                if r > t0:
+                    t0 = r
+            else:
+                if r < t0:
+                    return False
+                if r < t1:
+                    t1 = r
+    return True
+
+
+def parse_excellon_mm(txt: str):
+    tools = {}
+    holes = []
+    cur_d = 0.0
+    for line in txt.splitlines():
+        s = line.strip()
+        m = re.match(r"^(T\d+)C([0-9.]+)", s)
+        if m:
+            tools[m.group(1)] = float(m.group(2))
+        elif re.match(r"^T\d+$", s):
+            cur_d = tools.get(s, 0.0)
+        elif s.startswith("X"):
+            mx = re.search(r"X([-0-9.]+)", s)
+            my = re.search(r"Y([-0-9.]+)", s)
+            if mx and my:
+                xv, yv = mx.group(1), my.group(1)
+                x = float(xv) if "." in xv else int(xv) / 100000.0
+                y = float(yv) if "." in yv else int(yv) / 100000.0
+                holes.append((cur_d, x, y))
+    return holes
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--contract", default="hardware/interface-contract.json")
-    ap.add_argument("--export-dir", default="hardware/output/pcb1-phase4.1-20261225")
+    ap.add_argument("--export-dir", default="hardware/output/pcb1-phase4.3-20261226")
     ap.add_argument("--tol-mm", type=float, default=0.15)
     ap.add_argument("--strict-enclosure", action="store_true",
                     help="Also fail if enclosure_envelope contains TBD/PARKED fields.")
@@ -46,6 +94,9 @@ def main() -> int:
     errors = []
     with open(args.contract, encoding="utf-8") as f:
         contract = json.load(f)
+
+    board = contract["board"]
+    dnp = set(board["dnp_refs"])
 
     # 1. Check TBD in PCB sections (and enclosure if --strict-enclosure)
     pcb_sections = {k: v for k, v in contract.items() if k != "enclosure_envelope"}
@@ -69,13 +120,11 @@ def main() -> int:
                 ref = row["Designator"].strip()
                 cpl_rows[ref] = row
 
-        board = contract["board"]
         if len(cpl_rows) != board["expected_total_components"]:
             errors.append(
                 f"CPL_COUNT_MISMATCH: got {len(cpl_rows)}, expected {board['expected_total_components']}"
             )
 
-        dnp = set(board["dnp_refs"])
         smt_side = board["smt_side"]
         wrong_side = [
             ref for ref, r in cpl_rows.items()
@@ -103,7 +152,7 @@ def main() -> int:
             if grot != erot:
                 errors.append(f"FIXED_ROT_MISMATCH {ref}: got {grot} deg, expected {erot} deg")
 
-    # 3. Check bom_jlc.csv has rows and valid LCSC codes
+    # 3. Check bom_jlc.csv (+ bom_jlc_smt_only.csv parity when present)
     bom_path = os.path.join(args.export_dir, "bom_jlc.csv")
     if not os.path.isfile(bom_path):
         errors.append(f"MISSING_FILE: {bom_path}")
@@ -128,8 +177,18 @@ def main() -> int:
             ]
             if missing_lcsc:
                 errors.append(f"BOM_INVALID_LCSC: {missing_lcsc[:10]}")
+        smt_path = os.path.join(args.export_dir, "bom_jlc_smt_only.csv")
+        if os.path.isfile(smt_path):
+            with open(smt_path, newline="", encoding="utf-8-sig") as f:
+                smt_rows = list(csv.DictReader(f))
+            smt_refs = [x.strip() for r in smt_rows for x in r["Designator"].split(",") if x.strip()]
+            jlc_refs = [x.strip() for r in rows for x in r["Designator"].split(",") if x.strip()]
+            if len(smt_refs) != board["expected_smt_components"]:
+                errors.append(f"BOM_SMT_COUNT_MISMATCH: got {len(smt_refs)}, expected {board['expected_smt_components']}")
+            if set(jlc_refs) - set(smt_refs) != dnp:
+                errors.append(f"BOM_DNP_DIFF_MISMATCH: got {sorted(set(jlc_refs) - set(smt_refs))}, expected {sorted(dnp)}")
 
-    # 4. Check manifest.json SHA-256 if present
+    # 4. Check manifest.json SHA-256 (and bundle-manifest.json if present)
     manifest_path = os.path.join(args.export_dir, "manifest.json")
     checked_hashes = 0
     if os.path.isfile(manifest_path):
@@ -148,6 +207,109 @@ def main() -> int:
                     errors.append(f"MANIFEST_SHA256_MISMATCH: {fname}")
                 else:
                     checked_hashes += 1
+
+    # 5. Deep Gerber checks: 4-layer keepout, G1 no signal tracks, NPTH holes, non-EP SMT via-in-pad
+    gerber_zips = [f for f in os.listdir(args.export_dir) if f.lower().endswith(".zip") and "gerber" in f.lower()]
+    if gerber_zips:
+        zp = os.path.join(args.export_dir, sorted(gerber_zips)[-1])
+        with zipfile.ZipFile(zp) as z:
+            names = set(z.namelist())
+            ko_list = contract.get("keepouts_mm", [])
+            layer_map = {
+                "GTL": "Gerber_TopLayer.GTL",
+                "G1": "Gerber_InnerLayer1.G1",
+                "G2": "Gerber_InnerLayer2.G2",
+                "GBL": "Gerber_BottomLayer.GBL",
+            }
+            for code, lname in layer_map.items():
+                if lname not in names:
+                    continue
+                txt = z.read(lname).decode("utf-8", errors="replace")
+                cx = cy = 0.0
+                in_r = False
+                rpts = []
+                cur_c = ""
+                g1_nonpour = 0
+                for line in txt.splitlines():
+                    s = line.strip()
+                    if s.startswith("G04"):
+                        cur_c = s
+                        continue
+                    if s.startswith("G36"):
+                        in_r = True
+                        rpts = []
+                        continue
+                    if s.startswith("G37"):
+                        in_r = False
+                        for ko in ko_list:
+                            if code in ko["layers"] and any(ko["min_x"] < x < ko["max_x"] and ko["min_y"] < y < ko["max_y"] for x, y in rpts):
+                                errors.append(f"KEEPOUT_REGION_VIOLATION: {lname} in {ko['name']}")
+                        continue
+                    if not s or s.startswith("%"):
+                        continue
+                    mx = re.search(r"X([-+]?\d+)", s)
+                    my = re.search(r"Y([-+]?\d+)", s)
+                    nx = int(mx.group(1)) / 100000.0 if mx else cx
+                    ny = int(my.group(1)) / 100000.0 if my else cy
+                    if mx or my:
+                        if in_r:
+                            rpts.append((nx, ny))
+                        elif re.search(r"D0?1\*$", s):
+                            for ko in ko_list:
+                                if code in ko["layers"] and seg_hits_box(cx, cy, nx, ny, ko["min_x"], ko["min_y"], ko["max_x"], ko["max_y"]):
+                                    errors.append(f"KEEPOUT_DRAW_VIOLATION: {lname} in {ko['name']}")
+                            if code == "G1" and "Copper" not in cur_c:
+                                g1_nonpour += 1
+                        elif re.search(r"D0?3\*$", s):
+                            for ko in ko_list:
+                                if code in ko["layers"] and (ko["min_x"] < nx < ko["max_x"] and ko["min_y"] < ny < ko["max_y"]):
+                                    errors.append(f"KEEPOUT_FLASH_VIOLATION: {lname} in {ko['name']}")
+                        cx, cy = nx, ny
+                if code == "G1" and g1_nonpour > 0:
+                    errors.append(f"G1_SIGNAL_TRACKS: {g1_nonpour} non-pour draws on InnerLayer1")
+
+            if "Drill_NPTH_Through.DRL" in names:
+                nholes = parse_excellon_mm(z.read("Drill_NPTH_Through.DRL").decode("utf-8", errors="replace"))
+                for h in contract.get("mounting_holes_mm", {}).get("holes", []) + contract.get("battery_pegs_mm", {}).get("holes", []):
+                    if not nholes:
+                        errors.append(f"NPTH_MISSING: {h['id']}")
+                        continue
+                    best = min(nholes, key=lambda hh: math.hypot(hh[1] - h["x_mm"], hh[2] - h["y_mm"]))
+                    err = math.hypot(best[1] - h["x_mm"], best[2] - h["y_mm"])
+                    if err > args.tol_mm:
+                        errors.append(f"NPTH_DRIFT {h['id']}: err={err:.3f} mm")
+
+            if "FlyingProbeTesting.json" in names and "Drill_PTH_Through_Via.DRL" in names:
+                fpt = json.loads(z.read("FlyingProbeTesting.json").decode("utf-8"))
+                pf = fpt["pins"]["fields"]
+                pins = [dict(zip(pf, r)) for r in fpt["pins"]["rows"]]
+                vias = parse_excellon_mm(z.read("Drill_PTH_Through_Via.DRL").decode("utf-8", errors="replace"))
+                mil = 0.0254
+                ep_allow = {"U2_25", "U6_15"}
+                vip_bad = []
+                for p in pins:
+                    if (p["HOLE_SIZE"] or 0) > 0:
+                        continue
+                    ref = p["PIN_NAME"].rsplit("_", 1)[0]
+                    if ref in dnp or p["PIN_NAME"] in ep_allow:
+                        continue
+                    px, py = p["PIN_X"] * mil, p["PIN_Y"] * mil
+                    sx, sy = p["PAD_SIZEX"] * mil, p["PAD_SIZEY"] * mil
+                    a = -math.radians(p["PAD_ANGLE"] or 0)
+                    for vd, vx, vy in vias:
+                        if abs(vx - px) > max(sx, sy) + 1 or abs(vy - py) > max(sx, sy) + 1:
+                            continue
+                        dx, dy = vx - px, vy - py
+                        lx = dx * math.cos(a) - dy * math.sin(a)
+                        ly = dx * math.sin(a) + dy * math.cos(a)
+                        ex = max(0.0, abs(lx) - sx / 2)
+                        ey = max(0.0, abs(ly) - sy / 2)
+                        inside = abs(lx) <= sx / 2 and abs(ly) <= sy / 2
+                        gap = -vd / 2 if inside else math.hypot(ex, ey) - vd / 2
+                        if gap < 0.0:
+                            vip_bad.append(f"{p['PIN_NAME']}({gap:+.3f}mm)")
+                if vip_bad:
+                    errors.append(f"NON_EP_SMT_VIA_OVERLAP: {sorted(set(vip_bad))}")
 
     print(
         f"[contract] export={args.export_dir} cpl={len(cpl_rows)} "

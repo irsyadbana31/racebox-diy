@@ -1,14 +1,14 @@
 # AGENTS.md — RaceBox DIY Compact v3
 
-Standalone 25 Hz GPS lap timer & telemetry logger (`110.00 x 82.00 mm`, 4-layer JLCPCB `JLC04161H-3313`, 1-sided Top SMT).
-Active baseline: **Phase 4.1 (OPSI B: Direct-Mount MSP3520)** in `hardware/output/pcb1-phase4.1-20261225/`.
+Standalone 25 Hz GPS lap timer & telemetry logger (`100.00 x 100.00 mm`, 4-layer JLCPCB `JLC04161H-3313`, 1-sided Top SMT).
+Active baseline: **Phase 4.3 (100x100 mm, zero non-EP SMT via-in-pad/overlap, 5x U2 thermal vias)** in `hardware/output/pcb1-phase4.3-20261226/`.
 
 ## Locked Architecture (do not substitute without owner go)
-- **MCU:** `ESP32-S3-WROOM-1-N16R8` (`C2913202`, DNP hand-solder)
-- **GNSS + RF:** `u-blox NEO-M9N-00B` (`C49652916`), `QUESCAN QU1712B` SMA-J, `D7` `PESD5V0R1BSFYL` (`C461221`), 50 ohm CPWG (`0.145 mm`)
+- **MCU:** `ESP32-S3-WROOM-1-N16R8` (`C2913202`, Bottom DNP hand-solder castellated)
+- **GNSS + RF:** `u-blox NEO-M9N-00B-00` (`C49652916`), `QUESCAN QU1712B` SMA-J (mates `J2` `KH-SMA-KE8-G` DNP), `D7` `PESD5V0R1BSFYL` (`C461221`), 50 ohm CPWG (`0.145 mm`)
 - **IMU / Fuel:** `ST LSM6DSV32XTR` (`C22461202`, 4-wire SPI), `MAX17048G+T10` (`C2682616`)
-- **Power:** `BQ25601` (`PSEL=HIGH`, FW sets `REG00`), `TPS63020` (`3.450 V`, `PS/SYNC=VSYS`), `TPS7A2033`, `TPS61023` (`4.950 V`), `TPS2553`, `J5` 21700 Bottom DNP
-- **Display / UI:** `MSP3520` 3.5" SPI TFT (`92.00 x 49.50 mm` M3 NPTH), `TF-01A` microSD, `5x SK6812SIDE-A`, buzzer
+- **Power:** `BQ25601` (`PSEL=HIGH`, FW sets `REG00`), `Q2/Q3` `AO3401A` (`C15127`), `TPS63020` (`3.450 V`, `PS/SYNC=VSYS`), `TPS7A2033`, `TPS61023` (`4.950 V`), `TPS2553`, `C1/C2` `T520B107M010ATE070` (`C600583`), `J5` 21700 Bottom DNP
+- **Display / UI:** `MSP3520` 3.5" SPI TFT (`92.00 x 49.50 mm` M3 NPTH), `TF-01A` microSD, `5x SK6812mini-012` (`C2886570`), buzzer
 
 ## Hard Operating Rules
 1. **Single-writer EasyEDA:** Only ONE writer at a time (Muse / agy / Gemini). On `LOCKED_BY`, stop and report — never retry-loop. Read-only tools are always safe.
@@ -28,5 +28,5 @@ Active baseline: **Phase 4.1 (OPSI B: Direct-Mount MSP3520)** in `hardware/outpu
 
 ## Source of Truth
 - Mechanical/electrical interface: `hardware/interface-contract.json`
-- Latest gate report: `docs/2026-12-25-phase4.1-opsi-b-release-gate.md`
+- Latest gate report: `docs/PHASE43_HANDOFF.md`
 - Full EasyEDA playbook (reference only, do not preload): `/data/home/pcb-playbook/PLAYBOOK.md`

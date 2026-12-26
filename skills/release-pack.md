@@ -15,7 +15,7 @@ Load when finalizing a PCB revision for JLCPCB fabrication / assembly handoff.
 ## 3. Deterministic Gate (`make check`)
 - Run: `make check EXPORT_DIR=hardware/output/pcb1-<phase>-<YYYYMMDD>`
 - Must exit `0`:
-  - `export_verify.py`: Gerber zip >=10 files, GKO outline exact `110.00 x 82.00 mm`, non-empty BOM/CPL, 0 OOB centroids.
+  - `export_verify.py`: Gerber zip >=10 files, GKO outline exact `100.00 x 100.00 mm`, non-empty BOM/CPL, 0 OOB centroids.
   - `check_contract.py`: all `fixed_components` match within `0.15 mm`, all non-DNP parts on Top (`T`), valid `C\d+` LCSC codes, `manifest.json` SHA-256 verified.
   - `drc_check.py --probe-only`: bridge status recorded.
 

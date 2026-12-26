@@ -1,4 +1,4 @@
-EXPORT_DIR ?= hardware/output/pcb1-phase4.2-20261226
+EXPORT_DIR ?= hardware/output/pcb1-phase4.3-20261226
 CONTRACT   ?= hardware/interface-contract.json
 WIDTH_MM   ?= 100.0
 HEIGHT_MM  ?= 100.0

@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "RaceBox DIY Compact v3",
-  "phase": "4.2 (100x100 mm + Top-Firing Shift-Light + AO3401A + PajoPCB Routing)",
+  "phase": "4.3 (100x100 mm + Zero non-EP SMT via-in-pad/overlap + 5x U2 thermal vias)",
   "frozen_date": "2026-12-26",
-  "source": "docs/PHASE42_HANDOFF.md + hardware/output/pcb1-phase4.2-20261226/cpl.csv",
+  "source": "docs/PHASE43_HANDOFF.md + hardware/output/pcb1-phase4.3-20261226/cpl.csv",
   "board": {
     "width_mm": 100.0,
     "height_mm": 100.0,

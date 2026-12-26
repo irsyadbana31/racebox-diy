@@ -5,7 +5,7 @@ Load when auditing or modifying EasyEDA Pro schematics or PCB layout.
 ## 1. Preflight (read-only)
 - Verify no other writer is active (Muse / agy / Gemini). On `LOCKED_BY`, stop immediately.
 - Read live positions/nets before moving anything; never trust stale coordinates.
-- Record baseline: project/PCB UUIDs, outline (`110.00 x 82.00 mm`), component count (`137`), pour count (`4`), and baseline DRC/ERC.
+- Record baseline: project/PCB UUIDs, outline (`100.00 x 100.00 mm`), component count (`137`), pour count (`4`), and baseline DRC/ERC.
 
 ## 2. Schematic Readability Gate (equal weight to ERC 0/0)
 - Zero `TBD`/placeholder values and zero symbol-vs-MPN/footprint mismatches.
