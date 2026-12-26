@@ -1,32 +1,32 @@
 {
   "schema_version": "1.0",
   "project": "RaceBox DIY Compact v3",
-  "phase": "4.1 (OPSI B: Direct-Mount MSP3520)",
-  "frozen_date": "2026-12-25",
-  "source": "docs/2026-12-25-phase4.1-opsi-b-release-gate.md + hardware/output/pcb1-phase4.1-20261225/cpl.csv",
+  "phase": "4.2 (100x100 mm + Top-Firing Shift-Light + AO3401A + PajoPCB Routing)",
+  "frozen_date": "2026-12-26",
+  "source": "docs/PHASE42_HANDOFF.md + hardware/output/pcb1-phase4.2-20261226/cpl.csv",
   "board": {
-    "width_mm": 110.0,
-    "height_mm": 82.0,
+    "width_mm": 100.0,
+    "height_mm": 100.0,
     "layers": 4,
     "stackup": "JLC04161H-3313",
     "smt_side": "T",
     "expected_total_components": 137,
-    "expected_smt_components": 132,
-    "dnp_refs": ["J2", "J5", "J6", "TP1", "U1"]
+    "expected_smt_components": 131,
+    "dnp_refs": ["BT1", "J2", "J5", "J6", "TP1", "U1"]
   },
   "antenna_notch_mm": {
     "min_x": 13.4,
     "max_x": 32.6,
-    "min_y": 76.4,
-    "max_y": 82.0
+    "min_y": 94.4,
+    "max_y": 100.0
   },
   "keepouts_mm": [
     {
       "name": "ESP32_ANT_KEEPOUT",
       "min_x": 13.0,
       "max_x": 33.0,
-      "min_y": 76.2,
-      "max_y": 82.0,
+      "min_y": 94.2,
+      "max_y": 100.0,
       "layers": ["GTL", "G1", "G2", "GBL"],
       "max_copper_pct": 0.0
     }
@@ -37,34 +37,35 @@
     "drill_dia_mm": 3.2,
     "boss_keepout_dia_mm": 6.5,
     "holes": [
-      {"id": "M3_1_BL", "x_mm": 5.0, "y_mm": 27.25},
-      {"id": "M3_2_BR", "x_mm": 97.0, "y_mm": 27.25},
-      {"id": "M3_3_TL", "x_mm": 5.0, "y_mm": 76.75},
-      {"id": "M3_4_TR", "x_mm": 97.0, "y_mm": 76.75}
+      {"id": "M3_1_BL", "x_mm": 4.0,  "y_mm": 27.42},
+      {"id": "M3_2_BR", "x_mm": 96.0, "y_mm": 27.42},
+      {"id": "M3_3_TL", "x_mm": 4.0,  "y_mm": 76.92},
+      {"id": "M3_4_TR", "x_mm": 96.0, "y_mm": 76.92}
     ]
   },
   "battery_pegs_mm": {
     "drill_dia_mm": 4.0,
     "holes": [
-      {"id": "J5_PEG_1", "x_mm": 27.5, "y_mm": 52.5},
-      {"id": "J5_PEG_2", "x_mm": 95.5, "y_mm": 35.5}
+      {"id": "J5_PEG_1", "x_mm": 17.5, "y_mm": 52.5},
+      {"id": "J5_PEG_2", "x_mm": 85.5, "y_mm": 35.5}
     ]
   },
   "fixed_components": [
-    {"ref": "J1",  "role": "USB-C",        "x_mm": 5.2,   "y_mm": 11.0, "side": "T", "rotation_deg": 270},
-    {"ref": "J2",  "role": "SMA GNSS",     "x_mm": 107.2, "y_mm": 71.4, "side": "T", "rotation_deg": 270},
-    {"ref": "J3",  "role": "microSD",      "x_mm": 83.5,  "y_mm": 10.0, "side": "T", "rotation_deg": 0},
-    {"ref": "J5",  "role": "21700 holder", "x_mm": 61.5,  "y_mm": 44.0, "side": "B", "rotation_deg": 0},
-    {"ref": "J6",  "role": "MSP3520 hdr",  "x_mm": 4.0,   "y_mm": 52.0, "side": "T", "rotation_deg": 270},
-    {"ref": "SW1", "role": "Button 1",     "x_mm": 105.0, "y_mm": 35.0, "side": "T", "rotation_deg": 0},
-    {"ref": "SW2", "role": "Power button", "x_mm": 102.2, "y_mm": 3.4,  "side": "T", "rotation_deg": 0},
-    {"ref": "SW3", "role": "Button 3",     "x_mm": 105.0, "y_mm": 46.5, "side": "T", "rotation_deg": 90},
-    {"ref": "SW4", "role": "Button 4",     "x_mm": 105.0, "y_mm": 55.5, "side": "T", "rotation_deg": 90},
-    {"ref": "U1",  "role": "ESP32-S3",     "x_mm": 23.0,  "y_mm": 66.5, "side": "T", "rotation_deg": 0},
-    {"ref": "U4",  "role": "NEO-M9N",      "x_mm": 87.5,  "y_mm": 65.5, "side": "T", "rotation_deg": 0},
-    {"ref": "U5",  "role": "LSM6DSV32X",   "x_mm": 47.1,  "y_mm": 57.8, "side": "T", "rotation_deg": 0},
-    {"ref": "BT1", "role": "CR1220 cell",  "x_mm": 68.5,  "y_mm": 55.8, "side": "T", "rotation_deg": 0},
-    {"ref": "BZ1", "role": "Buzzer",       "x_mm": 45.5,  "y_mm": 67.5, "side": "T", "rotation_deg": 0}
+    {"ref": "J1",  "role": "USB-C",        "x_mm": 5.2,   "y_mm": 11.0,  "side": "T", "rotation_deg": 270},
+    {"ref": "J2",  "role": "SMA GNSS",     "x_mm": 88.0,  "y_mm": 97.2,  "side": "T", "rotation_deg": 0},
+    {"ref": "J3",  "role": "microSD",      "x_mm": 78.5,  "y_mm": 10.0,  "side": "T", "rotation_deg": 0},
+    {"ref": "J4",  "role": "SH1.0 4P",     "x_mm": 70.0,  "y_mm": 94.8,  "side": "T", "rotation_deg": 180},
+    {"ref": "J5",  "role": "21700 holder", "x_mm": 51.5,  "y_mm": 44.0,  "side": "B", "rotation_deg": 0},
+    {"ref": "J6",  "role": "MSP3520 hdr",  "x_mm": 3.0,   "y_mm": 52.17, "side": "T", "rotation_deg": 270},
+    {"ref": "SW1", "role": "Button 1",     "x_mm": 41.5,  "y_mm": 94.8,  "side": "T", "rotation_deg": 90},
+    {"ref": "SW2", "role": "Power button", "x_mm": 94.5,  "y_mm": 3.8,   "side": "T", "rotation_deg": 0},
+    {"ref": "SW3", "role": "Button 3",     "x_mm": 51.6,  "y_mm": 94.8,  "side": "T", "rotation_deg": 0},
+    {"ref": "SW4", "role": "Button 4",     "x_mm": 60.6,  "y_mm": 94.8,  "side": "T", "rotation_deg": 0},
+    {"ref": "U1",  "role": "ESP32-S3",     "x_mm": 23.0,  "y_mm": 84.5,  "side": "B", "rotation_deg": 180},
+    {"ref": "U4",  "role": "NEO-M9N",      "x_mm": 87.5,  "y_mm": 65.5,  "side": "T", "rotation_deg": 0},
+    {"ref": "U5",  "role": "LSM6DSV32X",   "x_mm": 47.1,  "y_mm": 57.8,  "side": "T", "rotation_deg": 0},
+    {"ref": "BT1", "role": "CR1220 cell",  "x_mm": 68.5,  "y_mm": 68.0,  "side": "B", "rotation_deg": 0},
+    {"ref": "BZ1", "role": "Buzzer",       "x_mm": 45.5,  "y_mm": 67.5,  "side": "T", "rotation_deg": 0}
   ],
   "enclosure_envelope": {
     "msp3520_width_mm": 98.0,

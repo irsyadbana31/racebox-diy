@@ -1,4 +1,4 @@
-# Datasheets Komponen — RaceBox DIY Compact (Phase 4)
+# Datasheets Komponen — RaceBox DIY Compact (Phase 4.2)
 
 Indeks datasheet untuk **60 baris** (**57 baris BOM Phase 4** + **3 part DNP utama**: `U1`, `J2`, `J5`) yang diambil dari **JLCPCB File API** (`bom_jlc_basic_opt_20261225.csv`).
 
@@ -8,11 +8,11 @@ Indeks datasheet untuk **60 baris** (**57 baris BOM Phase 4** + **3 part DNP uta
 - **Sinkronisasi ulang:** jalankan `node hardware/datasheets/fetch-datasheets.mjs`.
 - **Galeri Typical Application Circuits:** [`typical-circuits/README.md`](typical-circuits/README.md) · [`typical-circuits-reference.pdf`](typical-circuits/typical-circuits-reference.pdf).
 
-## Tabel Lengkap Datasheet (60 Part Phase 4)
+## Tabel Lengkap Datasheet (60 Part Phase 4.2)
 
 | Designator | Komponen | Brand | JLCPCB | File PDF | Ukuran | Sumber |
 | :--- | :--- | :--- | :--- | :--- | ---: | :--- |
-| `BT1` | **CR1220-A1** | HanElectricity | [C48601334](https://jlcpcb.com/partdetail/HanElectricity-CR1220A1/C48601334) | *Belum ada raw PDF* ([LCSC viewer](https://www.lcsc.com/datasheet/lcsc_datasheet_2504281715_HanElectricity-CR1220-A1_C48601334.pdf)) | - | Missing |
+| `BT1` | **CR1220-A1 (DNP)** | HanElectricity | [C48601334](https://jlcpcb.com/partdetail/HanElectricity-CR1220A1/C48601334) | *Belum ada raw PDF* ([LCSC viewer](https://www.lcsc.com/datasheet/lcsc_datasheet_2504281715_HanElectricity-CR1220-A1_C48601334.pdf)) | - | Missing |
 | `BZ1` | **MLT-5020** | Jiangsu Huaneng Elec | [C94598](https://jlcpcb.com/partdetail/Jiangsu_HuanengElec-MLT5020/C94598) | [C94598_MLT-5020.pdf](pdf/C94598_MLT-5020.pdf) | 481 KB | JLC Mirror |
 | `C1,C2` | **T520B107M010ATE070** | KEMET | [C600583](https://jlcpcb.com/partdetail/KEMET-T520B107M010ATE070/C600583) | [C600583_T520B107M010ATE070.pdf](pdf/C600583_T520B107M010ATE070.pdf) | 2.09 MB | JLC Mirror |
 | `C3,C4,C5,C10,C16,C31,C42,C45` | **CL21A106KAYNNNE** | Samsung Electro-Mechanics | [C15850](https://jlcpcb.com/partdetail/16532-CL21A106KAYNNNE/C15850) | [SAMSUNG_CL-Series_MLCC_Shared.pdf](pdf/SAMSUNG_CL-Series_MLCC_Shared.pdf) | 7.49 MB | JLC Mirror (shared) |
@@ -36,9 +36,9 @@ Indeks datasheet untuk **60 baris** (**57 baris BOM Phase 4** + **3 part DNP uta
 | `L1,L3` | **SMNR4020-2.2UH** | SXN(Shun Xiang Nuo Elec) | [C135262](https://jlcpcb.com/partdetail/146573-SMNR4020_22UH/C135262) | [C135262_SMNR4020-2.2UH.pdf](pdf/C135262_SMNR4020-2.2UH.pdf) | 915 KB | JLC File API |
 | `L2` | **CKCS4018-1.5uH/N** | CENKER | [C354573](https://jlcpcb.com/partdetail/CENKER-CKCS4018_1_5uHN/C354573) | [C354573_CKCS4018-1.5uH_N.pdf](pdf/C354573_CKCS4018-1.5uH_N.pdf) | 718 KB | JLC File API |
 | `L4` | **LQG15HS27NJ02D** | Murata Electronics | [C12669](https://jlcpcb.com/partdetail/MurataElectronics-LQG15HS27NJ02D/C12669) | [C12669_LQG15HS27NJ02D.pdf](pdf/C12669_LQG15HS27NJ02D.pdf) | 243 KB | JLC File API |
-| `LED1,LED2,LED3,LED4,LED5` | **SK6812SIDE-A** | OPSCO Optoelectronics | [C5378721](https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812SIDEA/C5378721) | [C5378721_SK6812SIDE-A.pdf](pdf/C5378721_SK6812SIDE-A.pdf) | 830 KB | JLC File API |
+| `LED1,LED2,LED3,LED4,LED5` | **SK6812mini-012** | OPSCO Optoelectronics | [C2886570](https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812mini012/C2886570) | [C2886570_SK6812mini-012.pdf](pdf/C2886570_SK6812mini-012.pdf) | 744 KB | JLC File API |
 | `Q1,Q6` | **FS8205A** | FUXINSEMI | [C908265](https://jlcpcb.com/partdetail/FUXINSEMI-FS8205A/C908265) | [C908265_FS8205A.pdf](pdf/C908265_FS8205A.pdf) | 4.26 MB | JLC File API |
-| `Q2,Q3` | **DMP2035U-7** | Diodes Incorporated | [C110499](https://jlcpcb.com/partdetail/DiodesIncorporated-DMP2035U7/C110499) | [C110499_DMP2035U-7.pdf](pdf/C110499_DMP2035U-7.pdf) | 290 KB | JLC File API |
+| `Q2,Q3` | **AO3401A** | Alpha & Omega Semicon | [C15127](https://jlcpcb.com/partdetail/Alpha_OmegaSemicon-AO3401A/C15127) | [C15127_AO3401A.pdf](pdf/C15127_AO3401A.pdf) | 319 KB | JLC File API |
 | `Q4,Q5` | **AO3400A** | Alpha & Omega Semicon | [C20917](https://jlcpcb.com/partdetail/Alpha_OmegaSemicon-AO3400A/C20917) | [C20917_AO3400A.pdf](pdf/C20917_AO3400A.pdf) | 480 KB | JLC File API |
 | `R2` | **0402WGF220JTCE** | UNI-ROYAL(Uniroyal Elec) | [C25092](https://jlcpcb.com/partdetail/25835-0402WGF220JTCE/C25092) | [UNI-ROYAL_0402WGF-Series_Shared.pdf](pdf/UNI-ROYAL_0402WGF-Series_Shared.pdf) | 457 KB | JLC File API |
 | `R3,R4` | **0402WGF1000TCE** | UNI-ROYAL(Uniroyal Elec) | [C25076](https://jlcpcb.com/partdetail/25819-0402WGF1000TCE/C25076) | [UNI-ROYAL_0402WGF-Series_Shared.pdf](pdf/UNI-ROYAL_0402WGF-Series_Shared.pdf) | 457 KB | JLC File API (shared) |

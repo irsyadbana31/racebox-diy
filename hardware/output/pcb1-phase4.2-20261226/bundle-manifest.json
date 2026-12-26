@@ -1,0 +1,82 @@
+{
+  "ok": false,
+  "generatedAt": "2026-12-26T12:59:58.098Z",
+  "source": "live",
+  "files": [
+    {
+      "fileName": "Gerber_PCB1_2026-12-26.zip",
+      "sizeBytes": 427734,
+      "sha256": "838b0e3688f6b528ff1327443175ced8bcd1acfcc7661e96b2b3ef7d4408f094"
+    },
+    {
+      "fileName": "bom.csv",
+      "sizeBytes": 7532,
+      "sha256": "6ec379f0a428775a4ff1201308c168c6d7ec729fbdd106790098fdc65291446f"
+    },
+    {
+      "fileName": "bom_jlc.csv",
+      "sizeBytes": 2704,
+      "sha256": "f95894ee2fdf6a69aabae869aa706c7252b0fdfa3a8ced524d073ae7e3dd56cf"
+    },
+    {
+      "fileName": "cpl_jlc.csv",
+      "sizeBytes": 4581,
+      "sha256": "c1beb576d97f35ec4a47e47f9ac6b6a36afc1264c9fa39f7ca4ae340a019c907"
+    },
+    {
+      "fileName": "pnp.csv",
+      "sizeBytes": 4307,
+      "sha256": "0fc24e8fb3f82c84683e7972887c8135ac18a1f56e77f4735e4a223033fa741a"
+    }
+  ],
+  "jlcGenerated": {
+    "bomFile": "bom_jlc.csv",
+    "bomRowCount": 62,
+    "cplFile": "cpl_jlc.csv",
+    "cplRowCount": 137
+  },
+  "verification": {
+    "ok": true,
+    "dirPath": "/data/home/repos/racebox-diy/hardware/output/pcb1-phase4.2-20261226",
+    "gerberZip": "Gerber_PCB1_2026-12-26.zip",
+    "bomCsv": "bom.csv",
+    "pickPlaceCsv": "cpl_jlc.csv",
+    "gerberEntries": [
+      "Gerber_TopLayer.GTL",
+      "Gerber_BottomLayer.GBL",
+      "Gerber_TopSilkscreenLayer.GTO",
+      "Gerber_BottomSilkscreenLayer.GBO",
+      "Gerber_TopSolderMaskLayer.GTS",
+      "Gerber_BottomSolderMaskLayer.GBS",
+      "Gerber_TopPasteMaskLayer.GTP",
+      "Gerber_BottomPasteMaskLayer.GBP",
+      "Gerber_BoardOutlineLayer.GKO",
+      "Gerber_DocumentLayer.GDL",
+      "Gerber_InnerLayer1.G1",
+      "Gerber_InnerLayer2.G2",
+      "Gerber_DrillDrawingLayer.GDD",
+      "Drill_PTH_Through.DRL",
+      "Drill_NPTH_Through.DRL",
+      "Drill_PTH_Through_Via.DRL",
+      "FlyingProbeTesting.json",
+      "How-to-order-PCB.txt"
+    ],
+    "bomRowCount": 137,
+    "pnpRowCount": 137,
+    "detectedLayerCount": 4,
+    "layerCountSource": "explicit",
+    "errors": []
+  },
+  "pdfDiagnosis": {
+    "exported": false,
+    "apiPresent": {
+      "sch_ManufactureData": true,
+      "getPdfFile": false
+    },
+    "error": "sch_ManufactureData.getPdfFile is unavailable on this runtime",
+    "hint": "Export PDF manually via EasyEDA Pro GUI (File -> Export -> PDF) if native getPdfFile fails on 4.1.128."
+  },
+  "errors": [
+    "Export format \"netlist\" returned empty payload."
+  ]
+}

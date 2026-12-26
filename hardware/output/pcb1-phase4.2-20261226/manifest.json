@@ -1,0 +1,64 @@
+{
+ "project": "RaceBox DIY Compact v3",
+ "project_id": "d871f69816c848778a777c79a244f862",
+ "phase": "Phase 4.2 (100x100 mm + Top-Firing Shift-Light + AO3401A + PajoPCB Routing)",
+ "date": "2026-12-26",
+ "easyeda_version": "4.1.140",
+ "stackup": "JLC04161H-3313",
+ "board_size_mm": "100.00 x 100.00",
+ "bom_locked_parts": {
+  "R29": "C46007",
+  "R26": "C25741",
+  "D7": "C461221",
+  "C15": "C1546",
+  "C17": "C19666",
+  "U4": "C49652916",
+  "C1/C2": "C600583",
+  "U5": "C22461202",
+  "Q2/Q3": "C15127",
+  "LED1-5": "C2886570"
+ },
+ "dnp_refs": [
+  "BT1",
+  "J2",
+  "J5",
+  "J6",
+  "TP1",
+  "U1"
+ ],
+ "files": {
+  "Gerber_PCB1_2026-12-26.zip": {
+   "bytes": 427734,
+   "sha256": "838b0e3688f6b528ff1327443175ced8bcd1acfcc7661e96b2b3ef7d4408f094"
+  },
+  "bom.csv": {
+   "bytes": 7532,
+   "sha256": "6ec379f0a428775a4ff1201308c168c6d7ec729fbdd106790098fdc65291446f"
+  },
+  "bom_jlc.csv": {
+   "bytes": 2704,
+   "sha256": "f95894ee2fdf6a69aabae869aa706c7252b0fdfa3a8ced524d073ae7e3dd56cf"
+  },
+  "bom_jlc_smt_only.csv": {
+   "bytes": 2501,
+   "sha256": "949089e7995bd053a1c6a5313a3e8a574ed1a1e0d643cbb27b34c6e587773c4a"
+  },
+  "cpl.csv": {
+   "bytes": 4437,
+   "sha256": "f91e47c1cbef6d4f518ca4b22d9e5f4e267e3e7c984149b09f54e19939d8fb8d"
+  },
+  "cpl_jlc.csv": {
+   "bytes": 4581,
+   "sha256": "c1beb576d97f35ec4a47e47f9ac6b6a36afc1264c9fa39f7ca4ae340a019c907"
+  },
+  "pnp.csv": {
+   "bytes": 4307,
+   "sha256": "0fc24e8fb3f82c84683e7972887c8135ac18a1f56e77f4735e4a223033fa741a"
+  },
+  "racebox_v3_native_netlist_phase4.2_20261226.asc": {
+   "bytes": 8004,
+   "sha256": "05807d0a48e553a8ddec67bfab2e2d98db0faf5d20ffb8daf2f0f914dcae949c"
+  }
+ },
+ "gui_cold_reopen_check": "PASS 2026-12-26: File->Save All, File->Close All, Reopen, DRC 0/0, ERC 6/6 0/0, pours 4/4, L15=0 tracks, 4-layer ESP32_ANT_KEEPOUT 0% copper"
+}
