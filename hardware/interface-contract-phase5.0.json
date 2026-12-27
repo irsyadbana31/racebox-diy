@@ -86,10 +86,42 @@
     "msp3520_height_mm": 56.34,
     "msp3520_x_range_mm": [17.0, 115.0],
     "msp3520_y_range_mm": [2.2, 58.54],
+    "msp3520_j6_pin1_edge": "TOP (J6_1 5V_LCD at Y=46.88, J6_14 TOUCH_IRQ at Y=13.86; matches Back-view flipped + 90 deg CW)",
+    "msp3520_top_thickness_mm": 5.8,
+    "msp3520_header_drop_mm": 8.38,
+    "msp3520_back_max_smd_mm": 3.0,
+    "msp3520_sd_slot_pdf_real_mm": {
+      "source": "MSP3520_Size_copy.pdf Back-view CAD vectors (129.856 units/mm)",
+      "min_x": 68.17,
+      "max_x": 97.53,
+      "min_y": 37.94,
+      "max_y": 57.02,
+      "size_w_h_mm": [29.36, 19.08],
+      "u4_xy_overlap_mm2": 153.2,
+      "tp1_in_xy_footprint": true
+    },
+    "msp3520_step_dummy_audit": {
+      "file": "MSP3520_dummy_20261227_v2.step",
+      "step_bbox_mm": [56.34, 98.0, 14.23],
+      "pcb_hdr_m3_accurate": true,
+      "sd_slot_accurate": false,
+      "step_sd_box_mapped_mm": {"min_x": 85.0, "max_x": 107.0, "min_y": 10.2, "max_y": 50.54, "size_w_h_mm": [22.0, 40.34]},
+      "note": "STEP uses an inaccurate generic 40.34x22.00 mm centered placeholder box at Z=-3.0 mm; do NOT use STEP SD box for component placement."
+    },
     "top_standoff_mm_range": [10.0, 12.0],
+    "u4_to_sd_z_clearance_mm": {
+      "u4_height_mm": 2.4,
+      "sd_slot_height_mm": 3.0,
+      "at_10mm_standoff": 4.6,
+      "at_12mm_standoff": 6.6,
+      "with_j6_5p5mm_seated": 2.64,
+      "with_j6_8p5mm_seated": 5.64,
+      "mechanical_collision": false,
+      "emi_note": "U4 NEO-M9N sits 2.64-6.60 mm below the MSP3520 SD metal shield (external SMA J2 used); relocate to X=[81..93], Y=[17..33] if zero XY overlap desired in Phase 5.1."
+    },
     "est_total_z_mm_j6_5p5": 36.9,
     "est_total_z_mm_j6_8p5": 39.9,
-    "max_component_height_top_mm": "TBD",
+    "max_component_height_top_mm": 2.4,
     "max_component_height_bottom_mm": "TBD",
     "mounting_style": "PARKED"
   }

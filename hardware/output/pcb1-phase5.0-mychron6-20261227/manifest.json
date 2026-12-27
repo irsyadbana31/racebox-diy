@@ -20,6 +20,14 @@
     "bom_smt_rows": 55
   },
   "files": {
+    "BOM_JLCSMT_Phase5.0_20261227.xlsx": {
+      "size_bytes": 4836,
+      "sha256": "60c4a5a66a38ea43c153e17bee6d446480e2837281bbc13f439ceb771f31fecd"
+    },
+    "CPL_JLCSMT_Phase5.0_20261227.xlsx": {
+      "size_bytes": 6225,
+      "sha256": "3783987c0399a5363be3fb41b3c2907d6e1ae433c25ea6ff74457120d511f39a"
+    },
     "Export_BOM_PCB1_2026-12-27.xlsx": {
       "size_bytes": 11095,
       "sha256": "e6e5edfc6cee9303034fa45321ae5f999a056e11556c7d54173938660ad91210"
@@ -72,5 +80,11 @@
       "size_bytes": 369585,
       "sha256": "1fc20f35a5bfa1c73cb490dd6c859cab2abde424c0fda9cd429b344a8793c3b5"
     }
+  },
+  "updated_at": "2026-12-27T17:42:30Z",
+  "jlcsmt_upload_files": {
+    "bom_xlsx": "BOM_JLCSMT_Phase5.0_20261227.xlsx",
+    "cpl_xlsx": "CPL_JLCSMT_Phase5.0_20261227.xlsx",
+    "gerber_zip": "Gerber_PCB1_2026-12-27.zip"
   }
 }

@@ -64,3 +64,14 @@ Last updated: 2026-12-27 17:24 UTC — **STATUS: GRADE S ACHIEVED (UNCOMMITTED, 
    - Optionally nudge `GBO` `+ BAT 21700` `+2.0 mm` right (`X=26.0`) away from `J6` top TH pad.
    - Measure actual Z-heights (`~36.9 mm` w/ `J6` `5.5 mm` vs `~39.9 mm` w/ `J6` `8.5 mm`) and fill `enclosure_envelope` `TBD` fields + external `M8` stud bridge CAD.
 3. **Never place JLCPCB order** without explicit owner sign-off.
+
+## 6. Post-Push Verification Addendum (2026-12-27 17:42 UTC)
+- **`MSP3520_dummy_20261227_v2.step` vs `MSP3520_Size_copy.pdf` (CAD vector measurement, `129.856 units/mm`):**
+  - **STEP outer PCB (`56.34×98.00×1.60 mm`), `4× M3` (`92.00×49.50 mm`), `14-pin` header (`Z=-8.38 mm`), and Z envelope (`14.23 mm`):** **ACCURATE.**
+  - **`J6` pinout orientation:** **ACCURATE** (`J6_1 5V_LCD` @ `(19.00, 46.88)` TOP, `J6_14 TOUCH_IRQ` @ `(19.00, 13.86)` BOT — matches PDF Back view flipped + rotated `90°` CW).
+  - **STEP SD-card slot box (`Z=-3.00 mm`):** **INACCURATE!** STEP uses a generic `40.34×22.00 mm` centered dummy (`PCB X=[85.00..107.00], Y=[10.20..50.54]`), while the **real PDF Back-view SD slot** is `29.36×19.08 mm` at **`PCB X=[68.17..97.53], Y=[37.94..57.02]`** along the `Pin 1`/TOP edge.
+  - **`U4` (`NEO-M9N`, `2.4 mm`) overlap:** **XY overlap = YES (`12.20×12.56 mm = 153.2 mm²`)** (+ `TP1` inside SD XY footprint). **3D Z-collision = NO:** at `10–12 mm` standoff gap is **`4.60–6.60 mm`** (even seated flush on `J6` `5.5 mm`, gap = **`2.64 mm`**; on `8.5 mm`, gap = **`5.64 mm`**). Diagnostic X-ray overlay saved at `inspect/msp3520_sd_vs_u4_check.png`. Safe zero-XY-overlap zone if ever relocated in Phase 5.1: `X=[81..93], Y=[17..33]`.
+- **JLCSMT-ready `.xlsx` exports (exact sample headers, verified round-trip):**
+  - `BOM_JLCSMT_Phase5.0_20261227.xlsx` (`55` SMT rows, `131` parts, `0` `UNKNOWN`, `0` invalid LCSC, header `['Comment', 'Designator', 'Footprint', 'JLCPCB Part #（optional）']`)
+  - `CPL_JLCSMT_Phase5.0_20261227.xlsx` (`131` Top SMT rows only, `6` DNP excluded, `9` `-90°` rotations normalized to `270°`, header `['Designator', 'Mid X', 'Mid Y', 'Layer', 'Rotation']`). Always confirm polarized part orientations in JLCPCB's SMT 3D preview before ordering.
+
