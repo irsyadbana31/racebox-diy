@@ -36,7 +36,7 @@ Folder: [`hardware/output/pcb1-phase4.3-20261226/`](hardware/output/pcb1-phase4.
 
 ## Roadmap
 
-- [x] Phase 1–4.3: Locked hardware architecture, 4-layer `100 × 100 mm` PCB1 (`ERC 6/6 0/0`, `DRC 0/0`, zero non-EP SMT via-in-pad, 5× `U2` EP vias, Cold Reopen PASS, `make check` exit `0`)
+- [x] Phase 1–4.3: Locked hardware architecture, 4-layer `100 × 100 mm` PCB1 (`ERC 0 error / 6 warning ATTRMATCHCODE`, `DRC 0/0`, zero non-EP SMT via-in-pad, 5× `U2` EP vias, Cold Reopen PASS, `make check` exit `0`)
 - [ ] JLCPCB checkout (`JLC04161H-3313`, POFV EP option, 1-sided Top SMT) & hardware bring-up
 - [ ] Firmware (`ESP32-S3`: UBX 25 Hz, `BQ25601 REG00`, `LSM6DSV32X` fusion, SD logging, LVGL UI)
 - [ ] Enclosure & mounting (`make check-enclosure`)

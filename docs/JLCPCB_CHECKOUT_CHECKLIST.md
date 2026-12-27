@@ -2,7 +2,7 @@
 
 **Release Bundle:** `hardware/output/pcb1-phase4.3-20261226/`  
 **Board:** `100.00 × 100.00 mm`, 4-Layer (`JLC04161H-3313`), 1-Sided Top SMT (`131` SMT Top + `6` DNP)  
-**Gate Status:** Native DRC `0/0` · ERC `6/6 0/0` · Cold Reopen PASS · `0` non-EP SMT via-in-pad · `make check` exit `0`
+**Gate Status:** Native DRC `0/0` · Live ERC `0 error / 6 warning (ATTRMATCHCODE)` · Cold Reopen PASS · `0` non-EP SMT via-in-pad · `make check` exit `0`
 
 ---
 
@@ -15,7 +15,7 @@
 - [ ] **Layers:** `4 Layers` · **Dimensions:** `100.00 × 100.00 mm` (cek notch antena atas `19.2 × 5.6 mm` di Gerber preview)
 - [ ] **PCB Thickness:** `1.6 mm` · **Impedance Control:** `Yes` · **Stackup:** **`JLC04161H-3313`** (CPWG 50 Ω `GNSS_RF_IN` `0.145 mm` & `USB_DP/DM`)
 - [ ] **Copper Weight:** `1 oz` Outer / `0.5 oz` Inner
-- [ ] **Via Covering:** **Epoxy Filled & Capped (POFV / Via-in-Pad)** — untuk thermal EP array `U2_25` (`5×` vias) dan `U6_15` (`3×` vias)
+- [ ] **Via Covering:** **Epoxy Filled & Capped (POFV / Via-in-Pad)** — untuk thermal EP array `U2_25` (`5×` vias) dan `U6_15` (`3×` vias). **Cek biaya di form JLCPCB:** kombinasi `POFV + ENIG` di 4-layer bisa menambah biaya atau memindahkan pesanan dari **Economic PCBA** ke **Standard PCBA**; jika selisih terlalu besar untuk prototipe, **Tented** dapat dipakai sebagai fallback (seluruh `6` non-EP SMT via-in-pad sudah bersih).
 - [ ] **Surface Finish:** **ENIG** (disarankan untuk QFN `0.5 mm` `U2/U5/U6`, `SOD-962` `D7`, dan castellated `U1`) · **Remove Order Number:** `Yes`
 - [ ] **Vias:** `379` vias (termasuk `115× 0.203 mm` / `8 mil` — cek tier biaya via 4-layer saat checkout)
 
