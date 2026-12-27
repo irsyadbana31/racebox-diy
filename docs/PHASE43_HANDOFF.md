@@ -1,9 +1,9 @@
 # RaceBox DIY Compact v3 — Phase 4.3 Handoff (`100 × 100 mm`)
 
 **Updated:** 2026-12-26  
-**Repo:** `/data/home/repos/racebox-diy` (branch `main`, edits uncommitted — no `git push` or order without explicit owner approval)  
+**Repo:** `/data/home/repos/racebox-diy` (branch `main`)  
 **Project EasyEDA Pro:** `RaceBox DIY Compact v3` (`projectId=d871f69816c848778a777c79a244f862`, `pcbId=e28c279a3001edce`, EasyEDA Pro `4.1.140`)  
-**Release Bundle:** `hardware/output/pcb1-phase4.3-20261226/` (prior `pcb1-phase4.2-20261226/` preserved untouched)
+**Release Bundle:** `hardware/output/pcb1-phase4.3-20261226/`
 
 ---
 
