@@ -1,6 +1,6 @@
 # RaceBox DIY Phase 5.0 (MyChron 6 Compact) — Final Grade-S Handoff
 
-Last updated: 2026-12-27 17:24 UTC — **STATUS: GRADE S ACHIEVED (UNCOMMITTED, NOT ORDERED)**
+Last updated: 2026-12-27 18:16 UTC — **STATUS: GRADE S ACHIEVED & PUSHED (NOT ORDERED)**
 
 > **For Gemini / Claude / Muse resuming via `easyeda-ee-mcp` or EasyEDA Pro CLI/MCP:** This file + `/home/antigravity/STATE.md` hold the exact verified state of `RaceBox DIY Phase 5.0 MyChron6`.
 
@@ -11,8 +11,8 @@ Last updated: 2026-12-27 17:24 UTC — **STATUS: GRADE S ACHIEVED (UNCOMMITTED, 
 - **Untouched originals:** `RaceBox DIY Compact v3` (`d871f69816c848778a777c79a244f862`), `LapTimer v5`, `hardware/output/pcb1-phase4.3-20261226/`, `hardware/interface-contract.json`
 - **External MCP host:** `https://agy-remote.tail785ad8.ts.net/mcp` (Tailscale Funnel → LinuxPCAgent `127.0.0.1:8767`, OAuth enabled)
 - **`ee-mcp`:** `/home/antigravity/repos/easyeda-ee-mcp` (HEAD `dd66c68`, `150/150` tests pass), ext UUID `ee4a20261209ee01a1b2c3d4e5f60708`, WS `127.0.0.1:8765`
-- **Target repo:** `/home/antigravity/repos/racebox-diy` (HEAD `c7b04d3`, Phase 5.0 artifacts uncommitted awaiting owner go)
-- **Export bundle:** `hardware/output/pcb1-phase5.0-mychron6-20261227/` (`manifest.json` 13 files SHA-256 verified, Top/Bottom renders in `inspect/`)
+- **Target repo:** `/home/antigravity/repos/racebox-diy` (HEAD `00e7f4e`, pushed to `origin/main`)
+- **Export bundle:** `hardware/output/pcb1-phase5.0-mychron6-20261227/` (`manifest.json` 15 files SHA-256 verified, Top/Bottom renders in `inspect/`)
 - **Contract:** `hardware/interface-contract-phase5.0.json`
 
 ## 2. Final Verification Results (All Measured)
@@ -74,4 +74,24 @@ Last updated: 2026-12-27 17:24 UTC — **STATUS: GRADE S ACHIEVED (UNCOMMITTED, 
 - **JLCSMT-ready `.xlsx` exports (exact sample headers, verified round-trip):**
   - `BOM_JLCSMT_Phase5.0_20261227.xlsx` (`55` SMT rows, `131` parts, `0` `UNKNOWN`, `0` invalid LCSC, header `['Comment', 'Designator', 'Footprint', 'JLCPCB Part #（optional）']`)
   - `CPL_JLCSMT_Phase5.0_20261227.xlsx` (`131` Top SMT rows only, `6` DNP excluded, `9` `-90°` rotations normalized to `270°`, header `['Designator', 'Mid X', 'Mid Y', 'Layer', 'Rotation']`). Always confirm polarized part orientations in JLCPCB's SMT 3D preview before ordering.
+
+## 7. Accurate MSP3520 STEP & Full 134-Part 3D Collision Audit (`00e7f4e`)
+- **AP214 STEP model (`build123d 0.15.0`):** `hardware/mechanical/MSP3520_accurate_20261227.step` (`562,051 B`, SHA-256 `a63f59f6cfccf5ff1637ca1f10692af5f19834cca03ac6982d224a97779e78e9`, `valid=True`, `solids=32`), reproducible via `hardware/mechanical/build_msp3520_step.py`, preview at `hardware/mechanical/msp3520_accurate_step_preview.png`.
+- **Transform to Phase 5.0 PCB:** `PCB_X = 17.00 + STEP_Y`, `PCB_Y = 58.54 - STEP_X` (`MSP3520` spans `X=[17.00, 115.00], Y=[2.20, 58.54]`).
+- **Full 134-part Top audit** (`FlyingProbeTesting.json` pads + `cpl.csv` + `bom_jlc.csv`):
+  - **36 Top parts** completely outside `MSP3520` XY (`SW1–4`, `J1–J4`, `LED1–5`, `U10`, `D1/D4/D5/D7`, `L4`, nearby passives).
+  - **1 Top part** (`J6`, DNP) intentionally mates with the 14-pin header.
+  - **97 non-`J6` Top parts** under `MSP3520` (`82` bare PCB only, `15` XY-overlapping back-side features: `12` under `SD_Card_Socket`, `2` under `Back_Q1_Backlight`, `1` under `Back_U2_LDO`).
+  - **4× M3 holes** clear (`0` parts within `3.5 mm` of hole centers; closest center-to-center `D7` `6.40 mm`).
+  - **3D Z-collisions: `0` across all stackups:**
+    - `J6 5.5 mm` seated (`8.04 mm` B2B): min gap **`+2.64 mm`** (`U4`)
+    - `10.0 mm` M3 standoff: min gap **`+4.60 mm`** (`U4`)
+    - `J6 8.5 mm` seated (`11.04 mm` B2B): min gap **`+5.64 mm`** (`U4`)
+    - `12.0 mm` M3 standoff: min gap **`+6.60 mm`** (`U4`)
+    - Extreme `5.5 mm` bare B2B (no insulator): min gap `+0.10 mm` (`U4`)
+  - **Tightest part:** `U4` (`NEO-M9N-00B-00`, `2.40 mm` DS + `SD_Card_Socket` `3.00 mm` = `5.40 mm` total Z stack; body overlap `12.20×12.56 mm = 153.2 mm²` outer cage / `130.9 mm²` inner metal shield / `14.20×12.56 mm` incl. pads).
+  - **All other Top parts under `SD_Card_Socket`:** `C10`/`U11` (`4.45 mm` stack `[EST]`), `D3` (`4.11 mm` `[DS]`), `TP1` (`4.00 mm` `[EST]`), `FB2` (`3.95 mm` `[DS]`), `C23/C40/C41/R4/R7/R40` (`3.60 mm` `[EST]`).
+  - **Under `Back_Q1_Backlight` (`1.10 mm`):** `L1` (`3.10 mm` stack `[EST]`), `Q2` (`2.35 mm` `[EST]`). Under `Back_U2_LDO` (`1.60 mm`): `R10` (`2.20 mm` `[EST]`).
+  - **Tallest parts under bare `MSP3520` PCB:** `C1/C2` (`2.10 mm` `[EST]`), `BZ1`/`L3` (`2.00 mm` `[EST]`), `L2` (`1.80 mm` `[EST]`), `F1` (`1.50 mm` `[EST]`) — all `>= 5.94 mm` air gap even at `8.04 mm` B2B.
+
 
