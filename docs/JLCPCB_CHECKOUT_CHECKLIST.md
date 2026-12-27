@@ -15,7 +15,7 @@
 - [ ] **Layers:** `4 Layers` · **Dimensions:** `100.00 × 100.00 mm` (cek notch antena atas `19.2 × 5.6 mm` di Gerber preview)
 - [ ] **PCB Thickness:** `1.6 mm` · **Impedance Control:** `Yes` · **Stackup:** **`JLC04161H-3313`** (CPWG 50 Ω `GNSS_RF_IN` `0.145 mm` & `USB_DP/DM`)
 - [ ] **Copper Weight:** `1 oz` Outer / `0.5 oz` Inner
-- [ ] **Via Covering:** **Epoxy Filled & Capped (POFV / Via-in-Pad)** — untuk thermal EP array `U2_25` (`5×` vias) dan `U6_15` (`3×` vias). **Cek biaya di form JLCPCB:** kombinasi `POFV + ENIG` di 4-layer bisa menambah biaya atau memindahkan pesanan dari **Economic PCBA** ke **Standard PCBA**; jika selisih terlalu besar untuk prototipe, **Tented** dapat dipakai sebagai fallback (seluruh `6` non-EP SMT via-in-pad sudah bersih).
+- [ ] **Via Covering:** **Epoxy Filled & Capped (POFV / Via-in-Pad) — WAJIB DISARANKAN** untuk thermal EP array `U2_25` (`5×` vias, charger 2A) dan `U6_15` (`3×` vias, buck-boost). **Jangan asal turun ke Tented:** meski `0` non-EP SMT via-in-pad, via EP yang tidak diisi tetap berisiko menyedot solder saat reflow dan mengurangi sambungan termal/ground `U2`/`U6`. Cek total biaya & tipe PCBA (Economic vs Standard) di form JLCPCB saat memilih **POFV + ENIG**.
 - [ ] **Surface Finish:** **ENIG** (disarankan untuk QFN `0.5 mm` `U2/U5/U6`, `SOD-962` `D7`, dan castellated `U1`) · **Remove Order Number:** `Yes`
 - [ ] **Vias:** `379` vias (termasuk `115× 0.203 mm` / `8 mil` — cek tier biaya via 4-layer saat checkout)
 
