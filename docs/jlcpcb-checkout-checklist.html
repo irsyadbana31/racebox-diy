@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checklist Checkout JLCPCB — RaceBox v3 Phase 4.3</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --surface: #171a21;
+      --surface-hover: #1e222b;
+      --border: #2a2f3a;
+      --text: #e8ecf1;
+      --muted: #9aa3b2;
+      --accent: #3b82f6;
+      --accent-soft: rgba(59, 130, 246, 0.18);
+      --green: #22c55e;
+      --green-soft: rgba(34, 197, 94, 0.15);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 20px 16px 64px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    header { margin-bottom: 18px; }
+    h1 { font-size: 1.25rem; font-weight: 600; letter-spacing: -0.01em; margin-bottom: 6px; }
+    .meta {
+      font-size: 0.82rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+    }
+    .progress-wrap {
+      margin: 16px 0 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .progress-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      margin-bottom: 8px;
+    }
+    .progress-bar {
+      height: 7px;
+      background: #232733;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--green));
+      transition: width 0.2s ease;
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 16px;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab {
+      flex: 0 0 auto;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.84rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tab:hover { background: var(--surface-hover); }
+    .tab.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: #bfdbfe;
+      font-weight: 600;
+    }
+    .section { margin-bottom: 22px; }
+    .section-title {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 10px;
+      letter-spacing: 0.01em;
+    }
+    .list { display: flex; flex-direction: column; gap: 8px; }
+    .item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+      user-select: none;
+    }
+    .item:hover { background: var(--surface-hover); }
+    .item.checked {
+      border-color: rgba(34, 197, 94, 0.35);
+      background: rgba(23, 26, 33, 0.65);
+    }
+    .check {
+      flex: 0 0 22px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 2px solid #5b6475;
+      margin-top: 1px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s ease;
+    }
+    .item.checked .check {
+      background: var(--green);
+      border-color: var(--green);
+    }
+    .check svg {
+      width: 13px;
+      height: 13px;
+      stroke: #08130c;
+      stroke-width: 3;
+      fill: none;
+      opacity: 0;
+      transform: scale(0.7);
+      transition: all 0.15s ease;
+    }
+    .item.checked .check svg { opacity: 1; transform: scale(1); }
+    .content { flex: 1; min-width: 0; }
+    .label { font-size: 0.94rem; font-weight: 500; color: var(--text); }
+    .item.checked .label { text-decoration: line-through; color: var(--muted); }
+    .subline { font-size: 0.81rem; color: var(--muted); margin-top: 3px; word-break: break-word; }
+    .actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .btn {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+    .btn:hover { color: var(--text); background: var(--surface-hover); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Checklist Checkout JLCPCB — RaceBox v3 Phase 4.3</h1>
+      <div class="meta">
+        <span>Bundle: <code>hardware/output/pcb1-phase4.3-20261226/</code></span>
+        <span>Board: 100.00 × 100.00 mm · 4-Layer · JLC04161H-3313</span>
+      </div>
+    </header>
+
+    <div class="progress-wrap">
+      <div class="progress-top">
+        <span id="progress-text">0 / 21 selesai</span>
+        <span id="progress-pct">0%</span>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+    </div>
+
+    <div class="tabs" id="tabs"></div>
+    <main id="list-root"></main>
+
+    <div class="actions">
+      <button class="btn" id="reset-btn" type="button">Reset semua centang</button>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = "racebox_v3_phase43_jlcpcb_checklist_v1";
+
+    const CATEGORIES = [
+      "1. Upload File Bundle",
+      "2. Parameter Fabrikasi PCB",
+      "3. Parameter PCBA (Top SMT)",
+      "4. Verifikasi Viewer & BOM",
+      "5. Hand-Solder 6 Part DNP"
+    ];
+
+    const ITEMS = [
+      { id: "u1", category: "1. Upload File Bundle", label: "Upload Gerber: Gerber_PCB1_2026-12-26.zip", sublines: ["428,478 B · 18 entries · GKO 100.00 x 100.00 mm (SHA-256: 5f33aa52...)"] },
+      { id: "u2", category: "1. Upload File Bundle", label: "Upload BOM: bom_jlc_smt_only.csv", sublines: ["56 baris unik / 131 part SMT Top (18 Basic + 38 Extended, 6 DNP sudah difilter)"] },
+      { id: "u3", category: "1. Upload File Bundle", label: "Upload CPL: cpl_jlc.csv", sublines: ["137 baris · Layer Top/Bottom · 0 centroid di luar outline"] },
+
+      { id: "p1", category: "2. Parameter Fabrikasi PCB", label: "Layers = 4 Layers · Dimensions = 100.00 x 100.00 mm", sublines: ["Pastikan notch antena atas (19.2 x 5.6 mm) terbaca benar di preview Gerber"] },
+      { id: "p2", category: "2. Parameter Fabrikasi PCB", label: "PCB Thickness = 1.6 mm · Impedance Control = Yes · Stackup = JLC04161H-3313", sublines: ["Wajib untuk impedansi 50 Ohm CPWG GNSS_RF_IN (0.145 mm) & USB_DP/DM"] },
+      { id: "p3", category: "2. Parameter Fabrikasi PCB", label: "Copper Weight = 1 oz Outer / 0.5 oz Inner", sublines: ["Default stackup JLC04161H-3313"] },
+      { id: "p4", category: "2. Parameter Fabrikasi PCB", label: "Via Covering = Epoxy Filled & Capped (POFV / Via-in-Pad)", sublines: ["Untuk thermal EP array U2_25 (5x vias) & U6_15 (3x vias); 0 non-EP SMT via-in-pad"] },
+      { id: "p5", category: "2. Parameter Fabrikasi PCB", label: "Surface Finish = ENIG (disarankan) & Remove Order Number", sublines: ["ENIG lebih rata untuk QFN 0.5 mm (U2/U5/U6), SOD-962 (D7), dan castellated U1"] },
+      { id: "p6", category: "2. Parameter Fabrikasi PCB", label: "Cek tier biaya via 4-layer (379 vias, 115x 0.203 mm / 8 mil)", sublines: ["Pastikan tidak ada surcharge tak terduga sebelum checkout"] },
+
+      { id: "a1", category: "3. Parameter PCBA (Top SMT)", label: "PCBA Type = Economic PCBA · Assembly Side = Top Side ONLY", sublines: ["1-sided SMT (131 part di Top, 0 part SMT di Bottom)"] },
+      { id: "a2", category: "3. Parameter PCBA (Top SMT)", label: "Tooling Holes = Added by JLCPCB · Confirm Parts Placement = Yes", sublines: ["Board tidak memakai fiducial/tooling hole khusus pada Gerber"] },
+
+      { id: "v1", category: "4. Verifikasi Viewer & BOM", label: "Verifikasi 3 kode LCSC tersinkron di BOM Matcher JLCPCB", sublines: ["C15 = C1546 (Basic) · C17 = C19666 (Basic) · U4 = C49652916 (NEO-M9N-00B-00)"] },
+      { id: "v2", category: "4. Verifikasi Viewer & BOM", label: "Verifikasi part utama Phase 4.3 di BOM Matcher", sublines: ["Q2/Q3 = C15127 (AO3401A Basic) · LED1-5 = C2886570 (SK6812mini-012) · D7 = C461221 · U5 = C22461202"] },
+      { id: "v3", category: "4. Verifikasi Viewer & BOM", label: "Cek orientasi Pin 1 & polaritas di JLCPCB 2D/3D Placement Viewer", sublines: ["Cek U2-U11, tantalum C1/C2, dioda D1-D8, dan LED1-LED5"] },
+      { id: "v4", category: "4. Verifikasi Viewer & BOM", label: "Abaikan peringatan clip silkscreen tepi (GTO J2 & GBO U1)", sublines: ["GTO barrel J2 (Y = 109.39 mm) & GBO outline U1 (Y = 100.89 mm) otomatis di-clip JLCPCB"] },
+
+      { id: "d1", category: "5. Hand-Solder 6 Part DNP", label: "Solder U1 — ESP32-S3-WROOM-1-N16R8 (Bottom, 180 deg)", sublines: ["C2913202 · Castellated pad di (23.00, 84.50) mm · pastikan antena masuk ke notch"] },
+      { id: "d2", category: "5. Hand-Solder 6 Part DNP", label: "Solder J5 — BH-21700-B1BJ001 (Bottom, 0 deg)", sublines: ["C20606791 · Holder baterai 21700 di (51.50, 44.00) mm · cek polaritas + / -"] },
+      { id: "d3", category: "5. Hand-Solder 6 Part DNP", label: "Solder BT1 — CR1220-A1 (Bottom, 0 deg)", sublines: ["C48601334 · Holder baterai coin backup GNSS di (68.50, 68.00) mm"] },
+      { id: "d4", category: "5. Hand-Solder 6 Part DNP", label: "Solder J2 — KH-SMA-KE8-G (Top, 0 deg)", sublines: ["C530661 · Konektor SMA-J antena aktif QUESCAN QU1712B di (88.00, 97.20) mm"] },
+      { id: "d5", category: "5. Hand-Solder 6 Part DNP", label: "Solder J6 — HDR-TH_14P-P2.54-V-F-2 (Top, 270 deg)", sublines: ["C54803364 · Header female 14-pin untuk direct-mount TFT MSP3520 di (3.00, 52.17) mm"] },
+      { id: "d6", category: "5. Hand-Solder 6 Part DNP", label: "TP1 — Pad Test Point GPS_SAFEBOOT_N (Top, 0 deg)", sublines: ["C9900015874 · Opsional, cukup pad terbuka di (93.50, 56.69) mm (jarak 0.52 mm dari U4.1)"] }
+    ];
+
+    let activeCategory = "All";
+    let state = {};
+    try { state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); } catch (_) { state = {}; }
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (_) {}
+    }
+
+    function renderProgress() {
+      const done = ITEMS.filter(it => !!state[it.id]).length;
+      const pct = Math.round((done / ITEMS.length) * 100);
+      document.getElementById("progress-text").textContent = `${done} / ${ITEMS.length} selesai`;
+      document.getElementById("progress-pct").textContent = `${pct}%`;
+      document.getElementById("progress-fill").style.width = `${pct}%`;
+    }
+
+    function renderTabs() {
+      const root = document.getElementById("tabs");
+      root.innerHTML = "";
+      ["All", ...CATEGORIES].forEach(cat => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "tab" + (activeCategory === cat ? " active" : "");
+        btn.textContent = cat;
+        btn.onclick = () => { activeCategory = cat; renderTabs(); renderList(); };
+        root.appendChild(btn);
+      });
+    }
+
+    function renderList() {
+      const root = document.getElementById("list-root");
+      root.innerHTML = "";
+      const cats = activeCategory === "All" ? CATEGORIES : [activeCategory];
+      cats.forEach(cat => {
+        const sec = document.createElement("section");
+        sec.className = "section";
+        const h = document.createElement("div");
+        h.className = "section-title";
+        h.textContent = cat;
+        sec.appendChild(h);
+
+        const list = document.createElement("div");
+        list.className = "list";
+
+        ITEMS.filter(it => it.category === cat).forEach(it => {
+          const row = document.createElement("div");
+          row.className = "item" + (state[it.id] ? " checked" : "");
+          row.onclick = () => {
+            state[it.id] = !state[it.id];
+            saveState();
+            renderProgress();
+            renderList();
+          };
+
+          const chk = document.createElement("div");
+          chk.className = "check";
+          chk.innerHTML = '<svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>';
+
+          const content = document.createElement("div");
+          content.className = "content";
+          const lbl = document.createElement("div");
+          lbl.className = "label";
+          lbl.textContent = it.label;
+          content.appendChild(lbl);
+
+          (it.sublines || []).forEach(sub => {
+            const s = document.createElement("div");
+            s.className = "subline";
+            s.textContent = sub;
+            content.appendChild(s);
+          });
+
+          row.appendChild(chk);
+          row.appendChild(content);
+          list.appendChild(row);
+        });
+
+        sec.appendChild(list);
+        root.appendChild(sec);
+      });
+    }
+
+    document.getElementById("reset-btn").onclick = () => {
+      if (confirm("Reset semua centang checklist?")) {
+        state = {};
+        saveState();
+        renderProgress();
+        renderList();
+      }
+    };
+
+    renderProgress();
+    renderTabs();
+    renderList();
+  </script>
+</body>
+</html>
