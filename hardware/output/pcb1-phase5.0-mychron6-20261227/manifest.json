@@ -1,0 +1,76 @@
+{
+  "project": "RaceBox DIY Phase 5.0 MyChron6",
+  "project_uuid": "8ea225decf4e4c61babf94384b840af7",
+  "cloned_from": "d871f69816c848778a777c79a244f862",
+  "repo_base_commit": "c7b04d3",
+  "grade": "S (DRC Clearance=0, Diff Pair=0, Connection/Ratlines=0, check_contract=0 errors; 1 benign Netlist Error from 5 bare PCB-only Phase 6.0 reserve pads)",
+  "generated_at": "2026-12-27T17:22:56Z",
+  "board": {
+    "width_mm": 132.0,
+    "height_mm": 68.0,
+    "corner_radius_mm": 8.0,
+    "layers": 4,
+    "stackup": "JLC04161H-3313"
+  },
+  "counts": {
+    "total_components": 137,
+    "smt_components": 131,
+    "dnp_components": 6,
+    "bom_total_rows": 61,
+    "bom_smt_rows": 55
+  },
+  "files": {
+    "Export_BOM_PCB1_2026-12-27.xlsx": {
+      "size_bytes": 11095,
+      "sha256": "e6e5edfc6cee9303034fa45321ae5f999a056e11556c7d54173938660ad91210"
+    },
+    "Gerber_PCB1_2026-12-27.zip": {
+      "size_bytes": 381597,
+      "sha256": "f4a1bbedcf61fabeb218ff0bcb1948f80df4a1e8554bbf3de13cdd3a843f8525"
+    },
+    "bom.csv": {
+      "size_bytes": 7654,
+      "sha256": "abf3f1628e82145fdf956537f4cdde414ae8f091b40c3b0a1231073ec9fcd389"
+    },
+    "bom_jlc.csv": {
+      "size_bytes": 2849,
+      "sha256": "8bbb4afafaa3e8bc075c2f58cfb5b50acc77517932898348aa5d626e2914057a"
+    },
+    "bom_jlc_smt_only.csv": {
+      "size_bytes": 2582,
+      "sha256": "8ac274c3872dc5a4db895707f83da8bd5c70305387bc78883b6d472969f090df"
+    },
+    "cpl.csv": {
+      "size_bytes": 4447,
+      "sha256": "3d41973cd0ac0865d95dab3368aef8fb6b01093554ca8de9a9b18bcf30af8a73"
+    },
+    "cpl_jlc.csv": {
+      "size_bytes": 4591,
+      "sha256": "cdd7a0d4d1ff501862865707bc1b8e85286776881ad407a5095d998ecbf82531"
+    },
+    "netlist.enet": {
+      "size_bytes": 461947,
+      "sha256": "a76f27f84ac2183acbe74f0338f46a95ba0f71e0cd2c4bdb10f9b15770c229b4"
+    },
+    "pcb1_phase5.0_20261227.pdf": {
+      "size_bytes": 369585,
+      "sha256": "1fc20f35a5bfa1c73cb490dd6c859cab2abde424c0fda9cd429b344a8793c3b5"
+    },
+    "pnp.csv": {
+      "size_bytes": 4317,
+      "sha256": "879370c6d12bc5103ea3df5d0c28d9a6e6f9aba795017852047148a0257eb913"
+    },
+    "racebox_v3_native_netlist_phase5.0_20261227.asc": {
+      "size_bytes": 461947,
+      "sha256": "a76f27f84ac2183acbe74f0338f46a95ba0f71e0cd2c4bdb10f9b15770c229b4"
+    },
+    "racebox_v3_schematic_phase5.0_20261227.pdf": {
+      "size_bytes": 369585,
+      "sha256": "01bf970d91d8747cb5ccec58fe0e849eb3bf3e7479aa70ee49ed3689041a52de"
+    },
+    "schematic.pdf": {
+      "size_bytes": 369585,
+      "sha256": "1fc20f35a5bfa1c73cb490dd6c859cab2abde424c0fda9cd429b344a8793c3b5"
+    }
+  }
+}

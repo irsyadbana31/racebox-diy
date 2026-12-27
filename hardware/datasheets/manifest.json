@@ -857,8 +857,8 @@
       "deduped": false
     },
     {
-      "comment": "K2-1102SP-A4SC-04",
-      "designator": "SW1",
+      "comment": "K2-1102SP-A4SC-04 (Phase 4.3 archive only; SW1 swapped to C42420254 in Phase 5.0)",
+      "designator": "SW1 (Phase 4.3)",
       "footprint": "KEY-SMD_4P-L6.0-W6.0-P4.50-LS10.0",
       "lcsc": "C83916",
       "brand": "Korean Hroparts Elec",
@@ -877,7 +877,7 @@
     },
     {
       "comment": "TS-1187A-S16",
-      "designator": "SW2,SW3,SW4",
+      "designator": "SW1,SW2,SW3,SW4",
       "footprint": "SW-SMD_4P-L5.2-W5.2-P3.70-LS6.4",
       "lcsc": "C42420254",
       "brand": "JXTCONN",

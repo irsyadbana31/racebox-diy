@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "project": "RaceBox DIY Phase 5.0 MyChron6",
+  "phase": "5.0 (MyChron 6 Compact 132x68 mm, R=8 mm, SW1 unified C42420254, Phase 6.0 reserve pads)",
+  "frozen_date": "2026-12-27",
+  "source": "RaceBox_DIY_Phase5_MyChron6_Brief + hardware/output/pcb1-phase5.0-mychron6-20261227/cpl.csv",
+  "board": {
+    "width_mm": 132.0,
+    "height_mm": 68.0,
+    "corner_radius_mm": 8.0,
+    "layers": 4,
+    "stackup": "JLC04161H-3313",
+    "smt_side": "T",
+    "expected_total_components": 137,
+    "expected_smt_components": 131,
+    "dnp_refs": ["BT1", "J2", "J5", "J6", "TP1", "U1"]
+  },
+  "antenna_notch_mm": {
+    "min_x": 24.9,
+    "max_x": 44.1,
+    "min_y": 62.4,
+    "max_y": 68.0
+  },
+  "keepouts_mm": [
+    {
+      "name": "ESP32_ANT_KEEPOUT",
+      "min_x": 24.5,
+      "max_x": 44.5,
+      "min_y": 62.2,
+      "max_y": 68.0,
+      "layers": ["GTL", "G1", "G2", "GBL"],
+      "max_copper_pct": 0.0
+    }
+  ],
+  "mounting_holes_mm": {
+    "pattern_w_mm": 92.0,
+    "pattern_h_mm": 49.5,
+    "drill_dia_mm": 3.2,
+    "boss_keepout_dia_mm": 6.5,
+    "holes": [
+      {"id": "M3_1_BL", "x_mm": 20.0, "y_mm": 5.62},
+      {"id": "M3_2_BR", "x_mm": 112.0, "y_mm": 5.62},
+      {"id": "M3_3_TL", "x_mm": 20.0, "y_mm": 55.12},
+      {"id": "M3_4_TR", "x_mm": 112.0, "y_mm": 55.12}
+    ]
+  },
+  "battery_pegs_mm": {
+    "drill_dia_mm": 4.0,
+    "holes": [
+      {"id": "J5_PEG_1", "x_mm": 36.0, "y_mm": 34.87},
+      {"id": "J5_PEG_2", "x_mm": 104.0, "y_mm": 17.87}
+    ]
+  },
+  "fixed_components": [
+    {"ref": "J1",   "role": "USB-C",        "x_mm": 5.2,   "y_mm": 34.0,  "side": "T", "rotation_deg": 270},
+    {"ref": "J2",   "role": "SMA GNSS",     "x_mm": 112.5, "y_mm": 65.2,  "side": "T", "rotation_deg": 0},
+    {"ref": "J3",   "role": "microSD",      "x_mm": 124.2, "y_mm": 34.0,  "side": "T", "rotation_deg": 90},
+    {"ref": "J4",   "role": "SH1.0 4P",     "x_mm": 101.5, "y_mm": 63.5,  "side": "T", "rotation_deg": 180},
+    {"ref": "J5",   "role": "21700 holder", "x_mm": 70.0,  "y_mm": 26.37, "side": "B", "rotation_deg": 0},
+    {"ref": "J6",   "role": "MSP3520 hdr",  "x_mm": 19.0,  "y_mm": 30.37, "side": "T", "rotation_deg": 270},
+    {"ref": "SW1",  "role": "Button 1",     "x_mm": 8.5,   "y_mm": 47.0,  "side": "T", "rotation_deg": 0},
+    {"ref": "SW2",  "role": "Power button", "x_mm": 8.5,   "y_mm": 21.0,  "side": "T", "rotation_deg": 0},
+    {"ref": "SW3",  "role": "Button 3",     "x_mm": 123.5, "y_mm": 47.0,  "side": "T", "rotation_deg": 0},
+    {"ref": "SW4",  "role": "Button 4",     "x_mm": 123.5, "y_mm": 21.0,  "side": "T", "rotation_deg": 0},
+    {"ref": "U1",   "role": "ESP32-S3",     "x_mm": 34.5,  "y_mm": 52.5,  "side": "B", "rotation_deg": 180},
+    {"ref": "U4",   "role": "NEO-M9N",      "x_mm": 84.0,  "y_mm": 42.5,  "side": "T", "rotation_deg": 0},
+    {"ref": "U5",   "role": "LSM6DSV32X",   "x_mm": 63.1,  "y_mm": 36.0,  "side": "T", "rotation_deg": 0},
+    {"ref": "U10",  "role": "LED buffer",   "x_mm": 48.0,  "y_mm": 62.5,  "side": "T", "rotation_deg": 180},
+    {"ref": "BT1",  "role": "CR1220 cell",  "x_mm": 70.0,  "y_mm": 52.0,  "side": "B", "rotation_deg": 0},
+    {"ref": "BZ1",  "role": "Buzzer",       "x_mm": 61.5,  "y_mm": 45.7,  "side": "T", "rotation_deg": 0},
+    {"ref": "LED1", "role": "Shift LED 1",  "x_mm": 55.0,  "y_mm": 63.27, "side": "T", "rotation_deg": 0},
+    {"ref": "LED2", "role": "Shift LED 2",  "x_mm": 64.0,  "y_mm": 63.27, "side": "T", "rotation_deg": 0},
+    {"ref": "LED3", "role": "Shift LED 3",  "x_mm": 73.0,  "y_mm": 63.27, "side": "T", "rotation_deg": 0},
+    {"ref": "LED4", "role": "Shift LED 4",  "x_mm": 82.0,  "y_mm": 63.27, "side": "T", "rotation_deg": 0},
+    {"ref": "LED5", "role": "Shift LED 5",  "x_mm": 91.0,  "y_mm": 63.27, "side": "T", "rotation_deg": 0}
+  ],
+  "phase6_reserve_pads_mm": [
+    {"id": "PAD1_TP_SDA", "net": "I2C_SDA", "x_mm": 5.0,  "y_mm": 12.0, "dia_mm": 1.5, "side": "T"},
+    {"id": "PAD2_TP_SCL", "net": "I2C_SCL", "x_mm": 7.5,  "y_mm": 12.0, "dia_mm": 1.5, "side": "T"},
+    {"id": "PAD3_TP_3V3", "net": "3V3_SYS", "x_mm": 10.0, "y_mm": 12.0, "dia_mm": 1.5, "side": "T"},
+    {"id": "PAD4_TP_VSY", "net": "VSYS",    "x_mm": 12.5, "y_mm": 12.0, "dia_mm": 1.5, "side": "T"},
+    {"id": "PAD5_TP_GND", "net": "GND",     "x_mm": 15.0, "y_mm": 12.0, "dia_mm": 1.5, "side": "T"}
+  ],
+  "enclosure_envelope": {
+    "msp3520_width_mm": 98.0,
+    "msp3520_height_mm": 56.34,
+    "msp3520_x_range_mm": [17.0, 115.0],
+    "msp3520_y_range_mm": [2.2, 58.54],
+    "top_standoff_mm_range": [10.0, 12.0],
+    "est_total_z_mm_j6_5p5": 36.9,
+    "est_total_z_mm_j6_8p5": 39.9,
+    "max_component_height_top_mm": "TBD",
+    "max_component_height_bottom_mm": "TBD",
+    "mounting_style": "PARKED"
+  }
+}

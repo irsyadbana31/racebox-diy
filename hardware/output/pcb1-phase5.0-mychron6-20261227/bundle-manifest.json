@@ -1,0 +1,89 @@
+{
+  "ok": true,
+  "generatedAt": "2026-12-27T17:22:46.173Z",
+  "source": "live",
+  "files": [
+    {
+      "fileName": "Export_BOM_PCB1_2026-12-27.xlsx",
+      "sizeBytes": 11095,
+      "sha256": "e6e5edfc6cee9303034fa45321ae5f999a056e11556c7d54173938660ad91210"
+    },
+    {
+      "fileName": "Gerber_PCB1_2026-12-27.zip",
+      "sizeBytes": 381597,
+      "sha256": "f4a1bbedcf61fabeb218ff0bcb1948f80df4a1e8554bbf3de13cdd3a843f8525"
+    },
+    {
+      "fileName": "bom.csv",
+      "sizeBytes": 1351,
+      "sha256": "cee40e5220d6fad7b88d0a7c84cf594d90939d6172ca4486e5c5754d74d2d199"
+    },
+    {
+      "fileName": "bom_jlc.csv",
+      "sizeBytes": 709,
+      "sha256": "b2df89ecd552f47d6a4d24ad5837fa5b66b65be42af578ef4338220be39b1c2c"
+    },
+    {
+      "fileName": "cpl_jlc.csv",
+      "sizeBytes": 4591,
+      "sha256": "cdd7a0d4d1ff501862865707bc1b8e85286776881ad407a5095d998ecbf82531"
+    },
+    {
+      "fileName": "netlist.enet",
+      "sizeBytes": 461947,
+      "sha256": "a76f27f84ac2183acbe74f0338f46a95ba0f71e0cd2c4bdb10f9b15770c229b4"
+    },
+    {
+      "fileName": "pnp.csv",
+      "sizeBytes": 4317,
+      "sha256": "879370c6d12bc5103ea3df5d0c28d9a6e6f9aba795017852047148a0257eb913"
+    },
+    {
+      "fileName": "schematic.pdf",
+      "sizeBytes": 369585,
+      "sha256": "1fc20f35a5bfa1c73cb490dd6c859cab2abde424c0fda9cd429b344a8793c3b5"
+    }
+  ],
+  "jlcGenerated": {
+    "bomFile": "bom_jlc.csv",
+    "bomRowCount": 17,
+    "cplFile": "cpl_jlc.csv",
+    "cplRowCount": 137
+  },
+  "verification": {
+    "ok": true,
+    "dirPath": "/home/antigravity/repos/racebox-diy/hardware/output/pcb1-phase5.0-mychron6-20261227",
+    "gerberZip": "Gerber_PCB1_2026-12-27.zip",
+    "bomCsv": "bom.csv",
+    "pickPlaceCsv": "cpl_jlc.csv",
+    "gerberEntries": [
+      "Gerber_TopLayer.GTL",
+      "Gerber_BottomLayer.GBL",
+      "Gerber_TopSilkscreenLayer.GTO",
+      "Gerber_BottomSilkscreenLayer.GBO",
+      "Gerber_TopSolderMaskLayer.GTS",
+      "Gerber_BottomSolderMaskLayer.GBS",
+      "Gerber_TopPasteMaskLayer.GTP",
+      "Gerber_BottomPasteMaskLayer.GBP",
+      "Gerber_BoardOutlineLayer.GKO",
+      "Gerber_DocumentLayer.GDL",
+      "Gerber_InnerLayer1.G1",
+      "Gerber_InnerLayer2.G2",
+      "Gerber_DrillDrawingLayer.GDD",
+      "Drill_PTH_Through.DRL",
+      "Drill_NPTH_Through.DRL",
+      "Drill_PTH_Through_Via.DRL",
+      "FlyingProbeTesting.json",
+      "How-to-order-PCB.txt"
+    ],
+    "bomRowCount": 23,
+    "pnpRowCount": 137,
+    "detectedLayerCount": 4,
+    "layerCountSource": "explicit",
+    "errors": []
+  },
+  "pdfDiagnosis": {
+    "exported": true
+  },
+  "errors": []
+}
