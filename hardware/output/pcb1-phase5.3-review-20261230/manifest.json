@@ -1,0 +1,18 @@
+{
+  "files": {
+    "Gerber_PCB1.zip": "a95987d148d4402fd04e2a35276ba2d98dd6112c542b9ec99e16f72c7a8f694d",
+    "bom_jlc.csv": "38da19b1aad7f38e97af85b8ad9782dde3ffebe71fc9785693b2e146fd6c8ba7",
+    "bom_jlc_smt_only.csv": "d7e59ecd13ad559f5e89c683ceea7546c14d5451c080a112be1be268db14c3a4",
+    "bottom.png": "85f7097cba7b80a13442373d7f5e25af330f67257709cf1a05017bdcc2e5f58e",
+    "canvas.png": "fea5f096230b0088ee11b2ee29c3487614bff6698cab096ddf99ce66ec11bfec",
+    "cpl.csv": "5a99e2a9f889c06385b54b4394dfab2135856fc4212421c06cfe01136622b362",
+    "drc.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "erc.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "pair.json": "18da223200fc2181534010fd5dd61dae5cd7f51bbdafa04df9776d691c491325",
+    "pcb.asc": "51dbcf4bab646e142c692f75d000cbb377803c0bf08fe31bea9a2532763a0262",
+    "prices.csv": "9ab5d0c6bc04a5deb1455362fc862ea671dfdc6c96b30581e62fcca811db8ac2",
+    "schematic.asc": "27488ba6396a4be3ffda08111255b1f80e93f1983891e44ec60bf7f7b3b0dcb3",
+    "smt-cpl.csv": "df536d8a59706f5c3a4b3fd6609db7c3f5d205f7b843d46e3bceedc233b148b7",
+    "stock.csv": "e5f2c5175fffff70d03eb345001f6813ce9e15988648f88cf63e1806adfc6ba3"
+  }
+}
