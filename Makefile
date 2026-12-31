@@ -1,7 +1,7 @@
-EXPORT_DIR ?= hardware/output/pcb1-phase4.3-20261226
+EXPORT_DIR ?= hardware/output/pcb1-phase5.4-canvas-20261231
 CONTRACT   ?= hardware/interface-contract.json
-WIDTH_MM   ?= 100.0
-HEIGHT_MM  ?= 100.0
+WIDTH_MM   ?= 132.0
+HEIGHT_MM  ?= 68.0
 PLAYBOOK_TOOLS ?= /data/home/pcb-playbook/tools
 
 .PHONY: check check-export check-contract check-bridge check-enclosure

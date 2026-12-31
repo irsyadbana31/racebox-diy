@@ -1,0 +1,18 @@
+{
+  "files": {
+    "Gerber_PCB1.zip": "5f586ad87acf0e60c5611a441de6b50d3593b91a8bf7cba85fe000caecbe2b0d",
+    "bom_jlc.csv": "38da19b1aad7f38e97af85b8ad9782dde3ffebe71fc9785693b2e146fd6c8ba7",
+    "bom_jlc_smt_only.csv": "d7e59ecd13ad559f5e89c683ceea7546c14d5451c080a112be1be268db14c3a4",
+    "bottom.png": "5347dc2c226efd4f0b1b10a55cc47c8b0def9b355fa9119830502e0c328b2973",
+    "canvas.png": "213ac1344c9caddffe2992bdf769ffb985dab9e303dba6b73ffa4d71233ad70b",
+    "cpl.csv": "cd1eaef3c90714684ac30c90c091ac3dc0b9709f933a349cc6b511f268b5b657",
+    "drc.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "erc.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "pair.json": "7a3187d01ebc15bccbba99d611c500c45ef047d6738a40f3cd4767088ba56dcc",
+    "pcb.asc": "379dad8baceac52b137a33cb18ea2983b78087c6a6b15d5433ce8e39bcaff13d",
+    "prices.csv": "3c357a00e4c2e003fb9af8e80209dc0f1d13a334a6c46721860c34257703344c",
+    "schematic.asc": "ab18aea1ea9372413abf76d8e28344ac060a75caecd0ab6d805eda346e2f2cf7",
+    "smt-cpl.csv": "3dd29604439a6f58b3fac4f43cee522c446767b6f98009cc8e6f3d01f2ee8eba",
+    "stock.csv": "4e1b662c9aa5108aac662bec88a80da407212d2c6c6f2efcd8a384c0892c18c6"
+  }
+}

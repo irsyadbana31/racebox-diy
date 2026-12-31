@@ -9,6 +9,21 @@ import os
 import re
 import sys
 import zipfile
+from pathlib import Path
+from collections import defaultdict
+from decimal import Decimal
+
+
+def pads(path):
+    body = path.read_text(errors="replace").split("*NET*")[1].split("*END*")[0]
+    pins = {}
+    for group in body.split("*SIGNAL*")[1:]:
+        net, *refs = group.split()
+        for ref in refs:
+            if ref in pins:
+                raise ValueError(f"duplicate pin {ref} in {path}")
+            pins[ref] = net
+    return pins
 
 
 def parse_mm(val: str) -> float:
@@ -85,7 +100,7 @@ def parse_excellon_mm(txt: str):
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--contract", default="hardware/interface-contract.json")
-    ap.add_argument("--export-dir", default="hardware/output/pcb1-phase4.3-20261226")
+    ap.add_argument("--export-dir", default="hardware/output/pcb1-phase5.4-canvas-20261231")
     ap.add_argument("--tol-mm", type=float, default=0.15)
     ap.add_argument("--strict-enclosure", action="store_true",
                     help="Also fail if enclosure_envelope contains TBD/PARKED fields.")
@@ -97,6 +112,26 @@ def main() -> int:
 
     board = contract["board"]
     dnp = set(board["dnp_refs"])
+    root = Path(args.export_dir)
+    if "sense_nets" in contract:
+        pins52 = pads(root / "pcb.asc")
+        if pins52 != pads(root / "schematic.asc"):
+            errors.append("PCB_SCHEMATIC_NET_MISMATCH")
+        for net, refs in contract["sense_nets"].items():
+            for ref in refs:
+                if pins52.get(ref) != net:
+                    errors.append(f"SENSE_NET_MISMATCH {ref}: expected {net}")
+        if {p for p,n in pins52.items() if n == "BAT_RAW"} != set(contract["sense_nets"]["BAT_RAW"]):
+            errors.append("UNEXPECTED_RAW_CELL_BRANCH")
+        required = {"pcb.asc", "schematic.asc", "Gerber_PCB1.zip", "cpl.csv",
+                    "bom_jlc.csv", "bom_jlc_smt_only.csv", "prices.csv", "erc.json", "canvas.png"}
+        if contract.get("phase") in ("5.3", "5.4"):
+            required.update({"bottom.png", "stock.csv", "pair.json", "smt-cpl.csv", "drc.json"})
+            if any(n.startswith(("B_NEG", "DW01_", "FS_MID", "CELL_SNS_")) for n in pins52.values()):
+                errors.append("RETIRED_PROTECTION_NET")
+        manifest_files = json.loads((root / "manifest.json").read_text())["files"]
+        if not required.issubset(manifest_files):
+            errors.append("INCOMPLETE_MANIFEST")
 
     # 1. Check TBD in PCB sections (and enclosure if --strict-enclosure)
     pcb_sections = {k: v for k, v in contract.items() if k != "enclosure_envelope"}
@@ -118,6 +153,8 @@ def main() -> int:
         with open(cpl_path, newline="", encoding="utf-8-sig") as f:
             for row in csv.DictReader(f):
                 ref = row["Designator"].strip()
+                if ref in cpl_rows:
+                    errors.append(f"DUPLICATE_CPL_REF: {ref}")
                 cpl_rows[ref] = row
 
         if len(cpl_rows) != board["expected_total_components"]:
@@ -185,8 +222,44 @@ def main() -> int:
             jlc_refs = [x.strip() for r in rows for x in r["Designator"].split(",") if x.strip()]
             if len(smt_refs) != board["expected_smt_components"]:
                 errors.append(f"BOM_SMT_COUNT_MISMATCH: got {len(smt_refs)}, expected {board['expected_smt_components']}")
-            if set(jlc_refs) - set(smt_refs) != dnp:
-                errors.append(f"BOM_DNP_DIFF_MISMATCH: got {sorted(set(jlc_refs) - set(smt_refs))}, expected {sorted(dnp)}")
+            expected_smt = set(cpl_rows) - dnp
+            expected_bom = expected_smt | set(board.get("manual_bom_refs", dnp))
+            if set(smt_refs) != expected_smt or not dnp.issubset(cpl_rows):
+                errors.append("SMT_CPL_DNP_MISMATCH")
+            if set(jlc_refs) != expected_bom or len(jlc_refs) != len(expected_bom):
+                errors.append("BOM_CPL_REF_MISMATCH")
+            if "sense_nets" in contract:
+                with (root / "prices.csv").open(newline="") as f:
+                    prices = list(csv.DictReader(f))
+                quoted = sorted((r["LCSC"], r["MPN"], r["per_board"]) for r in prices)
+                ordered = sorted((r["lcsc"], r["mpn"], r["quantity"]) for r in smt_rows)
+                if quoted != ordered:
+                    errors.append("PRICE_BOM_MISMATCH")
+                for tier in ("base", "expand"):
+                    parts = [r for r in prices if r["tier"] == tier]
+                    qty = sum(int(r["per_board"]) for r in parts)
+                    cost = sum(Decimal(r["USD_each"]) * int(r["per_board"]) for r in parts)
+                    print(f"[estimate] {tier} lines={len(parts)} placements={qty} USD/board={cost}")
+                full = {ref.strip(): r for r in rows for ref in r["Designator"].split(",")}
+                if contract.get("phase") in ("5.3", "5.4"):
+                    d9 = full.get("D9", {})
+                    if (d9.get("lcsc"), d9.get("mpn"), d9.get("footprint")) != (
+                        "C391389", "BAS116WS_R1_00001", "SOD-323_L1.9-W1.3-LS2.5-RD"
+                    ):
+                        errors.append("D9_DEVICE_MISMATCH")
+                    with (root / "stock.csv").open(newline="") as f:
+                        stock = list(csv.DictReader(f))
+                    if sorted((r["lcsc"], r["catalog_mpn"], r["quantity"]) for r in stock) != sorted(
+                        (r["lcsc"], r["mpn"], r["quantity"]) for r in rows
+                    ) or any(int(r["stock"]) <= 0 for r in stock):
+                        errors.append("STOCK_SNAPSHOT_MISMATCH_OR_OOS")
+                for r in rows + smt_rows:
+                    refs = r["Designator"].split(",")
+                    if len(refs) != int(r["quantity"]):
+                        errors.append(f"BOM_QUANTITY: {refs}")
+                    for ref in map(str.strip, refs):
+                        if r != full.get(ref) or r["footprint"] != cpl_rows.get(ref, {}).get("Footprint"):
+                            errors.append(f"BOM_PART_MISMATCH: {ref}")
 
     # 4. Check manifest.json SHA-256 (and bundle-manifest.json if present)
     manifest_path = os.path.join(args.export_dir, "manifest.json")
@@ -208,8 +281,13 @@ def main() -> int:
                 else:
                     checked_hashes += 1
 
+    if "sense_nets" in contract and checked_hashes != len(manifest_files):
+        errors.append("UNVERIFIED_MANIFEST_ENTRIES")
+
     # 5. Deep Gerber checks: 4-layer keepout, G1 no signal tracks, NPTH holes, non-EP SMT via-in-pad
     gerber_zips = [f for f in os.listdir(args.export_dir) if f.lower().endswith(".zip") and "gerber" in f.lower()]
+    if "sense_nets" in contract and gerber_zips != ["Gerber_PCB1.zip"]:
+        errors.append("EXPECTED_SINGLE_PHASE52_GERBER")
     if gerber_zips:
         zp = os.path.join(args.export_dir, sorted(gerber_zips)[-1])
         with zipfile.ZipFile(zp) as z:
@@ -221,6 +299,11 @@ def main() -> int:
                 "G2": "Gerber_InnerLayer2.G2",
                 "GBL": "Gerber_BottomLayer.GBL",
             }
+            if "sense_nets" in contract:
+                required_layers = set(layer_map.values()) | {"Drill_NPTH_Through.DRL",
+                                  "Drill_PTH_Through_Via.DRL", "FlyingProbeTesting.json"}
+                if required_layers - names:
+                    errors.append(f"MISSING_GERBER_DATA: {required_layers - names}")
             for code, lname in layer_map.items():
                 if lname not in names:
                     continue
@@ -283,6 +366,16 @@ def main() -> int:
                 fpt = json.loads(z.read("FlyingProbeTesting.json").decode("utf-8"))
                 pf = fpt["pins"]["fields"]
                 pins = [dict(zip(pf, r)) for r in fpt["pins"]["rows"]]
+                if "sense_nets" in contract:
+                    probe = {p["PIN_NAME"].replace("_", "."): p["NET_NAME"] for p in pins}
+                    groups = defaultdict(set)
+                    for pin, net in pins52.items():
+                        groups[net].add(probe.get(pin))
+                    if (None in set().union(*groups.values()) or
+                            any(len(g) != 1 for g in groups.values()) or
+                            len(set().union(*groups.values())) != len(groups)):
+                        errors.append("PROBE_NET_PARTITION_MISMATCH")
+                    print(f"[netlist] pins={len(pins52)} nets={len(groups)}")
                 vias = parse_excellon_mm(z.read("Drill_PTH_Through_Via.DRL").decode("utf-8", errors="replace"))
                 mil = 0.0254
                 ep_allow = {"U2_25", "U6_15"}

@@ -1,5 +1,11 @@
 # RaceBox DIY Compact
 
+The owner approved the [Phase 5.4 canvas](docs/PHASE54_CANVAS_REVIEW.md). Run `make check` against the [current review bundle](hardware/output/pcb1-phase5.4-canvas-20261231/) with the PCB playbook tools installed. **Fabrication remains on hold** pending bench qualification and confirmation of U8 availability.
+
+The [Phase 5.3 review](docs/PHASE53_REVIEW.md), [exports](hardware/output/archive/pcb1-phase5.3-review-20261230/) and [contract](hardware/interface-contract-phase5.3.json) are archived.
+
+## Phase 4.3 archive
+
 Standalone **25 Hz GPS lap timer, drag meter & telemetry logger** — **ESP32-S3**, **u-blox NEO-M9N-00B-00**, **ST LSM6DSV32X**, **3.5" SPI TFT (`MSP3520` direct-mount)**, **21700** cell, 4-layer JLCPCB PCB (**`100.00 × 100.00 mm`**, `JLC04161H-3313`).
 
 > **Status (26 Dec 2026):** **Phase 4.3 (`100 × 100 mm` + Zero non-EP SMT via-in-pad/overlap + 5× `U2` thermal vias) release-ready** — PCB1 `DRC 0/0` post **GUI `Ctrl+S` + Cold Reopen**, `379` vias, `4/4` pours `present`, **`L15 (Inner1)` = `0` track sinyal**, 4-layer Gerber `ESP32_ANT_KEEPOUT = 0%` tembaga, **1-sided Top SMT PCBA (`131` part Top + `6` DNP: `J2, J6, TP1` Top & `J5, U1, BT1` Bottom)**, `0` non-EP Top SMT via-in-pad/overlap (`U2_25` 5× + `U6_15` 3× EP), `0.000 mm` NPTH error, netlist bijection `92 == 92`.
@@ -17,7 +23,7 @@ Standalone **25 Hz GPS lap timer, drag meter & telemetry logger** — **ESP32-S3
 | Power | `BQ25601` charger (`PSEL=HIGH` 500 mA default, FW overrides `REG00`, `U2_25` 5× thermal EP vias), `Q2/Q3` **`AO3401A` (`C15127`, Basic, `V_GSS ±12 V`)**, `DW01A` + `2× FS8205A`, `TPS63020` `3V3_SYS` at `3.450 V` (`R29` 590k `C46007`, `R26` 100k `C25741`, `PS/SYNC=VSYS` forced PWM, `U6_15` 3× EP vias), `TPS7A2033` `3V3_RF`, `TPS61023` `4.950 V typ` boost, `TPS2553` (`ILIM=IN`), KEMET KO-CAP `C1/C2` (`C600583`), `J5` (`BH-21700-B1BJ001`, DNP) di **Bottom (`B`)** `(51.50, 44.00) mm` |
 | Display / UI / Storage | `MSP3520` 3.5" SPI TFT (direct-mount `92.00 × 49.50 mm` M3 NPTH) + microSD (`TF-01A`) + **5× `SK6812mini-012` (`C2886570`, top-firing shift-light di strip atas luar LCD)** + `SW1/SW3/SW4` & `J4` di strip atas + buzzer |
 
-## Active release artifacts (Phase 4.3)
+## Archived release artifacts (Phase 4.3)
 
 Folder: [`hardware/output/pcb1-phase4.3-20261226/`](hardware/output/pcb1-phase4.3-20261226/)
 
@@ -29,9 +35,9 @@ Folder: [`hardware/output/pcb1-phase4.3-20261226/`](hardware/output/pcb1-phase4.
 ## Authoritative docs & tools
 
 - [`AGENTS.md`](AGENTS.md) — Agent router & hard operating rules
-- [`docs/PHASE43_HANDOFF.md`](docs/PHASE43_HANDOFF.md) — Active Phase 4.3 release gate & measured verification
+- [`docs/PHASE43_HANDOFF.md`](docs/PHASE43_HANDOFF.md) — Archived Phase 4.3 release gate & measured verification
 - [`docs/JLCPCB_CHECKOUT_CHECKLIST.md`](docs/JLCPCB_CHECKOUT_CHECKLIST.md) — JLCPCB fabrication/PCBA parameters & 6 DNP hand-solder list
-- [`hardware/interface-contract.json`](hardware/interface-contract.json) — Frozen mechanical & electrical contract (`make check`)
+- [`hardware/interface-contract-phase4.3.json`](hardware/interface-contract-phase4.3.json) — Archived contract
 - [`hardware/datasheets/`](hardware/datasheets/) — Component datasheets & typical circuits
 
 ## Roadmap
