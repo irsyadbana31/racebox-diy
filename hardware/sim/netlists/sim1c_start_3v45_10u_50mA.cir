@@ -1,0 +1,67 @@
+* Sim 1C-a (start_3v45_10u_50mA): Antenna Bias Startup (Vsys=3.45V, Cant=10u, Ios=0.05, tr=0.8m)
+.include /data/home/repos/racebox-diy/hardware/sim/models/racebox_models.lib
+
+* Behavioral TPS2553DBVR (TI SLVS841E, ILIM tied to IN)
+* Accurate constant-current clamp at {ios} after {t_ios} response delay:
+*   When i(Vsen) <= ios: ohmic rDS(on) = ron / ss
+*   When i(Vsen) > ios for > t_ios: smooth hard clamp to ios
+.subckt TPS2553_MOD vin gnd en out params: ron=0.085 ios=0.050 t_ios=2u tr_ss=0.8m
+* Soft-start ramp envelope ss in [0,1]
+Bss_tgt ss_tgt gnd V = 0.5 + 0.5*tanh((v(en,gnd) - 0.9)/0.05)
+Rss ss_tgt ss {tr_ss/2.2}
+Css ss gnd 1 ic=0
+* Sense pass current
+Vsen out_int out DC 0
+* Detect overcurrent state -> drive clamping engage factor cl_en in [0,1] with time constant t_ios/2.2
+Bcl_raw cl_raw gnd V = 0.5 + 0.5*tanh((i(Vsen) - {ios}) / (0.08*{ios}))
+Rcl cl_raw cl_flt 1k
+Ccl cl_flt gnd {t_ios/2.2k} ic=0
+* Unclamped ohmic current i_ohm and clamped current i_lim = ios * tanh(v(vin,out_int)/0.02)
+* Blend smoothly via cl_flt: when cl_flt=0 -> i_ohm (allows 2us short spike!); when cl_flt->1 -> min(i_ohm, ios)
+Bpass vin out_int I = (1 - v(cl_flt,gnd)) * (v(vin,out_int) / ({ron} + 1e5*(1 - min(1, max(0, v(ss,gnd))))^2))
++                   + v(cl_flt,gnd) * min(v(vin,out_int) / ({ron} + 1e5*(1 - min(1, max(0, v(ss,gnd))))^2), {ios} * tanh(v(vin,out_int)/0.02))
+.ends
+
+
+Vsys sys_src 0 DC 3.45
+Rsys sys_src sys_3v3 0.05
+Lsys sys_3v3 sys_3v3_l 10n
+Csys sys_3v3_l 0 10u ic=3.45
+
+XFB2 sys_3v3_l ant_bias_in MPZ1608S601
+C40  ant_bias_in c40_e 1u ic=3.45
+Rc40 c40_e 0 0.03
+C41  ant_bias_in c41_e 100n ic=3.45
+Rc41 c41_e 0 0.05
+
+Ven  en_pin 0 PWL(0 0 0.2m 0 0.21m 3.3 8m 3.3)
+R40  en_pin 0 100k
+XU11 ant_bias_in 0 en_pin bias_out TPS2553_MOD ron=0.135 ios=0.05 t_ios=2u tr_ss=0.8m
+
+C21  bias_out c21_e 100n ic=0
+Rc21 c21_e 0 0.05
+XL4  bias_out rf_ant LQG15HS27N
+XD7  rf_ant 0 PESD5V0R1BSFYL_MIN
+
+C15  rf_ant rf_ac 100p ic=0
+R43  rf_ac 0 300
+R41  rf_ac rf_in 18
+R42  rf_in 0 300
+Ru4  rf_in 0 50
+
+Lcoax rf_ant coax_mid 250n
+Rcoax coax_mid ant_vcc 0.3
+Ccoax coax_mid 0 100p ic=0
+Cant  ant_vcc cant_e 10u ic=0
+Rcant cant_e 0 0.2
+Blna  ant_vcc 0 I = 0.040 * (0.5 + 0.5*tanh((v(ant_vcc) - 1.8)/0.3)) * tanh(v(ant_vcc)/0.2)
+
+.options reltol=1e-4 abstol=1e-11 vntol=1e-6 method=gear
+.tran 2u 8m uic
+.control
+set temp=25
+run
+wrdata /data/home/repos/racebox-diy/hardware/sim/results/sim1c_start_3v45_10u_50mA.txt v(ant_bias_in) v(bias_out) v(rf_ant) v(ant_vcc) v(rf_in) i(Vsys)
+quit
+.endc
+.end

@@ -1,0 +1,41 @@
+* Sim 1A-a: RPP Normal 3.6V Cell Insertion + 1.5A Load Step
+.include /data/home/repos/racebox-diy/hardware/sim/models/racebox_models.lib
+
+* 21700 cell 3.60V, 20mOhm ESR, inserted at t=0.5ms (50us contact ramp)
+Vcell bat_src 0 PWL(0 0 0.5m 0 0.55m 3.60 12m 3.60)
+Rcell bat_src bat_raw 0.020
+Lcell bat_raw bat_raw_l 50n
+Rf1   bat_raw_l bat_fused 0.025
+
+* RPP Q2/Q3 (AO3401A_TYP, common drain RPP_MID)
+* VDMOS node order: Drain Gate Source
+M_Q2 rpp_mid rpp_gate bat_fused AO3401A_TYP
+M_Q3 rpp_mid rpp_gate vbat_prot AO3401A_TYP
+R24  rpp_gate vbat_prot 100k
+
+* Gate drive Q5 (AO3400A_TYP) + D2 (BAT54_TYP) + R25/R28 divider
+D2   rpp_gate q5_drain BAT54_TYP
+M_Q5 q5_drain q5_gate 0 AO3400A_TYP
+R25  bat_fused q5_gate 10k
+R28  q5_gate 0 100k
+
+* VBAT_PROT decoupling: C1||C2 (200uF, 35mOhm ESR), C31||C4 (20uF, 5mOhm), C38||C19 (200nF)
+C12  vbat_prot c12_esr 200u ic=0
+Rc12 c12_esr 0 0.035
+C314 vbat_prot c314_esr 20u ic=0
+Rc314 c314_esr 0 0.005
+C3819 vbat_prot 0 200n ic=0
+
+* Base quiescent load (100k) + 1.5A load step at t=5.0ms
+Rbase vbat_prot 0 100k
+Iload vbat_prot 0 PWL(0 0 4.99m 0 5.00m 1.5 12m 1.5)
+
+.options reltol=1e-4 abstol=1e-11 vntol=1e-6 method=gear
+.tran 5u 12m uic
+.control
+set temp=25
+run
+wrdata /data/home/repos/racebox-diy/hardware/sim/results/sim1a_normal.txt v(bat_raw) v(bat_fused) v(rpp_mid) v(vbat_prot) v(rpp_gate) v(q5_gate) v(q5_drain) i(Vcell)
+quit
+.endc
+.end

@@ -1,0 +1,90 @@
+* ============================================================================
+* RaceBox Phase 5.5 SPICE Component Models (ngspice 44.2)
+* Every model is calibrated to the exact repo datasheet in
+* hardware/datasheets/pdf/ or cited manufacturer specification.
+* ============================================================================
+
+* --- 1. AO3401A (P-Channel 30V 4A SOT-23, AOSMD Rev 3.1 Dec 2023) -----------
+* Source: hardware/datasheets/pdf/C15127_AO3401A.pdf (p.1-4)
+* Datasheet targets (Tj=25C):
+*   VGS(th): -0.5V min / -0.9V typ / -1.3V max @ ID=-250uA
+*   RDS(on): 41m typ (50m max) @ -10V; 47m typ (60m max) @ -4.5V;
+*            60m typ (85m max) @ -2.5V
+*   gFS: 17 S @ VDS=-5V, ID=-4A; Rg = 7.8 ohm typ
+*   Ciss=645pF, Coss=80pF, Crss=55pF @ VDS=-15V; VSD=-0.7V @ -1A; trr=11ns
+*   IDSS <= 1uA @ 25C, <= 5uA @ 55C
+*   SOA @ VDS=8.4V (Fig.10, TA=25C): ~7.5A(100us), ~2.7A(1ms), ~0.95A(10ms),
+*                                    ~0.38A(100ms), ~0.17A(DC)
+* Tuned Rd=21m, Rs=17m, Kp=21 => RDS(on) ~ 41/47/60 mOhm @ -10/-4.5/-2.5V.
+.model AO3401A_TYP VDMOS(pchan Rg=7.8 Vto=-0.90 Rd=0.021 Rs=0.017 Rb=0.04
++ Kp=21 Lambda=0.02 Cgdmax=220p Cgdmin=35p A=0.5 Cgs=590p Cjo=95p M=0.45
++ Vj=0.75 Is=3e-11 N=1.05 Tt=11n ksubthres=0.08 mtriode=1.5)
+
+* Worst-case low-|Vth| corner for reverse-isolation sensitivity (Vth=-0.50V min)
+.model AO3401A_LOWVTH VDMOS(pchan Rg=7.8 Vto=-0.50 Rd=0.021 Rs=0.017 Rb=0.04
++ Kp=21 Lambda=0.02 Cgdmax=220p Cgdmin=35p A=0.5 Cgs=590p Cjo=95p M=0.45
++ Vj=0.75 Is=3e-11 N=1.05 Tt=11n ksubthres=0.08 mtriode=1.5)
+
+* --- 2. AO3400A (N-Channel 30V 5.7A SOT-23, AOSMD Rev 3 Dec 2011) -----------
+* Source: hardware/datasheets/pdf/C20917_AO3400A.pdf (p.1-2)
+* Datasheet targets (Tj=25C):
+*   VGS(th): 0.65V min / 1.05V typ / 1.45V max @ ID=250uA
+*   RDS(on): 18m typ @ 10V, 19m typ @ 4.5V, 24m typ @ 2.5V
+*   Rg=3 ohm typ; Ciss=630pF, Coss=75pF, Crss=50pF; IDSS <= 1uA@25C, <= 5uA@55C
+.model AO3400A_TYP VDMOS(Rg=3.0 Vto=1.05 Rd=0.008 Rs=0.007 Rb=0.03
++ Kp=45 Lambda=0.02 Cgdmax=200p Cgdmin=30p A=0.5 Cgs=580p Cjo=85p M=0.45
++ Vj=0.75 Is=3e-11 N=1.05 Tt=8.5n ksubthres=0.08 mtriode=1.5)
+
+* --- 3. BAT54WS / BAT54CLT1G (30V 200mA Schottky, CJ / onsemi) --------------
+* Source: hardware/datasheets/pdf/C14308_BAT54CLT1G.pdf & C22629_BAT54WS_L9.pdf
+* Datasheet targets (25C):
+*   VF = 0.22V typ (0.24V max) @ 0.1mA, 0.29V typ (0.32V max) @ 1mA,
+*        0.35V typ (0.40V max) @ 10mA, 0.52V typ (0.80V max) @ 100mA
+*   IR = 0.5uA typ (2.0uA max) @ 25V, 25C; Cj = 7.6pF typ (10pF max) @ 1V
+.model BAT54_TYP D(Is=8e-8 N=1.03 Rs=2.2 Eg=0.69 Xti=2.0 Cjo=10p Vj=0.4 M=0.35 Bv=30 Ibv=100u)
+.model BAT54_WC  D(Is=3e-8 N=1.05 Rs=3.5 Eg=0.69 Xti=2.0 Cjo=10p Vj=0.4 M=0.35 Bv=30 Ibv=100u)
+
+* --- 4. BAS116WS_R1_00001 (75V 200mA Ultra-Low-Leakage Si Diode, PANJIT) ----
+* Source: PANJIT BAS116WS Rev.05 (cited in docs/PHASE53_REVIEW.md) & LCSC C391389
+* Datasheet targets (25C):
+*   VF max: 0.90V @ 1mA, 1.00V @ 10mA, 1.10V @ 50mA, 1.25V @ 150mA
+*   VF typ: ~0.62V @ 45uA, ~0.72V @ 1mA; IR <= 5nA @ 75V 25C, <= 80nA @ 150C
+*   Cj = 1.5-2pF @ 0V; trr <= 3us; Si Eg=1.11, Xti=3.0
+.model BAS116WS_TYP D(Is=5e-13 N=1.30 Rs=1.8 Eg=1.11 Xti=3.0 Cjo=2p Vj=0.75 M=0.33 Tt=1.5u Bv=85 Ibv=10u)
+.model BAS116WS_WC  D(Is=1.5e-13 N=1.38 Rs=2.5 Eg=1.11 Xti=3.0 Cjo=2p Vj=0.75 M=0.33 Tt=1.5u Bv=85 Ibv=10u)
+
+* --- 5. PESD5V0R1BSFYL (Bidirectional 5V ESD, Nexperia) ---------------------
+* Source: hardware/datasheets/pdf/C461221_PESD5V0R1BSFYL.pdf (Table 6, p.4)
+* VRWM=5V, VBR=6.0V min / 10.0V typ @ 1mA, Rdyn=0.45 ohm, Cd=0.1pF, IRM=1nA typ
+.subckt PESD5V0R1BSFYL_MIN A B
+Cd A B 0.1p
+D1 A mid DZ6V
+D2 B mid DZ6V
+.model DZ6V D(Is=5e-13 N=1.1 Rs=0.225 Bv=5.45 Ibv=1m)
+.ends
+
+.subckt PESD5V0R1BSFYL_TYP A B
+Cd A B 0.1p
+D1 A mid DZ10V
+D2 B mid DZ10V
+.model DZ10V D(Is=5e-13 N=1.1 Rs=0.225 Bv=9.45 Ibv=1m)
+.ends
+
+* --- 6. MPZ1608S601ATA00 (Ferrite Bead 600ohm@100MHz, DCR=0.15ohm, TDK) -----
+* Source: hardware/datasheets/pdf/C107335_MPZ1608S601ATA00.pdf
+* Lumped broadband fit: DCR=0.15 ohm, Z~600 ohm @ 100MHz (L~1.5uH || R~600ohm || C~1.5pF)
+.subckt MPZ1608S601 P1 P2
+Rdcr P1 n1 0.15
+Lfb  n1 P2 1.5u
+Rfb  n1 P2 600
+Cfb  n1 P2 1.5p
+.ends
+
+* --- 7. LQG15HS27NJ02D (RF Choke 27nH, DCR=0.46ohm max, SRF=1.7GHz, Murata) -
+* Source: hardware/datasheets/pdf/C12669_LQG15HS27NJ02D.pdf
+.subckt LQG15HS27N P1 P2
+Rdcr P1 n1 0.46
+Lrf  n1 P2 27n
+Cpar P1 P2 0.32p
+Rpar P1 P2 5k
+.ends

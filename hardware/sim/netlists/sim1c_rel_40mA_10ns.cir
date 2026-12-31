@@ -1,0 +1,49 @@
+* Sim 1C-b (rel_40mA_10ns): Antenna Bias Load-Release Transient (I=0.04A, tf=10, Lext=0nH)
+.include /data/home/repos/racebox-diy/hardware/sim/models/racebox_models.lib
+
+Vsys sys_src 0 DC 3.581
+Rsys sys_src sys_3v3 0.05
+Lsys sys_3v3 sys_3v3_l 10n
+Csys sys_3v3_l 0 10u
+
+XFB2 sys_3v3_l ant_bias_in MPZ1608S601
+C40  ant_bias_in c40_e 1u
+Rc40 c40_e 0 0.03
+L40  c40_e c40_g 0.4n
+V40g c40_g 0 DC 0
+C41  ant_bias_in c41_e 100n
+Rc41 c41_e 0 0.05
+L41  c41_e c41_g 0.4n
+V41g c41_g 0 DC 0
+
+* U11 ON state (rDS(on)=85mOhm; reverse-voltage shutdown has 5ms deglitch so FET remains ON during ns-us spike)
+Ru11 ant_bias_in bias_out 0.085
+Lu11_pkg bias_out bias_out_p 1.5n
+C21  bias_out_p c21_e 100n
+Rc21 c21_e 0 0.05
+L21  c21_e c21_g 0.4n
+V21g c21_g 0 DC 0
+
+XL4  bias_out_p rf_ant LQG15HS27N
+XD7  rf_ant 0 PESD5V0R1BSFYL_MIN
+
+* RF path C15 + pi-pad + U4.11 50ohm
+C15  rf_ant rf_ac 100p
+R43  rf_ac 0 300
+R41  rf_ac rf_in 18
+R42  rf_in 0 300
+Ru4  rf_in 0 50
+
+* Load suddenly disconnected at t=500ns
+Rextra rf_ant load_node 1m
+Irel load_node 0 PWL(0 0.04 500n 0.04 510n 0 3u 0)
+
+.options reltol=1e-4 abstol=1e-12 vntol=1e-6 method=gear
+.tran 1n 3u
+.control
+set temp=25
+run
+wrdata /data/home/repos/racebox-diy/hardware/sim/results/sim1c_rel_40mA_10ns.txt v(ant_bias_in) v(bias_out_p) v(rf_ant) v(rf_in) i(Vsys)
+quit
+.endc
+.end

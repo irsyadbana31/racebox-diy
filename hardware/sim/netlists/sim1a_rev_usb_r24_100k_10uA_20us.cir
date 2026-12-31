@@ -1,0 +1,40 @@
+* Sim 1A-c (rev_usb_r24_100k_10uA_20us): Settled Reversed -4.2V Cell + USB 4.208V Hot-Plug at t=1ms (AO3401A_LOWVTH)
+.include /data/home/repos/racebox-diy/hardware/sim/models/racebox_models.lib
+
+Vcell bat_src 0 DC -4.20
+Rcell bat_src bat_raw 0.020
+Lcell bat_raw bat_raw_l 50n
+Rf1   bat_raw_l bat_fused 0.025
+
+M_Q2 rpp_mid rpp_gate bat_fused AO3401A_LOWVTH
+M_Q3 rpp_mid rpp_gate q3_s AO3401A_LOWVTH
+Vq3s vbat_prot q3_s DC 0
+R24  rpp_gate vbat_prot 100k
+
+D2   rpp_gate q5_drain BAT54_TYP
+M_Q5 q5_drain q5_gate 0 AO3400A_TYP
+Bq5leak q5_drain 0 I = 10u * tanh(v(q5_drain)/0.05)
+R25  bat_fused q5_gate 10k
+R28  q5_gate 0 100k
+
+C12  vbat_prot c12_esr 200u
+Rc12 c12_esr 0 0.035
+C314 vbat_prot c314_esr 20u
+Rc314 c314_esr 0 0.005
+C3819 vbat_prot 0 200n
+
+Vusb_ref usb_ref 0 PWL(0 0 1.00m 0 1.02m 4.208 10m 4.208)
+Ven_usb usb_en 0 PWL(0 0 0.999m 0 1.000m 1 10m 1)
+Bchg 0 vbat_prot I = v(usb_en) * 6.0 * tanh((v(usb_ref) - v(vbat_prot))/0.10)
+Rchg_bleed vbat_prot 0 100k
+
+
+.options reltol=1e-4 abstol=1e-12 vntol=1e-6 method=gear
+.tran 2u 10m
+.control
+set temp=55
+run
+wrdata /data/home/repos/racebox-diy/hardware/sim/results/sim1a_rev_usb_r24_100k_10uA_20us.txt v(bat_fused) v(rpp_mid) v(vbat_prot) v(rpp_gate) v(q5_gate) v(q5_drain) i(Vq3s) i(Vcell)
+quit
+.endc
+.end

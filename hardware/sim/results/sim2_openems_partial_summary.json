@@ -1,0 +1,168 @@
+{
+  "baseline_commit": "b95bad1",
+  "source_gerbers": "hardware/output/pcb1-phase5.5-tuned-20261231/Gerber_PCB1.zip",
+  "status": "PARTIAL_HANDOFF_TO_DOT_VM",
+  "completed_converged_cases": [
+    "rf_cpwg_air",
+    "rf_cpwg_mask",
+    "usb_dpdm_mask",
+    "rf_full_mask_0.362M"
+  ],
+  "incomplete_cases_for_dot_vm": [
+    "rf_full_air",
+    "usb_dpdm_air",
+    "fine_conformal_mask_rerun"
+  ],
+  "rf_cpwg_air_1575": {
+    "z0_ohm": 46.24,
+    "eps_eff": 2.954,
+    "alpha_db_cm": 0.04,
+    "s11_db": -35.02,
+    "s21_db": -0.019
+  },
+  "rf_cpwg_mask_1575": {
+    "z0_ohm": 44.26,
+    "eps_eff": 3.501,
+    "alpha_db_cm": 0.047,
+    "s11_db": -30.5,
+    "s21_db": -0.026
+  },
+  "rf_full_mask_0362M_sweep": [
+    {
+      "f_ghz": 1.0,
+      "s11_db": -10.66,
+      "s21_db": -4.0,
+      "s12_db": -3.97,
+      "s22_db": -9.42,
+      "zin1": "27.5-3.5j",
+      "zin2": "27.0-13.0j"
+    },
+    {
+      "f_ghz": 1.2,
+      "s11_db": -9.4,
+      "s21_db": -4.22,
+      "s12_db": -4.21,
+      "s22_db": -8.66,
+      "zin1": "24.7-0.2j",
+      "zin2": "24.2-9.8j"
+    },
+    {
+      "f_ghz": 1.4,
+      "s11_db": -8.77,
+      "s21_db": -4.37,
+      "s12_db": -4.36,
+      "s22_db": -8.5,
+      "zin1": "23.4+3.2j",
+      "zin2": "23.1-6.4j"
+    },
+    {
+      "f_ghz": 1.56,
+      "s11_db": -8.58,
+      "s21_db": -4.45,
+      "s12_db": -4.44,
+      "s22_db": -8.73,
+      "zin1": "23.2+5.7j",
+      "zin2": "23.4-3.8j"
+    },
+    {
+      "f_ghz": 1.575,
+      "s11_db": -8.57,
+      "s21_db": -4.45,
+      "s12_db": -4.44,
+      "s22_db": -8.77,
+      "zin1": "23.2+5.9j",
+      "zin2": "23.5-3.6j"
+    },
+    {
+      "f_ghz": 1.61,
+      "s11_db": -8.55,
+      "s21_db": -4.47,
+      "s12_db": -4.46,
+      "s22_db": -8.88,
+      "zin1": "23.3+6.4j",
+      "zin2": "23.6-3.0j"
+    },
+    {
+      "f_ghz": 1.7,
+      "s11_db": -8.55,
+      "s21_db": -4.49,
+      "s12_db": -4.48,
+      "s22_db": -9.22,
+      "zin1": "23.5+7.5j",
+      "zin2": "24.3-1.7j"
+    },
+    {
+      "f_ghz": 2.0,
+      "s11_db": -8.63,
+      "s21_db": -4.51,
+      "s12_db": -4.52,
+      "s22_db": -11.28,
+      "zin1": "24.2+10.0j",
+      "zin2": "28.6+1.4j"
+    },
+    {
+      "f_ghz": 2.5,
+      "s11_db": -7.47,
+      "s21_db": -4.63,
+      "s12_db": -4.62,
+      "s22_db": -18.42,
+      "zin1": "21.9+12.8j",
+      "zin2": "39.7-3.1j"
+    }
+  ],
+  "usb_mask_0342M_summary": {
+    "zdiff_med_ohm": 75.46,
+    "zse_med_ohm": 42.65,
+    "sweep": [
+      {
+        "f_mhz": 100.0,
+        "sdd11_db": -30.68,
+        "sdd21_db": -0.102,
+        "scd21_db": -52.92,
+        "zdiff_re": 74.62
+      },
+      {
+        "f_mhz": 240.0,
+        "sdd11_db": -23.69,
+        "sdd21_db": -0.117,
+        "scd21_db": -44.51,
+        "zdiff_re": 75.26
+      },
+      {
+        "f_mhz": 480.0,
+        "sdd11_db": -18.05,
+        "sdd21_db": -0.166,
+        "scd21_db": -38.77,
+        "zdiff_re": 75.38
+      },
+      {
+        "f_mhz": 1000.0,
+        "sdd11_db": -12.94,
+        "sdd21_db": -0.319,
+        "scd21_db": -32.95,
+        "zdiff_re": 75.45
+      },
+      {
+        "f_mhz": 1580.0,
+        "sdd11_db": -11.35,
+        "sdd21_db": -0.418,
+        "scd21_db": -29.53,
+        "zdiff_re": 75.52
+      },
+      {
+        "f_mhz": 2000.0,
+        "sdd11_db": -11.86,
+        "sdd21_db": -0.377,
+        "scd21_db": -27.78,
+        "zdiff_re": 75.6
+      },
+      {
+        "f_mhz": 2400.0,
+        "sdd11_db": -13.84,
+        "sdd21_db": -0.269,
+        "scd21_db": -26.39,
+        "zdiff_re": 75.73
+      }
+    ]
+  }
+}

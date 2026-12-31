@@ -1,0 +1,92 @@
+* Sim 1B: CR1220 Backup Rail V_BCKP Drop (-20C, 25C, +60C) & Reverse Leakage
+.include /data/home/repos/racebox-diy/hardware/sim/models/racebox_models.lib
+
+* Parameterized DC sweep: V_bt from 3.0V down to 2.5V (plus 2.0V EOL check)
+* Two identical sub-branches: TYP diodes and WC diodes
+.param vbt=3.0 resr=100 iload=45u v3v3=0
+
+* --- Branch 1: TYP diodes (BAS116WS_TYP + BAT54_TYP) ---
+Vbt_t   bt_src_t 0 DC {vbt}
+Rbt_t   bt_src_t cell_t {resr}
+R45_t   cell_t 0 1Meg
+R46_t   cell_t lim_t 2.2k
+D9_t    lim_t blk_t BAS116WS_TYP
+D3b_t   blk_t vbckp_t BAT54_TYP
+V3v3_t  sys_t 0 DC {v3v3}
+D3a_t   sys_t vbckp_t BAT54_TYP
+C23_t   vbckp_t 0 100n
+Ibckp_t vbckp_t 0 DC {iload}
+
+* --- Branch 2: WC diodes (BAS116WS_WC + BAT54_WC) ---
+Vbt_w   bt_src_w 0 DC {vbt}
+Rbt_w   bt_src_w cell_w {resr}
+R45_w   cell_w 0 1Meg
+R46_w   cell_w lim_w 2.2k
+D9_w    lim_w blk_w BAS116WS_WC
+D3b_w   blk_w vbckp_w BAT54_WC
+V3v3_w  sys_w 0 DC {v3v3}
+D3a_w   sys_w vbckp_w BAT54_WC
+C23_w   vbckp_w 0 100n
+Ibckp_w vbckp_w 0 DC {iload}
+
+.control
+set filetype=ascii
+echo "mode,temp_c,vbt_v,resr_ohm,iload_uA,v3v3_v,vbckp_typ_v,vbckp_wc_v,vd9_typ_v,vd3_typ_v,vr46_typ_v,ibt_typ_uA,ibt_wc_uA" > /data/home/repos/racebox-diy/hardware/sim/results/sim1b_summary.csv
+
+* 1. Backup mode (3V3_SYS = 0V): sweep T in (-20, 25, 60), Iload in (45u, 360u), Vbt in (3.0, 2.8, 2.7, 2.6, 2.5, 2.0)
+foreach tval -20 25 60
+  set temp=$tval
+  foreach il 45e-6 360e-6
+    foreach re 100 300
+      foreach vb 3.0 2.8 2.7 2.6 2.5 2.0
+        alter Vbt_t = $vb
+        alter Vbt_w = $vb
+        alter Rbt_t = $re
+        alter Rbt_w = $re
+        alter Ibckp_t = $il
+        alter Ibckp_w = $il
+        alter V3v3_t = 0
+        alter V3v3_w = 0
+        op
+        let vbt_t = v(vbckp_t)
+        let vbt_w = v(vbckp_w)
+        let vd9 = v(lim_t) - v(blk_t)
+        let vd3 = v(blk_t) - v(vbckp_t)
+        let vr46 = v(cell_t) - v(lim_t)
+        let ibt_t = -i(Vbt_t)*1e6
+        let ibt_w = -i(Vbt_w)*1e6
+        let il_u = $il*1e6
+        echo "backup,$tval,$vb,$re,$&il_u,0,$&vbt_t,$&vbt_w,$&vd9,$&vd3,$&vr46,$&ibt_t,$&ibt_w" >> /data/home/repos/racebox-diy/hardware/sim/results/sim1b_summary.csv
+      end
+    end
+  end
+end
+
+* 2. Reverse-charging mode (3V3_SYS = 3.581V high corner): T in (-20, 25, 60), Vbt in (2.5, 3.0)
+foreach tval -20 25 60
+  set temp=$tval
+  foreach vb 2.5 3.0
+    alter Vbt_t = $vb
+    alter Vbt_w = $vb
+    alter Rbt_t = 100
+    alter Rbt_w = 100
+    alter Ibckp_t = 45e-6
+    alter Ibckp_w = 45e-6
+    alter V3v3_t = 3.581
+    alter V3v3_w = 3.581
+    op
+    let vbt_t = v(vbckp_t)
+    let vbt_w = v(vbckp_w)
+    let vd9 = v(lim_t) - v(blk_t)
+    let vd3 = v(blk_t) - v(vbckp_t)
+    let vr46 = v(cell_t) - v(lim_t)
+    let ibt_t = -i(Vbt_t)*1e6
+    let ibt_w = -i(Vbt_w)*1e6
+    * Also compute current through R46 (positive = charging BT1, negative = discharging BT1)
+    let ir46_nA = ((v(lim_t) - v(cell_t))/2200)*1e9
+    echo "rev_3v581,$tval,$vb,100,45,3.581,$&vbt_t,$&vbt_w,$&vd9,$&vd3,$&vr46,$&ir46_nA,$&ibt_w" >> /data/home/repos/racebox-diy/hardware/sim/results/sim1b_summary.csv
+  end
+end
+quit
+.endc
+.end
