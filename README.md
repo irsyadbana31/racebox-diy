@@ -1,50 +1,88 @@
 # RaceBox DIY Compact
 
-Phase 5.5 surgical tuning is complete ([spec](docs/2026-12-31-phase55-spec.md), [status](hardware/phase55/STATUS.md), [review](hardware/output/pcb1-phase5.5-tuned-20261231/REVIEW.md)). Run `make check` against the [Phase 5.5 tuned bundle](hardware/output/pcb1-phase5.5-tuned-20261231/) with the PCB playbook tools installed. **Fabrication remains on hold** pending owner visual sign-off on Top/Bottom/canvas renders, U8 (`C919459`) pilot allocation, POFV/stencil confirmation, and bench qualification.
+Standalone GPS lap timer, drag meter and telemetry logger for motorsport. The hardware targets a 25 Hz GNSS update rate, inertial sensing, a 3.5-inch touch display, shift lights and onboard microSD logging.
 
-Prior approved [Phase 5.4 canvas](docs/PHASE54_CANVAS_REVIEW.md) remains at `hardware/output/pcb1-phase5.4-canvas-20261231/`.
+**Current hardware baseline: Phase 5.5 (tuned), 31 December 2026.** The board is a 132 × 68 mm, R8 rounded, four-layer design using the JLC04161H-3313 stackup and single-sided Top SMT assembly. The tuned design was saved, cold-reopened and exported; deterministic checks passed. **Fabrication and shipping remain on hold.** No order has been placed.
 
-The [Phase 5.3 review](docs/PHASE53_REVIEW.md), [exports](hardware/output/archive/pcb1-phase5.3-review-20261230/) and [contract](hardware/interface-contract-phase5.3.json) are archived.
+[Phase 5.5 status](hardware/phase55/STATUS.md) · [Design specification](docs/2026-12-31-phase55-spec.md) · [Interface contract](hardware/interface-contract.json) · [Tuned export](hardware/output/pcb1-phase5.5-tuned-20261231/)
 
-## Phase 4.3 archive
+## PCB preview
 
-Standalone **25 Hz GPS lap timer, drag meter & telemetry logger** — **ESP32-S3**, **u-blox NEO-M9N-00B-00**, **ST LSM6DSV32X**, **3.5" SPI TFT (`MSP3520` direct-mount)**, **21700** cell, 4-layer JLCPCB PCB (**`100.00 × 100.00 mm`**, `JLC04161H-3313`).
+[![Phase 5.5 tuned PCB, top](hardware/output/pcb1-phase5.5-tuned-20261231/top.png)](hardware/output/pcb1-phase5.5-tuned-20261231/top.png)
 
-> **Status (26 Dec 2026):** **Phase 4.3 (`100 × 100 mm` + Zero non-EP SMT via-in-pad/overlap + 5× `U2` thermal vias) release-ready** — PCB1 `DRC 0/0` post **GUI `Ctrl+S` + Cold Reopen**, `379` vias, `4/4` pours `present`, **`L15 (Inner1)` = `0` track sinyal**, 4-layer Gerber `ESP32_ANT_KEEPOUT = 0%` tembaga, **1-sided Top SMT PCBA (`131` part Top + `6` DNP: `J2, J6, TP1` Top & `J5, U1, BT1` Bottom)**, `0` non-EP Top SMT via-in-pad/overlap (`U2_25` 5× + `U6_15` 3× EP), `0.000 mm` NPTH error, netlist bijection `92 == 92`.
-> Full gate report: [`docs/PHASE43_HANDOFF.md`](docs/PHASE43_HANDOFF.md) · Checkout checklist: [`docs/JLCPCB_CHECKOUT_CHECKLIST.md`](docs/JLCPCB_CHECKOUT_CHECKLIST.md).
+[Bottom render](hardware/output/pcb1-phase5.5-tuned-20261231/bottom.png) · [EasyEDA canvas](hardware/output/pcb1-phase5.5-tuned-20261231/canvas.png) — owner visual sign-off is still pending in the gate report.
 
-## Locked architecture (Phase 4.3 — Final)
+## Hardware architecture
 
-| Subsystem | Spec |
+| Subsystem | Current design |
 |---|---|
-| MCU | `ESP32-S3-WROOM-1-N16R8` (`C2913202`), **Bottom (`B`) DNP + hand-solder castellated** |
-| GNSS | `u-blox NEO-M9N-00B-00` (`C49652916`), 25 Hz, 4-constellation, `BT1` (`CR1220-A1`) **Bottom (`B`) DNP** |
-| Antenna + RF | **QUESCAN QU1712B** (SMA-J, tepi atas `(88.0, 97.2) mm`, 3–6 V ≤40 mA, LNA 30 dB), `D7` `PESD5V0R1BSFYL` (`C461221`, 0.10 pF, `VRWM 5 V`, `V_CL = 9.2 V @ 15 A TLP`), 50 Ω CPWG (`0.145 mm` on `JLC04161H-3313`) + 13 via GND fence |
-| IMU | **ST `LSM6DSV32XTR`** (`C22461202`, `LGA-14L`, 4-wire SPI) |
-| Fuel gauge | `MAX17048G+T10` (`C2682616`) |
-| Power | `BQ25601` charger (`PSEL=HIGH` 500 mA default, FW overrides `REG00`, `U2_25` 5× thermal EP vias), `Q2/Q3` **`AO3401A` (`C15127`, Basic, `V_GSS ±12 V`)**, `DW01A` + `2× FS8205A`, `TPS63020` `3V3_SYS` at `3.450 V` (`R29` 590k `C46007`, `R26` 100k `C25741`, `PS/SYNC=VSYS` forced PWM, `U6_15` 3× EP vias), `TPS7A2033` `3V3_RF`, `TPS61023` `4.950 V typ` boost, `TPS2553` (`ILIM=IN`), KEMET KO-CAP `C1/C2` (`C600583`), `J5` (`BH-21700-B1BJ001`, DNP) di **Bottom (`B`)** `(51.50, 44.00) mm` |
-| Display / UI / Storage | `MSP3520` 3.5" SPI TFT (direct-mount `92.00 × 49.50 mm` M3 NPTH) + microSD (`TF-01A`) + **5× `SK6812mini-012` (`C2886570`, top-firing shift-light di strip atas luar LCD)** + `SW1/SW3/SW4` & `J4` di strip atas + buzzer |
+| MCU | ESP32-S3-WROOM-1-N16R8, Bottom DNP / hand-solder castellated |
+| GNSS & RF | u-blox NEO-M9N-00B-00, QUESCAN QU1712B active SMA antenna, 0.145 mm CPWG, 50 Ω design target and R41/R42/R43 pi-pad |
+| IMU & fuel gauge | ST LSM6DSV32XTR (SPI), MAX17048G+T10 |
+| Battery & protection | 70 mm unprotected flat-top 21700, BQ25601 charger, AO3401A reverse-polarity protection, 3 A / 16 V BHFUSE F1, cell-contact 103AT-2 NTC; no DW01A |
+| Power rails | TPS63020 system buck-boost, TPS7A2033 RF LDO, TPS61023 LCD boost and TPS2553 antenna-bias current limiter |
+| Display & UI | MSP3520 3.5-inch SPI TFT, 92 × 49.5 mm mounting pattern, four buttons, five shift LEDs and buzzer |
+| Storage & connectivity | microSD, USB-C, ESP32-S3 wireless capabilities |
 
-## Archived release artifacts (Phase 4.3)
+## Phase 5.5 tuning and deterministic checks
 
-Folder: [`hardware/output/pcb1-phase4.3-20261226/`](hardware/output/pcb1-phase4.3-20261226/)
+| Check | Tuned result |
+|---|---|
+| Native DRC | 0 errors / 0 warnings |
+| Native ERC | 0 errors / 1 warning (approved custom F1 footprint; no suppressed rules) |
+| Schematic / PCB / flying-probe netlist parity | 489 pins / 93 nets, no differences |
+| Cold-reopened design | 157 components, 1,846 tracks, 386 vias, 4/4 copper pours |
+| SMT assembly | 146 Top placements; 57 SMT part numbers |
+| VBUS resistance at 20 / 60 °C | 17.430 / 20.170 mΩ, down from 29.915 / 34.618 mΩ |
+| VBAT_PROT / VSYS at 60 °C | 15.730 / 11.235 mΩ |
+| SPI3_MISO reference-plane gap | Reduced from 10.0109 to 3.4171 mm, with four companion GND stitching vias |
+| GNSS backup decoupling C23 | 2.990 mm from U4.22 (previously 24.79 mm) |
+| USB reference plane | 0 non-GND crossings; 0.0 mm² uncovered G2 corridor |
+| Antenna keepout / Inner1 signals / non-EP SMT via overlap | 0.0 mm² copper / 0 signal tracks / 0 non-EP overlaps |
 
-- **Gerber (4-layer + Excellon drills, `100.000 × 100.000 mm`):** [`Gerber_PCB1_2026-12-26.zip`](hardware/output/pcb1-phase4.3-20261226/Gerber_PCB1_2026-12-26.zip)
-- **Checkout BOM (JLCPCB 1-sided Top SMT):** [`bom_jlc_smt_only.csv`](hardware/output/pcb1-phase4.3-20261226/bom_jlc_smt_only.csv) — **56 rows / 131 SMT Top refs** (`18` Basic + `38` Extended; `Q2/Q3=C15127`, `LED1-5=C2886570`, `C15=C1546`, `C17=C19666`, `U4=C49652916`, `C1/C2=C600583`, `U5=C22461202`, `D7=C461221`, `R29=C46007`, `R26=C25741`; 6 DNP: `BT1, J2, J5, J6, TP1, U1`). Full BOM: [`bom_jlc.csv`](hardware/output/pcb1-phase4.3-20261226/bom_jlc.csv), [`bom.csv`](hardware/output/pcb1-phase4.3-20261226/bom.csv)
-- **Pick & Place (CPL):** [`cpl.csv`](hardware/output/pcb1-phase4.3-20261226/cpl.csv) & [`cpl_jlc.csv`](hardware/output/pcb1-phase4.3-20261226/cpl_jlc.csv) — 137 refs (`T: 134`, `B: 3` hanya `BT1, J5, U1` DNP), `0` OOB
-- **Netlist & Manifest (SHA-256):** [`racebox_v3_native_netlist_phase4.3_20261226.asc`](hardware/output/pcb1-phase4.3-20261226/racebox_v3_native_netlist_phase4.3_20261226.asc), [`manifest.json`](hardware/output/pcb1-phase4.3-20261226/manifest.json)
+Resistance figures are **DC mesh estimates**, not physical measurements. Layout counts and geometric checks are from the cold-reopened export. See the [full review](hardware/output/pcb1-phase5.5-tuned-20261231/REVIEW.md) for methods and guardrails.
 
-## Authoritative docs & tools
+## Simulation and signal integrity
 
-- [`AGENTS.md`](AGENTS.md) — Agent router & hard operating rules
-- [`docs/PHASE43_HANDOFF.md`](docs/PHASE43_HANDOFF.md) — Archived Phase 4.3 release gate & measured verification
-- [`docs/JLCPCB_CHECKOUT_CHECKLIST.md`](docs/JLCPCB_CHECKOUT_CHECKLIST.md) — JLCPCB fabrication/PCBA parameters & 6 DNP hand-solder list
-- [`hardware/interface-contract-phase4.3.json`](hardware/interface-contract-phase4.3.json) — Archived contract
-- [`hardware/datasheets/`](hardware/datasheets/) — Component datasheets & typical circuits
+| Workstream | Status / evidence |
+|---|---|
+| Simulation #1 — circuit-level ngspice | [Published report](hardware/sim/SIM1_NGSPICE_REPORT.md), [models](hardware/sim/models/) and [netlists](hardware/sim/netlists/). Datasheet-calibrated models; physical qualification remains open. |
+| Simulation #2 — RF and USB openEMS | [Interim independent report](hardware/sim/SIM2_OPENEMS_REPORT.md), [reproduction handoff](hardware/sim/SIM2_DOT_HANDOFF.md) and [scripts/results](hardware/sim/dot_sim2/). Full-board mesh convergence and USB four-port verification remain open; do not treat interim results as release evidence. |
+| Manufacturing sensitivity | Preliminary 2D field and circuit-corner screening: RF/USB impedance is sensitive to etch and stackup variation. Controlled impedance, actual supplier tolerances and electrical acceptance remain important. No PCB change approved on these results. |
 
-## Roadmap
+Simulation results are estimates under stated material, component, port and mesh assumptions; they do not certify production hardware. The reports are the source of truth for the latest simulation status.
 
-- [x] Phase 1–4.3: Locked hardware architecture, 4-layer `100 × 100 mm` PCB1 (`ERC 0 error / 6 warning ATTRMATCHCODE`, `DRC 0/0`, zero non-EP SMT via-in-pad, 5× `U2` EP vias, Cold Reopen PASS, `make check` exit `0`)
-- [ ] JLCPCB checkout (`JLC04161H-3313`, POFV EP option, 1-sided Top SMT) & hardware bring-up
-- [ ] Firmware (`ESP32-S3`: UBX 25 Hz, `BQ25601 REG00`, `LSM6DSV32X` fusion, SD logging, LVGL UI)
-- [ ] Enclosure & mounting (`make check-enclosure`)
+## Current PCB package
+
+Folder: [Phase 5.5 tuned export](hardware/output/pcb1-phase5.5-tuned-20261231/)
+
+- [Gerber ZIP](hardware/output/pcb1-phase5.5-tuned-20261231/Gerber_PCB1.zip) — four-layer PCB and drills.
+- [Top SMT BOM](hardware/output/pcb1-phase5.5-tuned-20261231/bom_jlc_smt_only.csv) · [Full JLC BOM](hardware/output/pcb1-phase5.5-tuned-20261231/bom_jlc.csv) · [Manual BOM](hardware/phase55/manual-bom.csv).
+- [SMT CPL](hardware/output/pcb1-phase5.5-tuned-20261231/smt-cpl.csv) · [Full CPL](hardware/output/pcb1-phase5.5-tuned-20261231/cpl.csv).
+- [Schematic netlist](hardware/output/pcb1-phase5.5-tuned-20261231/schematic.asc) · [PCB netlist](hardware/output/pcb1-phase5.5-tuned-20261231/pcb.asc) · [SHA-256 manifest](hardware/output/pcb1-phase5.5-tuned-20261231/manifest.json).
+
+To run the deterministic gate with the PCB playbook tools installed:
+
+```sh
+make check EXPORT_DIR=hardware/output/pcb1-phase5.5-tuned-20261231
+```
+
+## Release gates and roadmap
+
+- [x] Phase 4.3: initial 100 × 100 mm hardware release gate (historical).
+- [x] Phase 5.0–5.4: revised mechanical/electrical baseline, review and owner-approved canvas.
+- [x] Phase 5.5: ECOs, surgical tuning, cold reopen and deterministic gate.
+- [ ] Complete independent RF/USB 3D convergence and investigate impedance tolerances.
+- [ ] Close owner visual review, F1 ERC/footprint and stencil review, U2/U6 POFV, and U8 (C919459) pilot allocation. Catalog availability is not equivalent to confirmed allocation.
+- [ ] Confirm manufacturing stackup/impedance requirements and all contract electrical, thermal, battery and fault acceptance tests. Owner approval required before fabrication/order or shipping.
+- [ ] Firmware: GNSS, charger control, IMU fusion, lap/drag computation, SD logging and UI.
+- [ ] Enclosure and mounting verification.
+
+## Documentation and history
+
+- [Phase 5.5 specification](docs/2026-12-31-phase55-spec.md) · [Status and tuning evidence](hardware/phase55/STATUS.md) · [Current interface contract](hardware/interface-contract.json)
+- [Phase 5.4 canvas review](docs/PHASE54_CANVAS_REVIEW.md) · [Phase 5.3 review](docs/PHASE53_REVIEW.md) · [Phase 5.0 handoff](docs/PHASE50_HANDOFF.md)
+- [Phase 4.3 handoff](docs/PHASE43_HANDOFF.md) · [Archived 100 × 100 mm exports](hardware/output/pcb1-phase4.3-20261226/) · [Archived checkout checklist](docs/JLCPCB_CHECKOUT_CHECKLIST.md)
+- [Component datasheets](hardware/datasheets/) · [Repository operating rules](AGENTS.md)
+
+Historical exports, coordinates, BOM counts and checkout instructions do not supersede the Phase 5.5 contract and tuned package.
