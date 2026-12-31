@@ -31,11 +31,17 @@ Mask implemented from exact GTS/GBS Gerber openings via Boolean coverage, then m
 
 | Run | Actual solver mesh cells | dt fs | Preflight | Time-domain solve |
 |---|---:|---:|---|---|
-| Fullboard RF medium, mask | 11,310,300 | 21.1827 | zero unused primitives, zero signal-GND touch | P1 running; no validated result yet |
+| Fullboard RF medium, mask | 11,310,300 | 21.1827 | zero unused primitives, zero signal-GND touch | P1 capped at 300,000 steps; −17.50 dB, nonconverged; P2 running |
 | Fullboard RF fine, same material/geometry | 16,983,792 | 20.4028 | setup-only, zero unused primitives, zero signal-GND touch | pending |
 | Fullboard USB medium mask | 6,223,425 | 23.5678 | setup-only, 0 unused; DP, DM and LCD_CS each one connected part / zero GND-touch cells | pending |
 
 An earlier 2.21163M-cell crop P1 stopped after persistent oscillatory energy decay before −40 dB; compact 1.49164M synthetic-stitch P1 reached single −40.88 dB after 112,096 steps (256.15 s), but **retired**: not the owner-requested geometry. Do not compare its RF S-values or use it as release evidence. Earlier coarse CPWG bare-air diagnostic used actual straight trace/crop, no synthetic stitching, converged both ports; it is a standalone line estimate, not the revised full-board RF chain.
+
+### Checkpoint 2027-01-01 01:30 WIB — medium RF P1 completed, failed convergence
+
+The revised full-board medium P1 hit its configured 300,000-step cap (6.35482 ns of simulated time) after 4,169.536 s (69.49 min, 813.781 MC/s average). It ended at −17.50 dB versus the −40 dB requirement, with persistent late oscillation and zero unused primitives. Peak recorded probe voltages were 6.297 mV / 4.699 mV. This is a **nonconverged diagnostic**, not a valid two-port result, and is excluded from the comparison and Touchstone release. The raw port files, waves, solver statistics and explicit `nonconverged.json` are saved in `dot_sim2/runs/fullboard_rf_medium_mask_er3.8/p1/`; complete log in `dot_sim2/evidence/fullboard_rf_medium_mask_er3.8-p1.log`. P2 started 2026-12-31 18:27:58 UTC on the same model. No board edits. The validator's runtime pattern now also accepts the solver's scientific-notation cell count; this does not change the required −40 dB threshold or validate P1.
+
+The limited physical time window and prolonged global energy oscillation are the present bottleneck, not a claim that the nominal circuit is defective. A longer observation window and investigation of the persistent energy are needed before accepting the full-board model. The independent 2D and circuit screening remain estimates.
 
 ## Three-way impedance comparison (simulation/estimate, not bench measurement)
 

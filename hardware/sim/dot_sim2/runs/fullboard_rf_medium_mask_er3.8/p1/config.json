@@ -2310,5 +2310,6 @@
   ],
   "pml": "PML_12; >=10mm air before PML",
   "excited_port": 1,
-  "approximations": "Board-wide ground and selected RF/USB plus floating LCD_CS metal only (CHIP_EN omitted and never grounded); other nets omitted. Contract R8 outline, NPTH omitted. PEC copper; via solid PEC equivalent with assumed 25um plating and grid quantization; dielectric frequency-fixed loss conductivity; conformal step mask with exact Gerber aperture footprint rasterized, actual thickness discretized. Ideal lumped RLC from handoff; no package S-param/connector model; USB signals cropped per handoff. No artificial vias."
+  "approximations": "Board-wide ground and selected RF/USB plus floating LCD_CS metal only (CHIP_EN omitted and never grounded); other nets omitted. Contract R8 outline, NPTH omitted. PEC copper; via solid PEC equivalent with assumed 25um plating and grid quantization; dielectric frequency-fixed loss conductivity; conformal step mask with exact Gerber aperture footprint rasterized, actual thickness discretized. Ideal lumped RLC from handoff; no package S-param/connector model; USB signals cropped per handoff. No artificial vias.",
+  "runtime_s": 4179.183363506
 }

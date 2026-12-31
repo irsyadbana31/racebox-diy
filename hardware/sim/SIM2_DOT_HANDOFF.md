@@ -30,7 +30,8 @@
 | Cropped CPWG bare P2 | 276,900 | 36.2736 | 45,580 | −46.41 | 328.958 s | converged, standalone diagnostic |
 | Compact synthetic stitch RF P1 | 1,491,639 | 42.5447 | 112,096 | −40.88 (single threshold crossing after oscillatory plateau) | 256.154 s | superseded: owner rejected artificial ground approximation |
 | Fullboard RF first attempt | 10.50M (339×413×75) | 21.14 | setup/start | invalid unused primitive warnings | stopped | rejected |
-| Fullboard RF corrected medium mask | 11,310,300 (354×426×75) | 21.1827 | P1 running | pending | pending | preflight zero unused/touch, CPU AVX2 |
+| Fullboard RF corrected medium mask P1 | 11,310,300 (354×426×75) | 21.182741 | 300,000 | −17.50 | 4169.536 s | nonconverged at cap, zero unused, AVX2; 813.781 MC/s |
+| Fullboard RF corrected medium mask P2 | 11,310,300 (354×426×75) | 21.1827 | running | pending | pending | same improved model, started 18:27:58 UTC |
 | Fullboard RF fine mask | 16,983,792 (406×504×83) | 20.4028 | 0 | — | 83.17 s setup | setup pass zero unused/touch; solve pending |
 | Fullboard USB medium mask | 6,223,425 (491×169×75) | 23.5678 | 0 | — | 29.20 s setup | setup pass zero unused; DP/DM/LCD_CS each one connected part, zero GND touch |
 
@@ -81,3 +82,7 @@ Separate original crop diagnostic rerun (not approved full-board): `OPENEMS_ENGI
 - `gerber_measurements.json`, `ground_network_check.json`, `port_lumped_geometry_check.json`, `gerber_geometry/fullground_vias.json`; generated WKB and original Gerber extraction can be rebuilt, raw duplicates not needed in Git.
 - `field2d_new.json`, `field2d_air_2p5um.json`, `manufacturing_corners.json`, `manufacturing_refined_extrema.json`, `manufacturing_extrema_2p5um.json`, `mask_registration.json`, `usb_candidate_sensitivity.json`, `rf_sensitivity.json` independent estimates. `results/` contains only validated complete matrix Touchstone and plots; invalid/incomplete runs deliberately excluded from release results.
 - `evidence/` raw toolchain and solver logs, source refs, Python version lock; `runs/*/p*/config.json`, `geometry.xml`, `validated.json`, `waves.npz` where valid, raw probe files as needed. `et`, `ht`, temporary Gerber copies, compiled libraries, Python caches, and GitHub auth are not source artifacts. Never stage secrets or board files.
+
+### 2027-01-01 01:30 WIB save-state
+
+Medium RF P1 reached the cap without meeting global decay. Preserve its explicit `nonconverged.json`, raw probes, `waves.npz`, `openEMS_stats.txt`, `openEMS_run_stats.txt` and final solver log for diagnostic review, **not** use in validated S-parameters. No `validated.json` was written. P2 is active. Validator now parses scientific-notation cell counts reported on larger meshes; pass criteria remain unchanged.
