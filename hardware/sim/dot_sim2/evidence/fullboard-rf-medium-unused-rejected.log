@@ -1,0 +1,133 @@
+CONFIG fullboard_rf_medium_mask_er3.8 10500525 {'top': {'gnd': {'cells': 75119, '4_connected_parts': 24, 'gnd_touch_cells': 0, 'boxes': 962}, 'ant': {'cells': 1440, '4_connected_parts': 1, 'gnd_touch_cells': 0, 'boxes': 24}, 'ac': {'cells': 607, '4_connected_parts': 1, 'gnd_touch_cells': 0, 'boxes': 12}, 'in': {'cells': 1339, '4_connected_parts': 1, 'gnd_touch_cells': 0, 'boxes': 85}, 'bias': {'cells': 564, '4_connected_parts': 1, 'gnd_touch_cells': 0, 'boxes': 12}}, 'g1': {'gnd': {'cells': 96206, '4_connected_parts': 1, 'gnd_touch_cells': 0, 'boxes': 401}}, 'g2': {'gnd': {'cells': 87160, '4_connected_parts': 8, 'gnd_touch_cells': 0, 'boxes': 925}}, 'bottom': {'gnd': {'cells': 91354, '4_connected_parts': 9, 'gnd_touch_cells': 0, 'boxes': 592}}}
+openEMS - dump simulation statistics to 'openEMS_run_stats.txt' and 'openEMS_stats.txt'
+openEMS - enabled the CPU engine (experimental)
+openEMS - fixed number of threads: 8
+openEMS - verbose level 2
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 016ae13
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: 4cddef4
+		hdf5   -- Version: 1.14.5
+		          compiled against: HDF5 library version: 1.14.5
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_83
+		zlib   -- Version: 1.3.1
+		          compiled against: 1.3.1
+
+Create FDTD operator (CPU, cell runs + multi-threading, experimental)
+Memory: 8.9 GiB available, the engine needs at least 0.2 GiB
+Building the operator on 8 threads.
+Operator: 20497 distinct materials for 10500525 nodes (63007 in the tables of the build threads)
+Operator::CalcTimestep_Var3: Smallest timestep (2.11444e-14s) found at position: 2 : 22;22;25
+Operator: 20685 entries in the material table with the extensions, 2752 KiB
+------- Stat: FDTD Operator -------
+Dimensions		: 339x413x75 = 1.05005e+07 Cells (10.5005 MCells)
+Size of Operator	: 504025200 Byte (480.676 MiB) 
+Size of Field-Data	: 252012600 Byte (240.338 MiB) 
+-----------------------------------
+Background materials (epsR/mueR/kappa/sigma): 1/1/0/0
+-----------------------------------
+Number of PEC edges	: 2382019
+in x direction		: 903031
+in y direction		: 913678
+in z direction		: 565310
+-----------------------------------
+Timestep (s)		: 2.11444e-14
+Timestep method name	: Rennings_2
+Nyquist criteria (TS)	: 7275
+Nyquist criteria (s)	: 1.53825e-10
+-----------------------------------
+Coefficients		: computed from the circuit values; stored for 4565106 nodes in boxes (UPML), 0 in a map
+-----------------------------------
+--- Excitation Extension ---
+Voltage excitations	: 225	 (0, 0, 225)
+Current excitations	: 0	 (0, 0, 0)
+Excitation Length (TS)	: 90325
+Excitation Length (s)	: 1.90986e-09
+--- Uniaxial PML Extension ---
+ PML range		: [0,0,0] to [12,412,74]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [326,0,0] to [338,412,74]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [13,0,0] to [325,12,74]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [13,400,0] to [325,412,74]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [13,13,0] to [325,399,12]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [13,13,62] to [325,399,74]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Series/Parallel Lumped RLC load ---
+Active cells		: 56
+-----------------------------------
+Creation time for operator: 6.86765 s
+FDTD simulation size: 339x413x75 --> 1.05005e+07 FDTD cells 
+FDTD timestep is: 2.11444e-14 s; Nyquist rate: 7275 timesteps @3.25044e+09 Hz
+openEMS::SetupFDTD: Warning, the timestep seems to be very small --> long simulation. Check your mesh!?
+Excitation signal length is: 90325 timesteps (1.90986e-09s)
+Max. number of timesteps: 300000 ( --> 3.32134 * Excitation signal length)
+Create FDTD engine (CPU, cell runs + multi-threading, experimental)
+CellModel: mean run length along x, y, z: 10.7755, 14.2816, 2.29532 (on 32 of 339 planes normal to x, 32 of 413 normal to y); the fewest runs along y
+Engine_CPU: fast axis y, layout NIKJ
+CellModel: 2236330 runs (51.1855 MiB), 12826 coefficient sets, mean length 27.9102; cells zero 3.8155 %, lossless 40.3868 %, lossy 9.68298 %, upml 42.9437 %, dispersive 0 %, inert (skipped) 3.17106 %
+CellModel: counts: runs 2236330, sets 12826, zero 2381496, lossless 25207986, lossy 6043768, upml 26803893, dispersive 0, inert 1979264
+---  Engine::SortExtensionByPriority() ---
+ #0: Uniaxial PML Extension (1000000)
+ #1: Uniaxial PML Extension (1000000)
+ #2: Uniaxial PML Extension (1000000)
+ #3: Uniaxial PML Extension (1000000)
+ #4: Uniaxial PML Extension (1000000)
+ #5: Uniaxial PML Extension (1000000)
+ #6: Series/Parallel Lumped RLC load (0)
+ #7: Excitation Extension (-1000)
+Engine_CPU: kernels for avx2
+Setting up processing...
+openEMS::SetupProcessing: probe 'port_ut_1': time-domain sampling every 1818 timestep(s) (Nyquist/4)
+openEMS::SetupProcessing: probe 'port_it_1': time-domain sampling every 1818 timestep(s) (Nyquist/4)
+openEMS::SetupProcessing: probe 'port_ut_2': time-domain sampling every 1818 timestep(s) (Nyquist/4)
+openEMS::SetupProcessing: probe 'port_it_2': time-domain sampling every 1818 timestep(s) (Nyquist/4)
+Warning: Unused primitive: Box (ID: 88) of 'top_gnd'!
+Warning: Unused primitive: Box (ID: 89) of 'top_gnd'!
+Warning: Unused primitive: Box (ID: 103) of 'top_gnd'!
+Warning: Unused primitive: Box (ID: 145) of 'top_gnd'!
+Warning: Unused primitive: Box (ID: 185) of 'top_gnd'!
+Warning: Unused primitive: Box (ID: 203) of 'top_gnd'!
+Warning: Unused primitive: Box (ID: 205) of 'top_gnd'!
+Warning: Unused primitive: Box (ID: 216) of 'top_gnd'!
+Warning: Unused primitive: Box (ID: 219) of 'top_gnd'!
+Warning: Unused primitive: Box (ID: 220) of 'top_gnd'!
+Warning: Unused primitive: Box (ID: 245) of 'top_gnd'!
+Warning: Unused primitive: Box (ID: 247) of 'top_gnd'!
+Warning: Unused primitive: Box (ID: 259) of 'top_gnd'!
+Warning: Unused primitive: Box (ID: 566) of 'top_gnd'!
+Warning: Unused primitive: Box (ID: 1588) of 'g2_gnd'!
+Warning: Unused primitive: Box (ID: 1683) of 'g2_gnd'!
+Warning: Unused primitive: Box (ID: 1699) of 'g2_gnd'!
+Warning: Unused primitive: Box (ID: 1708) of 'g2_gnd'!
+Warning: Unused primitive: Box (ID: 1726) of 'g2_gnd'!
+Warning: Unused primitive: Box (ID: 1779) of 'g2_gnd'!
+Warning: Unused primitive: Box (ID: 2296) of 'g2_gnd'!
+Warning: Unused primitive: Box (ID: 2511) of 'bottom_gnd'!
+Warning: Unused primitive: Box (ID: 2527) of 'bottom_gnd'!
+Warning: Unused primitive: Box (ID: 2593) of 'bottom_gnd'!
+Warning: Unused primitive: Box (ID: 2603) of 'bottom_gnd'!
+Warning: Unused primitive: Box (ID: 2640) of 'bottom_gnd'!
+Warning: Box (ID: 15) of 'core' and Box (ID: 41) of 'g2_foil_space' have the same priority 1 and share the point (1, 3.36, 0.1519). Give them different priorities. There may be more such pairs.
+Setup time: 8.81916 s
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+Evaluating the end criteria every 7275 timestep(s) during the first 60 s, with the progress report after that
+Multithreaded engine using 8 threads. Utilization: (43;43;43;42;42;42;42;42)
+Engine_CPU: cache 32 MiB, L3 (sysconf), 1 of 1 such caches for 8 threads; the model 393.772 MiB
+Engine_CPU: temporal blocking, up to 7 timesteps per block, tiles of 15 lines along x and z, 22x5 tiles
+Engine_CPU: to try (timesteps:lines) tile 9:19, tile 8:17, tile 7:15, tile 6:13, tile 5:11, wavefront 8:17w, and the flat sweep, 0.5 s each
+Engine: trials started
+Engine: trials done at timestep 299
+Multithreaded engine: tried tile 9:19 821.2 MC/s tile 8:17 851.2 MC/s tile 7:15 786.7 MC/s tile 6:13 751.0 MC/s wavefront 8:17w 834.7 MC/s, flat 461.9 MC/s; running tile 8:17

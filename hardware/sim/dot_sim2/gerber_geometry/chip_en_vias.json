@@ -1,0 +1,50 @@
+[
+  {
+    "x_mm": 47.31,
+    "y_mm": 57.72,
+    "drill_mm": 0.2032,
+    "source": "Drill_PTH_Through_Via.DRL",
+    "layers": [
+      "bottom",
+      "g1",
+      "g2",
+      "top"
+    ]
+  },
+  {
+    "x_mm": 49.06201,
+    "y_mm": 58.06801,
+    "drill_mm": 0.2286,
+    "source": "Drill_PTH_Through_Via.DRL",
+    "layers": [
+      "bottom",
+      "g1",
+      "g2",
+      "top"
+    ]
+  },
+  {
+    "x_mm": 52.86311,
+    "y_mm": 57.82473,
+    "drill_mm": 0.3048,
+    "source": "Drill_PTH_Through_Via.DRL",
+    "layers": [
+      "bottom",
+      "g1",
+      "g2",
+      "top"
+    ]
+  },
+  {
+    "x_mm": 115.69366,
+    "y_mm": 49.07166,
+    "drill_mm": 0.3048,
+    "source": "Drill_PTH_Through_Via.DRL",
+    "layers": [
+      "bottom",
+      "g1",
+      "g2",
+      "top"
+    ]
+  }
+]

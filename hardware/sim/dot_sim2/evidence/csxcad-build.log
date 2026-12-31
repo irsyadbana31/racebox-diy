@@ -1,0 +1,163 @@
+[1/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSFunctionParser.cpp.o
+[2/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPrimitives.cpp.o
+[3/44] Building CXX object src/CMakeFiles/CSXCAD.dir/ParameterObjects.cpp.o
+[4/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSRectGrid.cpp.o
+[5/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSObject.cpp.o
+[6/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSProperties.cpp.o
+[7/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSUseful.cpp.o
+[8/44] Building CXX object src/CMakeFiles/CSXCAD.dir/ParameterCoord.cpp.o
+[9/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPrimPoint.cpp.o
+[10/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPrimBox.cpp.o
+[11/44] Building CXX object src/CMakeFiles/CSXCAD.dir/ContinuousStructure.cpp.o
+[12/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPrimSphere.cpp.o
+[13/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSTransform.cpp.o
+[14/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPrimSphericalShell.cpp.o
+[15/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPrimMultiBox.cpp.o
+[16/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPrimCylinder.cpp.o
+[17/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPrimCylindricalShell.cpp.o
+[18/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPrimLinPoly.cpp.o
+[19/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPrimPolygon.cpp.o
+[20/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPrimRotPoly.cpp.o
+[21/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPrimCurve.cpp.o
+[22/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPrimWire.cpp.o
+[23/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPropUnknown.cpp.o
+[24/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPrimPolyhedron.cpp.o
+[25/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPrimUserDefined.cpp.o
+[26/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPropDispersiveMaterial.cpp.o
+[27/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSTriangles.cpp.o
+[28/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPropMaterial.cpp.o
+[29/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPropDebyeMaterial.cpp.o
+[30/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPrimPolyhedronReader.cpp.o
+[31/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPropLorentzMaterial.cpp.o
+[32/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPropLumpedElement.cpp.o
+[33/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPropAbsorbingBC.cpp.o
+[34/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPropMetal.cpp.o
+[35/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPropDiscMaterial.cpp.o
+[36/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPropConductingSheet.cpp.o
+[37/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSBackgroundMaterial.cpp.o
+[38/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPropResBox.cpp.o
+[39/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPropDumpBox.cpp.o
+[40/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPropProbeBox.cpp.o
+[41/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSPropExcitation.cpp.o
+[42/44] Building CXX object src/CMakeFiles/CSXCAD.dir/CSModeData.cpp.o
+[43/44] Linking CXX shared library src/libCSXCAD.so.0.8.0
+[44/44] Creating library symlink src/libCSXCAD.so.0.8 src/libCSXCAD.so
+-- Install configuration: "Release"
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/CSXGeomPlot.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/export_empire.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/ImportPLY.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddRotPoly.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/SetMaterialProperty.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddDump.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddPropAttribute.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddWire.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/export_excellon.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddCurve.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AutoSmoothMeshLines.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/isOctave.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/Convert_VF_DiscMaterial.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddSphericalShell.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddLumpedElement.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddPolygon.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddMetal.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/SetBackgroundMaterial.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/CalcDrudeMaterial.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/DefineRectGrid.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AnalyseMesh.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/SmoothMeshLines2.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/CalcLorentzMaterial.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddMaterial.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/SmoothMeshLines.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/CheckMesh.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddPlaneWaveExcite.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddCylinder.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/DirChar2Int.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddLorentzMaterial.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/InitCSX.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddPolyhedron.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/RecursiveSmoothMesh.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/ImportSTL.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddCylindricalShell.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/SetExcitationWeightFile.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddExcitation.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/CreateDiscMaterial.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/DetectEdges.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/CalcDebyeMaterial.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/struct_2_xml.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/private
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/private/GetPropertyPosition.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/private/octave_struct2xml_2.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/private/AddProperty.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/private/FindProperty.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/private/struct_2_xmlNode.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/private/vector2str.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/private/SmoothRange.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/private/GetPropertyType.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/private/AddPrimitiveArgs.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/private/CheckSymmtricLines.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/private/SetPropertyArgs.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/private/Add2Property.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddBox.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddLinPoly.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddDjordjevicSarkarMaterial.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/CalcDjordjevicSarkarApprox.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/SmoothMesh.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/WriteCSX.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/export_gerber.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/SetMaterialWeight.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddDiscMaterial.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddConductingSheet.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/SetExcitationWeight.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddProbe.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddPoint.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddSphere.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/export_povray.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/AddDebyeMaterial.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/share/CSXCAD/matlab/searchBinary.m
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/lib/libCSXCAD.so.0.8.0
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/lib/libCSXCAD.so.0.8
+-- Set non-toolchain portion of runtime path of "/workspace/scratch/61412d7b33e4/sim2-dev/prefix/lib/libCSXCAD.so.0.8.0" to "/workspace/scratch/61412d7b33e4/sim2-dev/prefix/lib:/workspace/scratch/61412d7b33e4/sim2-dev/debroot/usr/lib/x86_64-linux-gnu"
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/lib/libCSXCAD.so
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/ContinuousStructure.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPrimitives.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSProperties.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSRectGrid.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSXCAD_Global.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSObject.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/ParameterObjects.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSFunctionParser.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSUseful.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/ParameterCoord.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSTransform.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSBackgroundMaterial.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPrimPoint.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPrimBox.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPrimMultiBox.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPrimSphere.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPrimSphericalShell.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPrimCylinder.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPrimCylindricalShell.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPrimPolygon.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPrimLinPoly.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPrimRotPoly.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPrimPolyhedron.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPrimPolyhedronReader.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPrimCurve.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPrimWire.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPrimUserDefined.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPropUnknown.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPropMaterial.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPropDispersiveMaterial.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPropLorentzMaterial.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPropDebyeMaterial.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPropDiscMaterial.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPropLumpedElement.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPropAbsorbingBC.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPropMetal.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPropConductingSheet.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPropExcitation.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPropProbeBox.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPropDumpBox.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSPropResBox.h
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD/CSModeData.h

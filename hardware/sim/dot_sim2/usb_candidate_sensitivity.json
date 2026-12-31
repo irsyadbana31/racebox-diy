@@ -1,0 +1,170 @@
+[
+  {
+    "drawn_width_mm": 0.178,
+    "drawn_gap_mm": 0.20200999999999864,
+    "assumed_width_tolerance_pct": 20.0,
+    "corner": "nominal",
+    "zdiff_ohm": 82.58504485887555
+  },
+  {
+    "drawn_width_mm": 0.178,
+    "drawn_gap_mm": 0.20200999999999864,
+    "assumed_width_tolerance_pct": 20.0,
+    "corner": "low_Z",
+    "zdiff_ohm": 67.92734493267662
+  },
+  {
+    "drawn_width_mm": 0.178,
+    "drawn_gap_mm": 0.20200999999999864,
+    "assumed_width_tolerance_pct": 20.0,
+    "corner": "high_Z",
+    "zdiff_ohm": 105.49216105686384
+  },
+  {
+    "drawn_width_mm": 0.178,
+    "drawn_gap_mm": 0.20200999999999864,
+    "assumed_width_tolerance_pct": 10.0,
+    "corner": "nominal",
+    "zdiff_ohm": 82.58504485887555
+  },
+  {
+    "drawn_width_mm": 0.178,
+    "drawn_gap_mm": 0.20200999999999864,
+    "assumed_width_tolerance_pct": 10.0,
+    "corner": "low_Z",
+    "zdiff_ohm": 70.25966237833194
+  },
+  {
+    "drawn_width_mm": 0.178,
+    "drawn_gap_mm": 0.20200999999999864,
+    "assumed_width_tolerance_pct": 10.0,
+    "corner": "high_Z",
+    "zdiff_ohm": 98.12947833240897
+  },
+  {
+    "drawn_width_mm": 0.17,
+    "drawn_gap_mm": 0.21000999999999861,
+    "assumed_width_tolerance_pct": 20.0,
+    "corner": "nominal",
+    "zdiff_ohm": 85.44469445766673
+  },
+  {
+    "drawn_width_mm": 0.17,
+    "drawn_gap_mm": 0.21000999999999861,
+    "assumed_width_tolerance_pct": 20.0,
+    "corner": "low_Z",
+    "zdiff_ohm": 70.21663289040258
+  },
+  {
+    "drawn_width_mm": 0.17,
+    "drawn_gap_mm": 0.21000999999999861,
+    "assumed_width_tolerance_pct": 20.0,
+    "corner": "high_Z",
+    "zdiff_ohm": 105.47609588515851
+  },
+  {
+    "drawn_width_mm": 0.17,
+    "drawn_gap_mm": 0.21000999999999861,
+    "assumed_width_tolerance_pct": 10.0,
+    "corner": "nominal",
+    "zdiff_ohm": 85.44469445766673
+  },
+  {
+    "drawn_width_mm": 0.17,
+    "drawn_gap_mm": 0.21000999999999861,
+    "assumed_width_tolerance_pct": 10.0,
+    "corner": "low_Z",
+    "zdiff_ohm": 72.66872306843854
+  },
+  {
+    "drawn_width_mm": 0.17,
+    "drawn_gap_mm": 0.21000999999999861,
+    "assumed_width_tolerance_pct": 10.0,
+    "corner": "high_Z",
+    "zdiff_ohm": 101.66411246854267
+  },
+  {
+    "drawn_width_mm": 0.16,
+    "drawn_gap_mm": 0.22000999999999862,
+    "assumed_width_tolerance_pct": 20.0,
+    "corner": "nominal",
+    "zdiff_ohm": 88.45774988544098
+  },
+  {
+    "drawn_width_mm": 0.16,
+    "drawn_gap_mm": 0.22000999999999862,
+    "assumed_width_tolerance_pct": 20.0,
+    "corner": "low_Z",
+    "zdiff_ohm": 72.60293315968015
+  },
+  {
+    "drawn_width_mm": 0.16,
+    "drawn_gap_mm": 0.22000999999999862,
+    "assumed_width_tolerance_pct": 20.0,
+    "corner": "high_Z",
+    "zdiff_ohm": 109.48846617559356
+  },
+  {
+    "drawn_width_mm": 0.16,
+    "drawn_gap_mm": 0.22000999999999862,
+    "assumed_width_tolerance_pct": 10.0,
+    "corner": "nominal",
+    "zdiff_ohm": 88.45774988544098
+  },
+  {
+    "drawn_width_mm": 0.16,
+    "drawn_gap_mm": 0.22000999999999862,
+    "assumed_width_tolerance_pct": 10.0,
+    "corner": "low_Z",
+    "zdiff_ohm": 75.17050782972672
+  },
+  {
+    "drawn_width_mm": 0.16,
+    "drawn_gap_mm": 0.22000999999999862,
+    "assumed_width_tolerance_pct": 10.0,
+    "corner": "high_Z",
+    "zdiff_ohm": 105.42057892412441
+  },
+  {
+    "drawn_width_mm": 0.155,
+    "drawn_gap_mm": 0.22500999999999863,
+    "assumed_width_tolerance_pct": 20.0,
+    "corner": "nominal",
+    "zdiff_ohm": 90.2596903382115
+  },
+  {
+    "drawn_width_mm": 0.155,
+    "drawn_gap_mm": 0.22500999999999863,
+    "assumed_width_tolerance_pct": 20.0,
+    "corner": "low_Z",
+    "zdiff_ohm": 72.60293315968015
+  },
+  {
+    "drawn_width_mm": 0.155,
+    "drawn_gap_mm": 0.22500999999999863,
+    "assumed_width_tolerance_pct": 20.0,
+    "corner": "high_Z",
+    "zdiff_ohm": 113.79015507191349
+  },
+  {
+    "drawn_width_mm": 0.155,
+    "drawn_gap_mm": 0.22500999999999863,
+    "assumed_width_tolerance_pct": 10.0,
+    "corner": "nominal",
+    "zdiff_ohm": 90.2596903382115
+  },
+  {
+    "drawn_width_mm": 0.155,
+    "drawn_gap_mm": 0.22500999999999863,
+    "assumed_width_tolerance_pct": 10.0,
+    "corner": "low_Z",
+    "zdiff_ohm": 77.79985154631945
+  },
+  {
+    "drawn_width_mm": 0.155,
+    "drawn_gap_mm": 0.22500999999999863,
+    "assumed_width_tolerance_pct": 10.0,
+    "corner": "high_Z",
+    "zdiff_ohm": 105.39928055652207
+  }
+]

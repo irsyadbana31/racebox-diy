@@ -1,0 +1,102 @@
+CONFIG fullboard_usb_medium_mask_er3.8 6223425 {'top': {'gnd': {'cells': 24853, '4_connected_parts': 19, 'gnd_touch_cells': 0, 'boxes': 798}, 'lcd_cs': {'cells': 479, '4_connected_parts': 1, 'gnd_touch_cells': 0, 'boxes': 28}}, 'g1': {'gnd': {'cells': 47201, '4_connected_parts': 1, 'gnd_touch_cells': 0, 'boxes': 628}, 'lcd_cs': {'cells': 321, '4_connected_parts': 1, 'gnd_touch_cells': 0, 'boxes': 26}}, 'g2': {'gnd': {'cells': 37343, '4_connected_parts': 12, 'gnd_touch_cells': 0, 'boxes': 720}, 'lcd_cs': {'cells': 321, '4_connected_parts': 1, 'gnd_touch_cells': 0, 'boxes': 26}}, 'bottom': {'gnd': {'cells': 26325, '4_connected_parts': 7, 'gnd_touch_cells': 0, 'boxes': 610}, 'usb_dp': {'cells': 1550, '4_connected_parts': 1, 'gnd_touch_cells': 0, 'boxes': 8}, 'usb_dm': {'cells': 1468, '4_connected_parts': 1, 'gnd_touch_cells': 0, 'boxes': 1}, 'lcd_cs': {'cells': 829, '4_connected_parts': 1, 'gnd_touch_cells': 0, 'boxes': 39}}}
+openEMS - dump simulation statistics to 'openEMS_run_stats.txt' and 'openEMS_stats.txt'
+openEMS - enabled the CPU engine (experimental)
+openEMS - fixed number of threads: 1
+openEMS - verbose level 2
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 016ae13
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: 4cddef4
+		hdf5   -- Version: 1.14.5
+		          compiled against: HDF5 library version: 1.14.5
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_83
+		zlib   -- Version: 1.3.1
+		          compiled against: 1.3.1
+
+Create FDTD operator (CPU, cell runs + multi-threading, experimental)
+Memory: 8.3 GiB available, the engine needs at least 0.1 GiB
+Building the operator on 1 threads.
+Operator: 14618 distinct materials for 6223425 nodes (14617 in the tables of the build threads)
+Operator::CalcTimestep_Var3: Smallest timestep (2.35678e-14s) found at position: 2 : 426;132;49
+Operator: 14628 entries in the material table with the extensions, 1792 KiB
+------- Stat: FDTD Operator -------
+Dimensions		: 491x169x75 = 6.22342e+06 Cells (6.22342 MCells)
+Size of Operator	: 298724400 Byte (284.886 MiB) 
+Size of Field-Data	: 149362200 Byte (142.443 MiB) 
+-----------------------------------
+Background materials (epsR/mueR/kappa/sigma): 1/1/0/0
+-----------------------------------
+Number of PEC edges	: 966203
+in x direction		: 375451
+in y direction		: 355724
+in z direction		: 235028
+-----------------------------------
+Timestep (s)		: 2.35678e-14
+Timestep method name	: Rennings_2
+Nyquist criteria (TS)	: 6527
+Nyquist criteria (s)	: 1.53827e-10
+-----------------------------------
+Coefficients		: computed from the circuit values; stored for 2965170 nodes in boxes (UPML), 0 in a map
+-----------------------------------
+--- Excitation Extension ---
+Voltage excitations	: 32	 (0, 0, 32)
+Current excitations	: 0	 (0, 0, 0)
+Excitation Length (TS)	: 81037
+Excitation Length (s)	: 1.90987e-09
+--- Uniaxial PML Extension ---
+ PML range		: [0,0,0] to [12,168,74]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [478,0,0] to [490,168,74]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [13,0,0] to [477,12,74]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [13,156,0] to [477,168,74]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [13,13,0] to [477,155,12]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [13,13,62] to [477,155,74]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Series/Parallel Lumped RLC load ---
+Active cells		: 0
+-----------------------------------
+Creation time for operator: 25.9291 s
+FDTD simulation size: 491x169x75 --> 6.22342e+06 FDTD cells 
+FDTD timestep is: 2.35678e-14 s; Nyquist rate: 6527 timesteps @3.2504e+09 Hz
+openEMS::SetupFDTD: Warning, the timestep seems to be very small --> long simulation. Check your mesh!?
+Excitation signal length is: 81037 timesteps (1.90987e-09s)
+Max. number of timesteps: 300000 ( --> 3.70201 * Excitation signal length)
+Create FDTD engine (CPU, cell runs + multi-threading, experimental)
+CellModel: mean run length along x, y, z: 18.4211, 6.13961, 2.57563 (on 32 of 491 planes normal to x, 32 of 169 normal to y); the fewest runs along x
+Engine_CPU: fast axis x, layout NJKI
+CellModel: 1092873 runs (25.0139 MiB), 12642 coefficient sets, mean length 33.8057; cells zero 2.61485 %, lossless 39.4787 %, lossy 8.71174 %, upml 47.0852 %, dispersive 0 %, inert (skipped) 2.10954 %
+CellModel: counts: runs 1092873, sets 12642, zero 966063, lossless 14585513, lossy 3218578, upml 17395785, dispersive 0, inert 779376
+---  Engine::SortExtensionByPriority() ---
+ #0: Uniaxial PML Extension (1000000)
+ #1: Uniaxial PML Extension (1000000)
+ #2: Uniaxial PML Extension (1000000)
+ #3: Uniaxial PML Extension (1000000)
+ #4: Uniaxial PML Extension (1000000)
+ #5: Uniaxial PML Extension (1000000)
+ #6: Series/Parallel Lumped RLC load (0)
+ #7: Excitation Extension (-1000)
+Engine_CPU: kernels for avx2
+Setting up processing...
+openEMS::SetupProcessing: probe 'port_ut_1': time-domain sampling every 1631 timestep(s) (Nyquist/4)
+openEMS::SetupProcessing: probe 'port_it_1': time-domain sampling every 1631 timestep(s) (Nyquist/4)
+openEMS::SetupProcessing: probe 'port_ut_2': time-domain sampling every 1631 timestep(s) (Nyquist/4)
+openEMS::SetupProcessing: probe 'port_it_2': time-domain sampling every 1631 timestep(s) (Nyquist/4)
+openEMS::SetupProcessing: probe 'port_ut_3': time-domain sampling every 1631 timestep(s) (Nyquist/4)
+openEMS::SetupProcessing: probe 'port_it_3': time-domain sampling every 1631 timestep(s) (Nyquist/4)
+openEMS::SetupProcessing: probe 'port_ut_4': time-domain sampling every 1631 timestep(s) (Nyquist/4)
+openEMS::SetupProcessing: probe 'port_it_4': time-domain sampling every 1631 timestep(s) (Nyquist/4)
+Warning: Box (ID: 10) of 'core' and Box (ID: 24) of 'g2_foil_space' have the same priority 1 and share the point (0.583333, 4.90909, 0.1519). Give them different priorities. There may be more such pairs.
+Setup time: 29.1972 s

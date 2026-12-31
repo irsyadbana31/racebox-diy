@@ -1,0 +1,86 @@
+{
+  "all_plated_drill_entries": 788,
+  "ground_holes_deduplicated": 125,
+  "ground_stitching_vias": 123,
+  "conflicting_ground_roots_excluded": {},
+  "roots_ground": 1,
+  "checks": {
+    "questioned_RF_via": {
+      "coordinate_mm": [
+        115.694,
+        49.072
+      ],
+      "root_names": [
+        "CHIP_EN"
+      ],
+      "is_gnd": false,
+      "nodes": [
+        [
+          "top",
+          281
+        ],
+        [
+          "g1",
+          281
+        ],
+        [
+          "g2",
+          163
+        ],
+        [
+          "bottom",
+          139
+        ]
+      ]
+    },
+    "LCD_CS": {
+      "coordinate_mm": [
+        25.0,
+        41.8
+      ],
+      "root_names": [
+        "LCD_CS"
+      ],
+      "is_gnd": false,
+      "nodes": [
+        [
+          "bottom",
+          34
+        ]
+      ]
+    },
+    "USB_DM": {
+      "coordinate_mm": [
+        25,
+        40.34
+      ],
+      "root_names": [
+        "USB_DM"
+      ],
+      "is_gnd": false,
+      "nodes": [
+        [
+          "bottom",
+          11
+        ]
+      ]
+    },
+    "USB_DP": {
+      "coordinate_mm": [
+        25,
+        40.72
+      ],
+      "root_names": [
+        "USB_DP"
+      ],
+      "is_gnd": false,
+      "nodes": [
+        [
+          "bottom",
+          10
+        ]
+      ]
+    }
+  },
+  "method": "Gerber copper connected components joined at plated drill centers; named GND FPT pads seed roots; duplicate PTH/Via file entries deduplicated; named conflicting roots excluded."
+}

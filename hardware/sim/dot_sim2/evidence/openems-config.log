@@ -1,0 +1,60 @@
+-- The CXX compiler identification is GNU 14.2.0
+-- The C compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Found Git: /usr/local/bin/git (found version "2.56.1")
+-- Found Git repository, openEMS version tag: 016ae13
+-- fparser: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/lib/libfparser.so
+-- CSXCAD_LIBRARIES: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/lib/libCSXCAD.so
+-- CSXCAD_INCLUDE_DIR: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/CSXCAD
+-- Found TinyXML: /workspace/scratch/61412d7b33e4/sim2-dev/debroot/usr/lib/x86_64-linux-gnu/libtinyxml.so
+-- TinyXML_INCLUDE_DIR: /workspace/scratch/61412d7b33e4/sim2-dev/debroot/usr/include
+-- TinyXML_LIBRARY: /workspace/scratch/61412d7b33e4/sim2-dev/debroot/usr/lib/x86_64-linux-gnu/libtinyxml.so
+CMake Warning (policy) at CMakeLists.txt:145 (find_package):
+  Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+  Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  CMake variable HDF5_ROOT is set to:
+
+    /workspace/scratch/61412d7b33e4/sim2-dev/debroot/usr
+
+  For compatibility, CMake is ignoring the variable.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+-- Found HDF5: /workspace/scratch/61412d7b33e4/sim2-dev/debroot/usr/lib/x86_64-linux-gnu/libhdf5_serial.so (found version "1.14.5") found components: C HL
+CMake Warning (policy) at CMakeLists.txt:152 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /workspace/scratch/61412d7b33e4/sim2-dev/debroot/usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found suitable version "1.83.0", minimum required is "1.46") found components: thread date_time serialization chrono program_options
+-- Boost_INCLUDE_DIRS: /workspace/scratch/61412d7b33e4/sim2-dev/debroot/usr/include
+-- Boost_LIBRARIES: Boost::thread;Boost::date_time;Boost::serialization;Boost::chrono;Boost::program_options
+-- Found ZLIB: /workspace/scratch/61412d7b33e4/sim2-dev/debroot/usr/lib/x86_64-linux-gnu/libz.so (found version "1.3.1")
+-- Found Threads: TRUE
+-- Looking for a HIP compiler
+-- Looking for a HIP compiler - NOTFOUND
+-- Sources:openems.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/tools/AdrOp.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/tools/ErrorMsg.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/tools/array_ops.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/tools/signal.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/tools/global.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/tools/hdf5_file_reader.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/tools/hdf5_file_writer.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/tools/sar_calculation.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/tools/useful.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/tools/vtk_file_writer.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/engine.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/engine_threadpool.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/engine_plan.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/cell_model.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/gpu_cell_model.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/gpu_ext.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/engine_cpu.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/engine_cpu_kernels.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/ec_table.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/operator.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/surface_snap.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/operator_coeffs.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/operator_cylinder.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/engine_sse.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/excitation.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/operator_cylindermultigrid.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/engine_subgrid.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/engine_interface_fdtd.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/engine_interface_sse_fdtd.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/engine_interface_gpu_fdtd.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/engine_field_gather.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/engine_gpu.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/gpu_backend.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/gpu_plugins.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/gpu_backend_reference.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/engine_extension.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/operator_ext_dispersive.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/operator_ext_lorentzmaterial.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/operator_ext_debyematerial.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/operator_ext_conductingsheet.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/operator_ext_surfaceimpedance.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/surface_impedance.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/engine_ext_dispersive.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/engine_ext_lorentzmaterial.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/engine_ext_debyematerial.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/operator_ext_upml.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/engine_ext_upml.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/operator_extension.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/engine_ext_mur_abc.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/operator_ext_mur_abc.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/operator_ext_cylinder.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/engine_ext_cylinder.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/operator_ext_excitation.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/engine_ext_excitation.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/operator_ext_tfsf.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/engine_ext_tfsf.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/operator_ext_steadystate.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/engine_ext_steadystate.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/operator_ext_lumpedRLC.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/engine_ext_lumpedRLC.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/operator_ext_absorbing_bc.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/FDTD/extensions/engine_ext_absorbing_bc.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/Common/engine_interface_base.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/Common/operator_base.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/Common/processcurrent.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/Common/processfieldprobe.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/Common/processfields.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/Common/processfields_fd.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/Common/processfields_sar.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/Common/processfields_td.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/Common/processing.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/Common/processintegral.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/Common/processmodematch.cpp/workspace/scratch/61412d7b33e4/sim2-dev/tools/openEMS-Project/openEMS/Common/processvoltage.cpp
+-- Configuring done (0.9s)
+-- Generating done (0.0s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    HDF5_C_LIBRARY_hdf5
+    HDF5_C_LIBRARY_hdf5_hl
+
+
+-- Build files have been written to: /workspace/scratch/61412d7b33e4/sim2-dev/build/openems

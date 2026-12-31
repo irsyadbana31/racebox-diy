@@ -1,0 +1,43 @@
+WARNING: The directory '/home/agent/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing ./sim2-dev/tools/gerber2ems
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+  /workspace/scratch/61412d7b33e4/sim2-dev/venv/lib/python3.12/site-packages/setuptools/config/_apply_pyprojecttoml.py:82: BuildBackendWarning: `project.license` as a TOML table is deprecated
+  !!
+  
+          ********************************************************************************
+          Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+  
+          By 2027-Feb-18, you need to update your project and remove deprecated calls
+          or your builds will no longer be supported.
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    corresp(dist, value, root_dir)
+Building wheels for collected packages: gerber2ems
+  Building wheel for gerber2ems (pyproject.toml): started
+  Building wheel for gerber2ems (pyproject.toml): finished with status 'done'
+  /workspace/scratch/61412d7b33e4/sim2-dev/venv/lib/python3.12/site-packages/setuptools/config/_apply_pyprojecttoml.py:82: BuildBackendWarning: `project.license` as a TOML table is deprecated
+  !!
+  
+          ********************************************************************************
+          Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+  
+          By 2027-Feb-18, you need to update your project and remove deprecated calls
+          or your builds will no longer be supported.
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    corresp(dist, value, root_dir)
+  Created wheel for gerber2ems: filename=gerber2ems-0.0.0-py3-none-any.whl size=67627 sha256=01fd7409a75612c3b12d479fbfb070dc8239006b5701ba8b00f404452467ba44
+  Stored in directory: /tmp/pip-ephem-wheel-cache-jw0qbyqr/wheels/2c/99/51/61b2df739bee72e4b12789fc25ce9a031734595e48f68c96f3
+Successfully built gerber2ems
+Installing collected packages: gerber2ems
+Successfully installed gerber2ems-0.0.0
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip

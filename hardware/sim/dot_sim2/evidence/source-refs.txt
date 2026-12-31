@@ -1,0 +1,11 @@
+de9bbce9c6498d1b904383134ec1d337f1aa1c80
+f8375530ec6d85354495374125715657cde32a17
+ bcbc0ad017c0995ace1f55e83b7b32e23b2ac21b AppCSXCAD (heads/master)
+ 4cddef46e664c54f1f52dcc203c4e61a82565639 CSXCAD (heads/master)
+ 5ac29367ebb7e30e78dd3db13a21464756855599 CTB (heads/master)
+ 7c27a80895c5e64b93f7dd8649e05b5c79b795a4 QCSXCAD (heads/master)
+ 4b9c845b449b520c4b8c5f23c74cd04820084f81 fparser (heads/master)
+ b15f749849610066e6c09da5b5e3f97e3317ba8a hyp2mat (heads/master)
+ 016ae1362eaaaeac8c166a1810144afb3f824927 openEMS (016ae13)
+487f5478ff29cb54a08aacdbd948753000ba0773
+fa926679e1f398e663413d14e66222c4e6715e5aeb776de3c4e818369739c802  /workspace/scratch/61412d7b33e4/sim2-dev/repos/racebox-diy/hardware/output/pcb1-phase5.5-tuned-20261231/Gerber_PCB1.zip

@@ -1,0 +1,402 @@
+{
+  "frequency_GHz": [
+    1.559,
+    1.57542,
+    1.61,
+    1.7
+  ],
+  "nominal_s_db": [
+    [
+      -25.0669946721434,
+      -3.471569919503887,
+      -3.471569919503887,
+      -18.59218950453579
+    ],
+    [
+      -25.12526236221757,
+      -3.4754514034979844,
+      -3.4754514034979858,
+      -18.600411835832706
+    ],
+    [
+      -25.25180095065147,
+      -3.4836760217097162,
+      -3.4836760217097145,
+      -18.62212556635478
+    ],
+    [
+      -25.53523270202977,
+      -3.5056085693696595,
+      -3.505608569369655,
+      -18.69026483122734
+    ]
+  ],
+  "order": [
+    "S11",
+    "S21",
+    "S12",
+    "S22"
+  ],
+  "groups": [
+    {
+      "group": "nominal",
+      "cases": 1,
+      "S11_db_min": -25.53523270202977,
+      "S11_db_worst": -25.0669946721434,
+      "S11_worst_at_GHz": 1.559,
+      "S21_db_min": -3.5056085693696595,
+      "S21_db_max": -3.471569919503887,
+      "S11_worst_case": {
+        "manufacturing": {
+          "h_mm": 0.0994,
+          "cu_mm": 0.035,
+          "etch_factor": 1.0,
+          "dk": 4.1,
+          "mask_er": 3.8,
+          "mask_substrate_mm": 0.0305,
+          "mask_over_cu_mm": 0.0152,
+          "rf_z": 49.957889588806935,
+          "rf_eeff": 3.2468538487559266,
+          "launch_z": 50.382194194296105,
+          "launch_eeff": 3.2807821939641078,
+          "usb_zdiff": 81.72565587364495,
+          "usb_eeff": 3.132623096048024,
+          "grid_mm": 0.01
+        },
+        "component": {
+          "L": 2.7e-08,
+          "srf": 1700000000.0,
+          "D7": 1e-13,
+          "C15": 1e-10,
+          "R41": 18.0,
+          "R42": 300.0,
+          "R43": 300.0,
+          "Rp": 3000.0
+        },
+        "launch": {
+          "Llaunch": 4e-10,
+          "Claunch": 2e-13,
+          "padscale": 1.0
+        }
+      },
+      "worst_by_frequency": [
+        {
+          "f_GHz": 1.559,
+          "S11_worst_db": -25.0669946721434,
+          "S21_min_db": -3.471569919503887,
+          "S21_max_db": -3.471569919503887
+        },
+        {
+          "f_GHz": 1.57542,
+          "S11_worst_db": -25.12526236221757,
+          "S21_min_db": -3.4754514034979844,
+          "S21_max_db": -3.4754514034979844
+        },
+        {
+          "f_GHz": 1.61,
+          "S11_worst_db": -25.25180095065147,
+          "S21_min_db": -3.4836760217097162,
+          "S21_max_db": -3.4836760217097162
+        },
+        {
+          "f_GHz": 1.7,
+          "S11_worst_db": -25.53523270202977,
+          "S21_min_db": -3.5056085693696595,
+          "S21_max_db": -3.5056085693696595
+        }
+      ]
+    },
+    {
+      "group": "manufacturing",
+      "cases": 78,
+      "S11_db_min": -53.846131525348156,
+      "S11_db_worst": -13.524205603316798,
+      "S11_worst_at_GHz": 1.559,
+      "S21_db_min": -3.9400160868950924,
+      "S21_db_max": -3.4244659820201213,
+      "S11_worst_case": {
+        "manufacturing": {
+          "h_mm": 0.08946,
+          "cu_mm": 0.042,
+          "etch_factor": 1.2,
+          "dk": 4.3,
+          "mask_er": 3.8,
+          "mask_substrate_mm": 0.035,
+          "mask_over_cu_mm": 0.03,
+          "rf_z": 39.392258326518316,
+          "rf_eeff": 3.3913669766168906,
+          "launch_z": 39.88667506734164,
+          "launch_eeff": 3.442213116804315,
+          "usb_zdiff": 64.44351164468259,
+          "usb_eeff": 3.2487532204129677,
+          "grid_mm": 0.01
+        },
+        "component": {
+          "L": 2.7e-08,
+          "srf": 1700000000.0,
+          "D7": 1e-13,
+          "C15": 1e-10,
+          "R41": 18.0,
+          "R42": 300.0,
+          "R43": 300.0,
+          "Rp": 3000.0
+        },
+        "launch": {
+          "Llaunch": 4e-10,
+          "Claunch": 2e-13,
+          "padscale": 1.0
+        }
+      },
+      "worst_by_frequency": [
+        {
+          "f_GHz": 1.559,
+          "S11_worst_db": -13.524205603316798,
+          "S21_min_db": -3.8918205220038904,
+          "S21_max_db": -3.4244659820201213
+        },
+        {
+          "f_GHz": 1.57542,
+          "S11_worst_db": -13.524269542404546,
+          "S21_min_db": -3.898063313922938,
+          "S21_max_db": -3.428067479945198
+        },
+        {
+          "f_GHz": 1.61,
+          "S11_worst_db": -13.533811623135355,
+          "S21_min_db": -3.910632715062787,
+          "S21_max_db": -3.435792144011346
+        },
+        {
+          "f_GHz": 1.7,
+          "S11_worst_db": -13.610352494374009,
+          "S21_min_db": -3.9400160868950924,
+          "S21_max_db": -3.4569478322164597
+        }
+      ]
+    },
+    {
+      "group": "component_corner",
+      "cases": 256,
+      "S11_db_min": -29.931799856719344,
+      "S11_db_worst": -23.172117952738507,
+      "S11_worst_at_GHz": 1.559,
+      "S21_db_min": -3.610791166929825,
+      "S21_db_max": -3.4030224232594293,
+      "S11_worst_case": {
+        "manufacturing": {
+          "h_mm": 0.0994,
+          "cu_mm": 0.035,
+          "etch_factor": 1.0,
+          "dk": 4.1,
+          "mask_er": 3.8,
+          "mask_substrate_mm": 0.0305,
+          "mask_over_cu_mm": 0.0152,
+          "rf_z": 49.957889588806935,
+          "rf_eeff": 3.2468538487559266,
+          "launch_z": 50.382194194296105,
+          "launch_eeff": 3.2807821939641078,
+          "usb_zdiff": 81.72565587364495,
+          "usb_eeff": 3.132623096048024,
+          "grid_mm": 0.01
+        },
+        "component": {
+          "L": 2.8350000000000002e-08,
+          "srf": 1700000000.0,
+          "D7": 1.5e-13,
+          "C15": 9.5e-11,
+          "R41": 17.82,
+          "R42": 297,
+          "R43": 297,
+          "Rp": 1500
+        },
+        "launch": {
+          "Llaunch": 4e-10,
+          "Claunch": 2e-13,
+          "padscale": 1.0
+        }
+      },
+      "worst_by_frequency": [
+        {
+          "f_GHz": 1.559,
+          "S11_worst_db": -23.172117952738507,
+          "S21_min_db": -3.574242314035088,
+          "S21_max_db": -3.4030224232594293
+        },
+        {
+          "f_GHz": 1.57542,
+          "S11_worst_db": -23.207610440463057,
+          "S21_min_db": -3.5783835952707626,
+          "S21_max_db": -3.4065398651361196
+        },
+        {
+          "f_GHz": 1.61,
+          "S11_worst_db": -23.285536500471903,
+          "S21_min_db": -3.587181635610345,
+          "S21_max_db": -3.4139579528542816
+        },
+        {
+          "f_GHz": 1.7,
+          "S11_worst_db": -23.369506299569046,
+          "S21_min_db": -3.610791166929825,
+          "S21_max_db": -3.433474444146984
+        }
+      ]
+    },
+    {
+      "group": "connector_pad_corner",
+      "cases": 8,
+      "S11_db_min": -27.236428966824988,
+      "S11_db_worst": -19.926389573671084,
+      "S11_worst_at_GHz": 1.7,
+      "S21_db_min": -3.5621296321820335,
+      "S21_db_max": -3.445399129013519,
+      "S11_worst_case": {
+        "manufacturing": {
+          "h_mm": 0.0994,
+          "cu_mm": 0.035,
+          "etch_factor": 1.0,
+          "dk": 4.1,
+          "mask_er": 3.8,
+          "mask_substrate_mm": 0.0305,
+          "mask_over_cu_mm": 0.0152,
+          "rf_z": 49.957889588806935,
+          "rf_eeff": 3.2468538487559266,
+          "launch_z": 50.382194194296105,
+          "launch_eeff": 3.2807821939641078,
+          "usb_zdiff": 81.72565587364495,
+          "usb_eeff": 3.132623096048024,
+          "grid_mm": 0.01
+        },
+        "component": {
+          "L": 2.7e-08,
+          "srf": 1700000000.0,
+          "D7": 1e-13,
+          "C15": 1e-10,
+          "R41": 18.0,
+          "R42": 300.0,
+          "R43": 300.0,
+          "Rp": 3000.0
+        },
+        "launch": {
+          "Llaunch": 2e-10,
+          "Claunch": 3.5e-13,
+          "padscale": 0.8
+        }
+      },
+      "worst_by_frequency": [
+        {
+          "f_GHz": 1.559,
+          "S11_worst_db": -20.53972154682599,
+          "S21_min_db": -3.527465445063978,
+          "S21_max_db": -3.445399129013519
+        },
+        {
+          "f_GHz": 1.57542,
+          "S11_worst_db": -20.606808144057148,
+          "S21_min_db": -3.5316026327370786,
+          "S21_max_db": -3.449008313283638
+        },
+        {
+          "f_GHz": 1.61,
+          "S11_worst_db": -20.671126837641193,
+          "S21_min_db": -3.5402193812603544,
+          "S21_max_db": -3.4566528020480014
+        },
+        {
+          "f_GHz": 1.7,
+          "S11_worst_db": -19.926389573671084,
+          "S21_min_db": -3.5621296321820335,
+          "S21_max_db": -3.47696634962856
+        }
+      ]
+    },
+    {
+      "group": "combined_corners",
+      "cases": 133120,
+      "S11_db_min": -74.58478155870543,
+      "S11_db_worst": -12.08589252438559,
+      "S11_worst_at_GHz": 1.7,
+      "S21_db_min": -4.116600318969291,
+      "S21_db_max": -3.3467585372024966,
+      "S11_worst_case": {
+        "manufacturing": {
+          "h_mm": 0.08946,
+          "cu_mm": 0.042,
+          "etch_factor": 1.2,
+          "dk": 4.3,
+          "mask_er": 3.8,
+          "mask_substrate_mm": 0.035,
+          "mask_over_cu_mm": 0.03,
+          "rf_z": 39.392258326518316,
+          "rf_eeff": 3.3913669766168906,
+          "launch_z": 39.88667506734164,
+          "launch_eeff": 3.442213116804315,
+          "usb_zdiff": 64.44351164468259,
+          "usb_eeff": 3.2487532204129677,
+          "grid_mm": 0.01
+        },
+        "component": {
+          "L": 2.5649999999999998e-08,
+          "srf": 1700000000.0,
+          "D7": 1.5e-13,
+          "C15": 9.5e-11,
+          "R41": 18.18,
+          "R42": 303,
+          "R43": 303,
+          "Rp": 1500
+        },
+        "launch": {
+          "Llaunch": 2e-10,
+          "Claunch": 3.5e-13,
+          "padscale": 0.8
+        }
+      },
+      "worst_by_frequency": [
+        {
+          "f_GHz": 1.559,
+          "S11_worst_db": -12.178879050450913,
+          "S21_min_db": -4.068179876421435,
+          "S21_max_db": -3.3467585372024966
+        },
+        {
+          "f_GHz": 1.57542,
+          "S11_worst_db": -12.161758668784868,
+          "S21_min_db": -4.074297605786632,
+          "S21_max_db": -3.3497296609083276
+        },
+        {
+          "f_GHz": 1.61,
+          "S11_worst_db": -12.131944056881567,
+          "S21_min_db": -4.086702512488974,
+          "S21_max_db": -3.355940532059518
+        },
+        {
+          "f_GHz": 1.7,
+          "S11_worst_db": -12.08589252438559,
+          "S21_min_db": -4.116600318969291,
+          "S21_max_db": -3.371834518768676
+        }
+      ]
+    }
+  ],
+  "mismatch": {
+    "nominal_phase_grid_cases": 1089,
+    "nominal_gamma_in_worst_db": -13.777314512301079,
+    "nominal_transducer_gain_min_db": -5.315716526751623,
+    "nominal_transducer_gain_max_db": -3.4715699195038874,
+    "sampled_combined_cases": 60000,
+    "sampled_gamma_in_worst_db": -8.738976507688042,
+    "sampled_GT_min_db": -6.3082354649237615,
+    "sampled_GT_max_db": -3.3045615968526065,
+    "assumption": "source and load Gamma magnitude <= 1/3, arbitrary phase; illustrative, not measured QU1712B or NEO-M9N S1P; 60k random draws, not guaranteed extremum"
+  },
+  "assumptions": {
+    "srflimit": "Murata min 1.7GHz; 2.5GHz upper assumed",
+    "D7": "Nexperia typ 0.1pF, max .15pF at 1MHz; .07 lower assumed",
+    "Rp": "3000\u03a9 handoff, 1500\u20136000 stress",
+    "launch": "series .2\u2013.8nH and shunt .1\u2013.35pF engineering sensitivity, not measured",
+    "pad": "parallel plate from actual U4 pad area and prepreg, scale \u00b120% assumed",
+    "line": "2D FDM Z0 and eps_eff, loss estimate dielectric + skin resistance with 1.3 return factor; trace lengths from handoff; no EM discontinuity/gap/cavity coupling",
+    "C21": "ideal 100nF reference, package ESL/SRF unknown"
+  }
+}

@@ -1,0 +1,98 @@
+CONFIG fullboard_rf_medium_mask_er3.8 11310300 {'top': {'gnd': {'cells': 81610, '4_connected_parts': 25, 'gnd_touch_cells': 0, 'boxes': 1214}, 'ant': {'cells': 1440, '4_connected_parts': 1, 'gnd_touch_cells': 0, 'boxes': 24}, 'ac': {'cells': 607, '4_connected_parts': 1, 'gnd_touch_cells': 0, 'boxes': 12}, 'in': {'cells': 1339, '4_connected_parts': 1, 'gnd_touch_cells': 0, 'boxes': 85}, 'bias': {'cells': 564, '4_connected_parts': 1, 'gnd_touch_cells': 0, 'boxes': 12}}, 'g1': {'gnd': {'cells': 105361, '4_connected_parts': 1, 'gnd_touch_cells': 0, 'boxes': 646}}, 'g2': {'gnd': {'cells': 94141, '4_connected_parts': 14, 'gnd_touch_cells': 0, 'boxes': 1210}}, 'bottom': {'gnd': {'cells': 99243, '4_connected_parts': 10, 'gnd_touch_cells': 0, 'boxes': 821}}}
+openEMS - dump simulation statistics to 'openEMS_run_stats.txt' and 'openEMS_stats.txt'
+openEMS - enabled the CPU engine (experimental)
+openEMS - fixed number of threads: 8
+openEMS - verbose level 2
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 016ae13
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: 4cddef4
+		hdf5   -- Version: 1.14.5
+		          compiled against: HDF5 library version: 1.14.5
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_83
+		zlib   -- Version: 1.3.1
+		          compiled against: 1.3.1
+
+Create FDTD operator (CPU, cell runs + multi-threading, experimental)
+Memory: 8.9 GiB available, the engine needs at least 0.3 GiB
+Building the operator on 8 threads.
+Operator: 22924 distinct materials for 11310300 nodes (70760 in the tables of the build threads)
+Operator::CalcTimestep_Var3: Smallest timestep (2.11827e-14s) found at position: 2 : 22;22;25
+Operator: 23112 entries in the material table with the extensions, 2752 KiB
+------- Stat: FDTD Operator -------
+Dimensions		: 354x426x75 = 1.13103e+07 Cells (11.3103 MCells)
+Size of Operator	: 542894400 Byte (517.744 MiB) 
+Size of Field-Data	: 271447200 Byte (258.872 MiB) 
+-----------------------------------
+Background materials (epsR/mueR/kappa/sigma): 1/1/0/0
+-----------------------------------
+Number of PEC edges	: 2587201
+in x direction		: 981424
+in y direction		: 991773
+in z direction		: 614004
+-----------------------------------
+Timestep (s)		: 2.11827e-14
+Timestep method name	: Rennings_2
+Nyquist criteria (TS)	: 7262
+Nyquist criteria (s)	: 1.53829e-10
+-----------------------------------
+Coefficients		: computed from the circuit values; stored for 4881500 nodes in boxes (UPML), 0 in a map
+-----------------------------------
+--- Excitation Extension ---
+Voltage excitations	: 225	 (0, 0, 225)
+Current excitations	: 0	 (0, 0, 0)
+Excitation Length (TS)	: 90162
+Excitation Length (s)	: 1.90988e-09
+--- Uniaxial PML Extension ---
+ PML range		: [0,0,0] to [12,425,74]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [341,0,0] to [353,425,74]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [13,0,0] to [340,12,74]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [13,413,0] to [340,425,74]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [13,13,0] to [340,412,12]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [13,13,62] to [340,412,74]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Series/Parallel Lumped RLC load ---
+Active cells		: 56
+-----------------------------------
+Creation time for operator: 7.72063 s
+FDTD simulation size: 354x426x75 --> 1.13103e+07 FDTD cells 
+FDTD timestep is: 2.11827e-14 s; Nyquist rate: 7262 timesteps @3.25036e+09 Hz
+openEMS::SetupFDTD: Warning, the timestep seems to be very small --> long simulation. Check your mesh!?
+Excitation signal length is: 90162 timesteps (1.90988e-09s)
+Max. number of timesteps: 300000 ( --> 3.32734 * Excitation signal length)
+Create FDTD engine (CPU, cell runs + multi-threading, experimental)
+CellModel: mean run length along x, y, z: 12.0979, 14.864, 2.37994 (on 32 of 354 planes normal to x, 32 of 426 normal to y); the fewest runs along y
+Engine_CPU: fast axis y, layout NIKJ
+CellModel: 2262195 runs (51.7775 MiB), 12976 coefficient sets, mean length 29.7218; cells zero 3.84714 %, lossless 40.542 %, lossy 9.78356 %, upml 42.6311 %, dispersive 0 %, inert (skipped) 3.19615 %
+CellModel: counts: runs 2262195, sets 12976, zero 2586678, lossless 27259021, lossy 6578120, upml 28663650, dispersive 0, inert 2148981
+---  Engine::SortExtensionByPriority() ---
+ #0: Uniaxial PML Extension (1000000)
+ #1: Uniaxial PML Extension (1000000)
+ #2: Uniaxial PML Extension (1000000)
+ #3: Uniaxial PML Extension (1000000)
+ #4: Uniaxial PML Extension (1000000)
+ #5: Uniaxial PML Extension (1000000)
+ #6: Series/Parallel Lumped RLC load (0)
+ #7: Excitation Extension (-1000)
+Engine_CPU: kernels for avx2
+Setting up processing...
+openEMS::SetupProcessing: probe 'port_ut_1': time-domain sampling every 1815 timestep(s) (Nyquist/4)
+openEMS::SetupProcessing: probe 'port_it_1': time-domain sampling every 1815 timestep(s) (Nyquist/4)
+openEMS::SetupProcessing: probe 'port_ut_2': time-domain sampling every 1815 timestep(s) (Nyquist/4)
+openEMS::SetupProcessing: probe 'port_it_2': time-domain sampling every 1815 timestep(s) (Nyquist/4)
+Warning: Box (ID: 15) of 'core' and Box (ID: 41) of 'g2_foil_space' have the same priority 1 and share the point (1, 3.33333, 0.1519). Give them different priorities. There may be more such pairs.
+Setup time: 9.89662 s

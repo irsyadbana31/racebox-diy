@@ -1,0 +1,20 @@
+Attempting Gerber_TopLayer.GTL
+Traceback (most recent call last):
+  File "<stdin>", line 7, in <module>
+  File "/workspace/scratch/61412d7b33e4/sim2-dev/venv/lib/python3.12/site-packages/gerber2ems/gerber_io.py", line 540, in __init__
+    self.process_percent_line(sline)
+  File "/workspace/scratch/61412d7b33e4/sim2-dev/venv/lib/python3.12/site-packages/gerber2ems/gerber_io.py", line 595, in process_percent_line
+    p = split[1].split("X")
+        ~~~~~^^^
+IndexError: list index out of range
+Parser failed: IndexError list index out of range
+Attempting Gerber_BottomLayer.GBL
+Traceback (most recent call last):
+  File "<stdin>", line 7, in <module>
+  File "/workspace/scratch/61412d7b33e4/sim2-dev/venv/lib/python3.12/site-packages/gerber2ems/gerber_io.py", line 542, in __init__
+    self.process_normal_line(sline)
+  File "/workspace/scratch/61412d7b33e4/sim2-dev/venv/lib/python3.12/site-packages/gerber2ems/gerber_io.py", line 645, in process_normal_line
+    s_start = self.parser.zone_contours[0]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+Parser failed: IndexError list index out of range

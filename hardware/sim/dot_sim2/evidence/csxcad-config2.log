@@ -1,0 +1,31 @@
+-- Found Git repository, CSXCAD version tag: 4cddef4
+-- FPARSER_ROOT_DIR: /workspace/scratch/61412d7b33e4/sim2-dev/prefix
+-- fparser_INCLUDE_DIR: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include
+-- TinyXML_ROOT_DIR 
+-- TinyXML_INCLUDE_DIR: /workspace/scratch/61412d7b33e4/sim2-dev/debroot/usr/include
+-- TinyXML_LIBRARY: /workspace/scratch/61412d7b33e4/sim2-dev/debroot/usr/lib/x86_64-linux-gnu/libtinyxml.so
+CMake Warning (policy) at CMakeLists.txt:142 (find_package):
+  Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+  Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  CMake variable HDF5_ROOT is set to:
+
+    /workspace/scratch/61412d7b33e4/sim2-dev/debroot/usr
+
+  For compatibility, CMake is ignoring the variable.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- HDF5 C compiler wrapper is unable to compile a minimal HDF5 program.
+-- Found HDF5: /workspace/scratch/61412d7b33e4/sim2-dev/debroot/usr/lib/x86_64-linux-gnu/libhdf5_serial.so (found version "1.14.5") found components: C HL
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    HDF5_C_LIBRARY_hdf5
+    HDF5_C_LIBRARY_hdf5_hl
+
+
+-- Build files have been written to: /workspace/scratch/61412d7b33e4/sim2-dev/build/csxcad

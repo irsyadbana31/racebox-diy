@@ -1,0 +1,94 @@
+CONFIG rf_fine_mask_er3.8 3606720 {'top': {'ant': {'cells': 1741, '4_connected_parts': 1, 'area_source_mm2': 7.420987743607535, 'gnd_touch_cells': 0, 'rectangles': 18}, 'ac': {'cells': 368, '4_connected_parts': 1, 'area_source_mm2': 1.149652144889646, 'gnd_touch_cells': 0, 'rectangles': 9}, 'in': {'cells': 1097, '4_connected_parts': 1, 'area_source_mm2': 3.962972329464202, 'gnd_touch_cells': 0, 'rectangles': 72}, 'bias': {'cells': 336, '4_connected_parts': 1, 'area_source_mm2': 2.5532978482091755, 'gnd_touch_cells': 0, 'rectangles': 7}, 'gnd': {'cells': 40527, '4_connected_parts': 3, 'area_source_mm2': 234.2068919190702, 'rectangles': 383}}, 'g1': {'gnd': {'cells': 49603, '4_connected_parts': 2, 'area_source_mm2': 277.2851260945661, 'rectangles': 146}}, 'g2': {'gnd': {'cells': 46654, '4_connected_parts': 2, 'area_source_mm2': 247.98316332577832, 'rectangles': 431}}, 'bottom': {'gnd': {'cells': 49851, '4_connected_parts': 2, 'area_source_mm2': 276.72969691799926, 'rectangles': 219}}}
+openEMS - fixed number of threads: 1
+openEMS - verbose level 2
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 016ae13
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: 4cddef4
+		hdf5   -- Version: 1.14.5
+		          compiled against: HDF5 library version: 1.14.5
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_83
+		zlib   -- Version: 1.3.1
+		          compiled against: 1.3.1
+
+Create FDTD operator (compressed SSE + multi-threading)
+Memory: 8.2 GiB available, the engine needs at least 0.2 GiB
+Building the operator on 1 threads.
+Operator: 9216 distinct materials for 3705988 nodes (9215 in the tables of the build threads)
+Operator::CalcTimestep_Var3: Smallest timestep (4.05463e-14s) found at position: 2 : 183;330;11
+Operator: 9325 entries in the material table with the extensions, 1376 KiB
+Compressing the FDTD operator... this may take a while...
+------- Stat: FDTD Operator -------
+Dimensions		: 209x341x52 = 3.70599e+06 Cells (3.70599 MCells)
+Size of Operator	: 177887424 Byte (169.647 MiB) 
+Size of Field-Data	: 88943712 Byte (84.8233 MiB) 
+-----------------------------------
+Background materials (epsR/mueR/kappa/sigma): 1/1/0/0
+-----------------------------------
+Number of PEC edges	: 1308028
+in x direction		: 496353
+in y direction		: 499790
+in z direction		: 311885
+-----------------------------------
+Timestep (s)		: 4.05463e-14
+Timestep method name	: Rennings_2
+Nyquist criteria (TS)	: 3794
+Nyquist criteria (s)	: 1.53833e-10
+-----------------------------------
+SSE compression enabled	: yes
+Unique SSE operators	: 11870
+-----------------------------------
+-----------------------------------
+--- Excitation Extension ---
+Voltage excitations	: 684	 (0, 0, 684)
+Current excitations	: 0	 (0, 0, 0)
+Excitation Length (TS)	: 47104
+Excitation Length (s)	: 1.9099e-09
+--- Uniaxial PML Extension ---
+ PML range		: [0,0,0] to [8,340,51]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [200,0,0] to [208,340,51]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [9,0,0] to [199,8,51]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [9,332,0] to [199,340,51]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [9,9,0] to [199,331,8]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Uniaxial PML Extension ---
+ PML range		: [9,9,43] to [199,331,51]
+ Grading function	: " -log(1e-6)*log(2.5)/(2*dl*Z*(pow(2.5,W/dl)-1)) * pow(2.5, D/dl) "
+--- Series/Parallel Lumped RLC load ---
+Active cells		: 45
+-----------------------------------
+Creation time for operator: 17.4019 s
+FDTD simulation size: 209x341x52 --> 3.70599e+06 FDTD cells 
+FDTD timestep is: 4.05463e-14 s; Nyquist rate: 3794 timesteps @3.25028e+09 Hz
+openEMS::SetupFDTD: Warning, the timestep seems to be very small --> long simulation. Check your mesh!?
+Excitation signal length is: 47104 timesteps (1.9099e-09s)
+Max. number of timesteps: 250000 ( --> 5.3074 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+---  Engine::SortExtensionByPriority() ---
+ #0: Uniaxial PML Extension (1000000)
+ #1: Uniaxial PML Extension (1000000)
+ #2: Uniaxial PML Extension (1000000)
+ #3: Uniaxial PML Extension (1000000)
+ #4: Uniaxial PML Extension (1000000)
+ #5: Uniaxial PML Extension (1000000)
+ #6: Series/Parallel Lumped RLC load (0)
+ #7: Excitation Extension (-1000)
+Setting up processing...
+openEMS::SetupProcessing: probe 'port_ut_1': time-domain sampling every 948 timestep(s) (Nyquist/4)
+openEMS::SetupProcessing: probe 'port_it_1': time-domain sampling every 948 timestep(s) (Nyquist/4)
+openEMS::SetupProcessing: probe 'port_ut_2': time-domain sampling every 948 timestep(s) (Nyquist/4)
+openEMS::SetupProcessing: probe 'port_it_2': time-domain sampling every 948 timestep(s) (Nyquist/4)
+Warning: Box (ID: 0) of 'bottom_prepreg' and Box (ID: 3) of 'g2_foil_space' have the same priority 0 and share the point (0.075, 0, 0.1344). Give them different priorities. There may be more such pairs.
+Setup time: 17.5059 s

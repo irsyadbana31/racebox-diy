@@ -1,0 +1,10 @@
+[1/4] Building CXX object CMakeFiles/fparser.dir/fparser.cc.o
+[2/4] Building CXX object CMakeFiles/fparser.dir/fpoptimizer.cc.o
+[3/4] Linking CXX shared library libfparser.so.4.5.1
+[4/4] Creating library symlink libfparser.so.4 libfparser.so
+-- Install configuration: "Release"
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/lib/libfparser.so.4.5.1
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/lib/libfparser.so.4
+-- Set non-toolchain portion of runtime path of "/workspace/scratch/61412d7b33e4/sim2-dev/prefix/lib/libfparser.so.4.5.1" to "/workspace/scratch/61412d7b33e4/sim2-dev/prefix/lib:/workspace/scratch/61412d7b33e4/sim2-dev/debroot/usr/lib/x86_64-linux-gnu"
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/lib/libfparser.so
+-- Installing: /workspace/scratch/61412d7b33e4/sim2-dev/prefix/include/fparser.hh

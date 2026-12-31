@@ -1,0 +1,56 @@
+WARNING: The directory '/home/agent/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing ./sim2-dev/tools/openEMS-Project/openEMS/python
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: openEMS
+  Building wheel for openEMS (pyproject.toml): started
+  Building wheel for openEMS (pyproject.toml): finished with status 'done'
+  /workspace/scratch/61412d7b33e4/sim2-dev/venv/lib/python3.12/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'openEMS.resources.phantoms' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'openEMS.resources.phantoms' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'openEMS.resources.phantoms' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'openEMS.resources.phantoms' to be distributed and are
+          already explicitly excluding 'openEMS.resources.phantoms' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  Created wheel for openEMS: filename=openems-0.37.0.post1.dev1+g016ae1362-cp312-cp312-linux_x86_64.whl size=1656459 sha256=8be486190154cafba520ed1e50bec80487692d391bdac68d34c3c056d22126bd
+  Stored in directory: /tmp/pip-ephem-wheel-cache-r2occ_74/wheels/2a/75/15/83e0e257d79e62912ed5f9b04cb340356bea342eb5057ffe44
+Successfully built openEMS
+Installing collected packages: openEMS
+Successfully installed openEMS-0.37.0.post1.dev1+g016ae1362
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip

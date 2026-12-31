@@ -1,0 +1,20 @@
+WARNING: The directory '/home/agent/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing ./sim2-dev/tools/openEMS-Project/CSXCAD/python
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+  /workspace/scratch/61412d7b33e4/sim2-dev/venv/lib/python3.12/site-packages/setuptools/config/_apply_pyprojecttoml.py:82: BuildBackendWarning: `install_requires` overwritten in `pyproject.toml` (dependencies)
+    corresp(dist, value, root_dir)
+Building wheels for collected packages: CSXCAD
+  Building wheel for CSXCAD (pyproject.toml): started
+  Building wheel for CSXCAD (pyproject.toml): still running...
+  Building wheel for CSXCAD (pyproject.toml): finished with status 'done'
+  /workspace/scratch/61412d7b33e4/sim2-dev/venv/lib/python3.12/site-packages/setuptools/config/_apply_pyprojecttoml.py:82: BuildBackendWarning: `install_requires` overwritten in `pyproject.toml` (dependencies)
+    corresp(dist, value, root_dir)
+  Created wheel for CSXCAD: filename=csxcad-0.8.0.post1.dev1+g4cddef46e-cp312-cp312-linux_x86_64.whl size=5165020 sha256=0d422f246af9c06637c70401ac23197774b73e1d8274f89b98223d378360a251
+  Stored in directory: /tmp/pip-ephem-wheel-cache-8f0axcni/wheels/29/1e/cb/6608d73984dad3ff56ada2f68c80d7e5486ee3666527a67e5a
+Successfully built CSXCAD
+Installing collected packages: CSXCAD
+Successfully installed CSXCAD-0.8.0.post1.dev1+g4cddef46e
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip

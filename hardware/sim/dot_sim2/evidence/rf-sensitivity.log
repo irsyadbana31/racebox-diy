@@ -1,0 +1,6 @@
+nominal -25.0669946721434 -3.5056085693696595
+manufacturing -13.524205603316798 -3.9400160868950924
+component_corner -23.172117952738507 -3.610791166929825
+connector_pad_corner -19.926389573671084 -3.5621296321820335
+combined 133120 -12.08589252438559 -4.116600318969291
+mismatch {'nominal_phase_grid_cases': 1089, 'nominal_gamma_in_worst_db': -13.777314512301079, 'nominal_transducer_gain_min_db': -5.315716526751623, 'nominal_transducer_gain_max_db': -3.4715699195038874, 'sampled_combined_cases': 60000, 'sampled_gamma_in_worst_db': -8.738976507688042, 'sampled_GT_min_db': -6.3082354649237615, 'sampled_GT_max_db': -3.3045615968526065, 'assumption': 'source and load Gamma magnitude <= 1/3, arbitrary phase; illustrative, not measured QU1712B or NEO-M9N S1P; 60k random draws, not guaranteed extremum'}

@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<ContinuousStructure CoordSystem="0">
+    <RectilinearGrid DeltaUnit="0.001" CoordSystem="0">
+        <XLines Qty="78">-9.51,-7.15,-5.33,-3.93,-2.85,-2.02,-1.38,-0.89,-0.51,-0.22,0,0.15,0.3,0.44999999999999996,0.6,0.75,0.89999999999999991,1.05,1.2,1.24,1.28,1.3199999999999998,1.3599999999999999,1.4,1.44,1.48,1.52,1.5599999999999998,1.5999999999999999,1.64,1.68,1.7199999999999998,1.7599999999999998,1.7999999999999998,1.8399999999999999,1.88,1.92,1.96,1.9999999999999998,2.04,2.08,2.1199999999999997,2.1599999999999997,2.1999999999999997,2.2399999999999998,2.28,2.32,2.36,2.3999999999999995,2.4399999999999995,2.4799999999999995,2.5199999999999996,2.5599999999999996,2.5999999999999996,2.6399999999999997,2.6799999999999997,2.7199999999999998,2.76,2.8,2.9333333333333331,3.0666666666666664,3.1999999999999997,3.333333333333333,3.4666666666666668,3.6,3.7333333333333334,3.8666666666666667,4,4.22,4.51,4.89,5.38,6.02,6.85,7.93,9.33,11.15,13.51</XLines>
+        <YLines Qty="71">-9.51,-7.15,-5.33,-3.93,-2.85,-2.02,-1.38,-0.89,-0.51,-0.22,0,0.1,0.2,0.30000000000000004,0.4,0.5,0.60000000000000009,0.70000000000000007,0.8,0.9,1,1.1,1.2000000000000002,1.3,1.4000000000000001,1.5,1.6,1.7000000000000002,1.8,1.9000000000000001,2,2.1,2.2,2.3000000000000003,2.4000000000000004,2.5,2.6,2.7,2.8000000000000003,2.9000000000000004,3,3.1,3.2,3.3000000000000003,3.4000000000000004,3.5,3.6,3.7,3.8000000000000003,3.9000000000000004,4,4.1000000000000005,4.2,4.3,4.4,4.5,4.6000000000000005,4.7,4.8000000000000007,4.9,5,5.22,5.51,5.89,6.38,7.02,7.85,8.93,10.33,12.15,14.51</YLines>
+        <ZLines Qty="50">-10.770000000000001,-6.7700000000000014,-4.2100000000000009,-2.6100000000000003,-1.61,-0.97000000000000008,-0.57000000000000006,-0.32,-0.16,-0.06,0,0.0175,0.035,0.054880000000000005,0.074760000000000007,0.09464,0.11452000000000001,0.13440000000000002,0.15190000000000003,0.24920769230769235,0.34651538461538467,0.443823076923077,0.5411307692307693,0.63843846153846162,0.73574615384615394,0.83305384615384626,0.93036153846153857,1.0276692307692308,1.1249769230769231,1.2222846153846154,1.3195923076923077,1.4169,1.4344000000000001,1.45428,1.4741600000000001,1.49404,1.5139200000000002,1.5338,1.5513,1.5688,1.6288,1.7288,1.8888,2.1388,2.5388,3.1788,4.1788000000000007,5.7788,8.3388,12.3388</ZLines>
+    </RectilinearGrid>
+    <BackgroundMaterial Epsilon="1" Mue="1" Kappa="0" Sigma="0" />
+    <ParameterSet />
+    <Properties>
+        <Material ID="0" Name="bottom_prepreg" Isotropy="1">
+            <FillColor R="103" G="198" B="105" a="123" />
+            <EdgeColor R="103" G="198" B="105" a="123" />
+            <Primitives>
+                <Box Priority="0">
+                    <P1 X="0" Y="0" Z="0.035" />
+                    <P2 X="4" Y="5" Z="0.13440000000000002" />
+                </Box>
+            </Primitives>
+            <Property Epsilon="4.1,4.1,4.1" Mue="1,1,1" Kappa="0.0071868537164501032,0.0071868537164501032,0.0071868537164501032" Sigma="0,0,0" Density="0" />
+            <Weight Epsilon="1,1,1" Mue="1,1,1" Kappa="1,1,1" Sigma="1,1,1" Density="1" />
+        </Material>
+        <Material ID="1" Name="core" Isotropy="1">
+            <FillColor R="115" G="81" B="255" a="123" />
+            <EdgeColor R="115" G="81" B="255" a="123" />
+            <Primitives>
+                <Box Priority="0">
+                    <P1 X="0" Y="0" Z="0.15190000000000003" />
+                    <P2 X="4" Y="5" Z="1.4169" />
+                </Box>
+            </Primitives>
+            <Property Epsilon="4.6,4.6,4.6" Mue="1,1,1" Kappa="0.008063299291626946,0.008063299291626946,0.008063299291626946" Sigma="0,0,0" Density="0" />
+            <Weight Epsilon="1,1,1" Mue="1,1,1" Kappa="1,1,1" Sigma="1,1,1" Density="1" />
+        </Material>
+        <Material ID="2" Name="top_prepreg" Isotropy="1">
+            <FillColor R="74" G="236" B="41" a="123" />
+            <EdgeColor R="74" G="236" B="41" a="123" />
+            <Primitives>
+                <Box Priority="0">
+                    <P1 X="0" Y="0" Z="1.4344000000000001" />
+                    <P2 X="4" Y="5" Z="1.5338" />
+                </Box>
+            </Primitives>
+            <Property Epsilon="4.1,4.1,4.1" Mue="1,1,1" Kappa="0.0071868537164501032,0.0071868537164501032,0.0071868537164501032" Sigma="0,0,0" Density="0" />
+            <Weight Epsilon="1,1,1" Mue="1,1,1" Kappa="1,1,1" Sigma="1,1,1" Density="1" />
+        </Material>
+        <Material ID="3" Name="g2_foil_space" Isotropy="1">
+            <FillColor R="205" G="186" B="171" a="123" />
+            <EdgeColor R="205" G="186" B="171" a="123" />
+            <Primitives>
+                <Box Priority="0">
+                    <P1 X="0" Y="0" Z="0.13440000000000002" />
+                    <P2 X="4" Y="5" Z="0.15190000000000003" />
+                </Box>
+            </Primitives>
+            <Property Epsilon="4.6,4.6,4.6" Mue="1,1,1" Kappa="0.008063299291626946,0.008063299291626946,0.008063299291626946" Sigma="0,0,0" Density="0" />
+            <Weight Epsilon="1,1,1" Mue="1,1,1" Kappa="1,1,1" Sigma="1,1,1" Density="1" />
+        </Material>
+        <Material ID="4" Name="g1_foil_space" Isotropy="1">
+            <FillColor R="242" G="251" B="227" a="123" />
+            <EdgeColor R="242" G="251" B="227" a="123" />
+            <Primitives>
+                <Box Priority="0">
+                    <P1 X="0" Y="0" Z="1.4169" />
+                    <P2 X="4" Y="5" Z="1.4344000000000001" />
+                </Box>
+            </Primitives>
+            <Property Epsilon="4.6,4.6,4.6" Mue="1,1,1" Kappa="0.008063299291626946,0.008063299291626946,0.008063299291626946" Sigma="0,0,0" Density="0" />
+            <Weight Epsilon="1,1,1" Mue="1,1,1" Kappa="1,1,1" Sigma="1,1,1" Density="1" />
+        </Material>
+        <Metal ID="5" Name="top_in">
+            <FillColor R="70" G="124" B="194" a="255" />
+            <EdgeColor R="70" G="124" B="194" a="255" />
+            <Primitives>
+                <Box Priority="10">
+                    <P1 X="1.92" Y="0" Z="1.5338" />
+                    <P2 X="2.08" Y="5" Z="1.5688" />
+                </Box>
+            </Primitives>
+        </Metal>
+        <Metal ID="6" Name="top_gnd">
+            <FillColor R="84" G="248" B="27" a="255" />
+            <EdgeColor R="84" G="248" B="27" a="255" />
+            <Primitives>
+                <Box Priority="10">
+                    <P1 X="0" Y="0" Z="1.5338" />
+                    <P2 X="1.68" Y="4.8000000000000007" Z="1.5688" />
+                </Box>
+                <Box Priority="10">
+                    <P1 X="2.32" Y="0" Z="1.5338" />
+                    <P2 X="4" Y="4.9" Z="1.5688" />
+                </Box>
+                <Box Priority="10">
+                    <P1 X="0" Y="4.8000000000000007" Z="1.5338" />
+                    <P2 X="1.64" Y="4.9" Z="1.5688" />
+                </Box>
+                <Box Priority="10">
+                    <P1 X="0" Y="4.9" Z="1.5338" />
+                    <P2 X="1.52" Y="5" Z="1.5688" />
+                </Box>
+                <Box Priority="10">
+                    <P1 X="3.333333333333333" Y="4.9" Z="1.5338" />
+                    <P2 X="4" Y="5" Z="1.5688" />
+                </Box>
+                <Box Priority="10">
+                    <P1 X="2.7199999999999998" Y="4.9" Z="1.5338" />
+                    <P2 X="2.9333333333333331" Y="5" Z="1.5688" />
+                </Box>
+            </Primitives>
+        </Metal>
+        <Metal ID="7" Name="g1_gnd">
+            <FillColor R="232" G="231" B="141" a="255" />
+            <EdgeColor R="232" G="231" B="141" a="255" />
+            <Primitives>
+                <Box Priority="10">
+                    <P1 X="0" Y="0" Z="1.4169" />
+                    <P2 X="4" Y="5" Z="1.4344000000000001" />
+                </Box>
+            </Primitives>
+        </Metal>
+        <Metal ID="8" Name="via_pec">
+            <FillColor R="118" G="90" B="46" a="255" />
+            <EdgeColor R="118" G="90" B="46" a="255" />
+            <Primitives>
+                <Cylinder Priority="11" Radius="0.305">
+                    <P1 X="0.999920000000003" Y="1.1998900000000035" Z="0" />
+                    <P2 X="0.999920000000003" Y="1.1998900000000035" Z="1.5688" />
+                </Cylinder>
+            </Primitives>
+        </Metal>
+        <LumpedElement ID="9" Name="port_resist_1" Direction="2" Caps="1" R="50" LEtype="0">
+            <FillColor R="99" G="51" B="159" a="255" />
+            <EdgeColor R="99" G="51" B="159" a="255" />
+            <Primitives>
+                <Box Priority="20">
+                    <P1 X="1.96" Y="0.4" Z="1.4344000000000001" />
+                    <P2 X="2.04" Y="0.6" Z="1.5338" />
+                </Box>
+            </Primitives>
+        </LumpedElement>
+        <ProbeBox ID="10" Name="port_ut_1" Visible="0" Number="0" Type="0" Weight="-1" NormDir="-1" StartTime="0" StopTime="0">
+            <FillColor R="201" G="154" B="102" a="255" />
+            <EdgeColor R="201" G="154" B="102" a="255" />
+            <Primitives>
+                <Box Priority="0">
+                    <P1 X="2" Y="0.5" Z="1.4344000000000001" />
+                    <P2 X="2" Y="0.5" Z="1.5338" />
+                </Box>
+            </Primitives>
+        </ProbeBox>
+        <ProbeBox ID="11" Name="port_it_1" Visible="0" Number="0" Type="1" Weight="1" NormDir="2" StartTime="0" StopTime="0">
+            <FillColor R="50" G="13" B="183" a="255" />
+            <EdgeColor R="50" G="13" B="183" a="255" />
+            <Primitives>
+                <Box Priority="0">
+                    <P1 X="1.96" Y="0.4" Z="1.4841000000000002" />
+                    <P2 X="2.04" Y="0.6" Z="1.4841000000000002" />
+                </Box>
+            </Primitives>
+        </ProbeBox>
+        <LumpedElement ID="12" Name="port_resist_2" Direction="2" Caps="1" R="50" LEtype="0">
+            <FillColor R="49" G="88" B="163" a="255" />
+            <EdgeColor R="49" G="88" B="163" a="255" />
+            <Primitives>
+                <Box Priority="20">
+                    <P1 X="1.96" Y="4.4" Z="1.4344000000000001" />
+                    <P2 X="2.04" Y="4.6" Z="1.5338" />
+                </Box>
+            </Primitives>
+        </LumpedElement>
+        <Excitation ID="13" Name="port_excite_2" Number="0" Enabled="1" Frequency="0" Delay="0" Type="0" Excite="0,0,-1" PropDir="0,0,0">
+            <FillColor R="90" G="37" B="93" a="255" />
+            <EdgeColor R="90" G="37" B="93" a="255" />
+            <Primitives>
+                <Box Priority="20">
+                    <P1 X="1.96" Y="4.4" Z="1.4344000000000001" />
+                    <P2 X="2.04" Y="4.6" Z="1.5338" />
+                </Box>
+            </Primitives>
+            <Weight X="1" Y="1" Z="1" />
+        </Excitation>
+        <ProbeBox ID="14" Name="port_ut_2" Visible="0" Number="0" Type="0" Weight="-1" NormDir="-1" StartTime="0" StopTime="0">
+            <FillColor R="5" G="23" B="88" a="255" />
+            <EdgeColor R="5" G="23" B="88" a="255" />
+            <Primitives>
+                <Box Priority="0">
+                    <P1 X="2" Y="4.5" Z="1.4344000000000001" />
+                    <P2 X="2" Y="4.5" Z="1.5338" />
+                </Box>
+            </Primitives>
+        </ProbeBox>
+        <ProbeBox ID="15" Name="port_it_2" Visible="0" Number="0" Type="1" Weight="1" NormDir="2" StartTime="0" StopTime="0">
+            <FillColor R="233" G="94" B="212" a="255" />
+            <EdgeColor R="233" G="94" B="212" a="255" />
+            <Primitives>
+                <Box Priority="0">
+                    <P1 X="1.96" Y="4.4" Z="1.4841000000000002" />
+                    <P2 X="2.04" Y="4.6" Z="1.4841000000000002" />
+                </Box>
+            </Primitives>
+        </ProbeBox>
+    </Properties>
+</ContinuousStructure>

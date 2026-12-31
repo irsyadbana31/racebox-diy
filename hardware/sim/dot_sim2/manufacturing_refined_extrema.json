@@ -1,0 +1,53 @@
+[
+  {
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_substrate_mm": 0.0305,
+    "mask_over_cu_mm": 0.0152,
+    "rf_z": 49.04142484949895,
+    "rf_eeff": 3.194772403960703,
+    "launch_z": 49.582700222112386,
+    "launch_eeff": 3.2379624387697863,
+    "usb_zdiff": 82.58504485887555,
+    "usb_eeff": 3.0630033307275633,
+    "grid_mm": 0.005,
+    "coarse_index": 0
+  },
+  {
+    "h_mm": 0.08946,
+    "cu_mm": 0.042,
+    "etch_factor": 1.2,
+    "dk": 4.3,
+    "mask_er": 3.8,
+    "mask_substrate_mm": 0.035,
+    "mask_over_cu_mm": 0.03,
+    "rf_z": 41.65504279647362,
+    "rf_eeff": 3.4000974858107047,
+    "launch_z": 42.197151924641005,
+    "launch_eeff": 3.4506334377872263,
+    "usb_zdiff": 67.92734493267662,
+    "usb_eeff": 3.2621634357018654,
+    "grid_mm": 0.005,
+    "coarse_index": 32
+  },
+  {
+    "h_mm": 0.10934,
+    "cu_mm": 0.028,
+    "etch_factor": 0.8,
+    "dk": 3.9,
+    "mask_er": 3.5,
+    "mask_substrate_mm": 0.025,
+    "mask_over_cu_mm": 0.01,
+    "rf_z": 60.434371148855085,
+    "rf_eeff": 2.999908888306247,
+    "launch_z": 60.932025460846326,
+    "launch_eeff": 3.0315048399261264,
+    "usb_zdiff": 105.49216105686384,
+    "usb_eeff": 2.8853664420443828,
+    "grid_mm": 0.005,
+    "coarse_index": 33
+  }
+]

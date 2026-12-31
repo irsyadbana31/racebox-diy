@@ -1,0 +1,19 @@
+{
+  "steps": 45580,
+  "decay_db": -46.4,
+  "solver_mesh": [
+    78,
+    71,
+    50
+  ],
+  "solver_cells": 276900,
+  "dt_fs": 36.2736,
+  "solver_runtime_s": 325.725,
+  "unused_primitive_count": 0,
+  "max_port_ut": {
+    "port_ut_1": 0.000911794180865,
+    "port_ut_2": 0.000900013168575
+  },
+  "source_config": "/workspace/scratch/61412d7b33e4/sim2-dev/repos/racebox-diy/hardware/sim/dot_sim2/runs/cpwg_fine_air_er3.8/p1/config.json",
+  "engine": "cpu"
+}

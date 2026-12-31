@@ -1,0 +1,83 @@
+# RaceBox Phase 5.5 — Dot VM simulation #2 handoff / save-state
+
+**This document is being maintained alongside the simulation. As of this checkpoint, full-board RF is running; it is not a completed release.** Owner explicitly approved a separate interim checkpoint push now, followed by the final full-board RF result commit on `origin/main`. Scope `hardware/sim/` only. No PCB / EasyEDA / BOM updates or orders. Fabrication remains held until owner review and appropriate qualification.
+
+## 1. Reproducible source and environment
+
+- RaceBox HEAD `de9bbce9c6498d1b904383134ec1d337f1aa1c80`; original Phase 5.5 Gerber SHA-256 `fa926679e1f398e663413d14e66222c4e6715e5aeb776de3c4e818369739c802`. Source `hardware/output/pcb1-phase5.5-tuned-20261231/Gerber_PCB1.zip`. Read root AGENTS.md and `hardware/sim/SIM2_HANDOFF.md`. Note root agent router's archived Phase 4.3 pointers do not override owner's explicit tuned Phase 5.5 ticket.
+- Dot VM observed Debian 13 x86_64, 9 logical CPU cores, 9.7 GiB RAM, no swap, ~60 GiB workspace free initially, no sudo; ephemeral local runtime. One measured 2s FDTD workload sample: CPU steal 3.4%, busy ~85.4%; samples not a continuous guarantee. Prior VPS handoff steal ~80% is prior-run comparison only. User-space compiler GCC 14.2.0, source build release mode with Ninja/CMake, no GUI.
+- openEMS-Project `f8375530ec6d85354495374125715657cde32a17`, openEMS `016ae1362eaaaeac8c166a1810144afb3f824927`, CSXCAD `4cddef46e664c54f1f52dcc203c4e61a82565639`, fparser `4b9c845b449b520c4b8c5f23c74cd04820084f81`, gerber2ems `487f5478ff29cb54a08aacdbd948753000ba0773`. Native openEMS 016ae13, CSXCAD 4cddef4, HDF5 1.14.5, TinyXML 2.6.2, Boost 1.83, zlib 1.3.1. Python venv openEMS 0.37.0.post1.dev1+g016ae1362, CSXCAD 0.8.0.post1.dev1+g4cddef46e, Gerbonara 1.6.3, scikit-rf 2.3.0. `dot_sim2/evidence/source-refs.txt`, compiler logs and `python-requirements.txt` record exact inputs. Debian dev packages extracted into writable prefix, no sudo. `rebuild_toolchain.sh` reconstructs source build; source commits pinned, package indexes/current published packages may change. Solver data not borrowed from old handoff.
+- Default compressed SSE engine measured ~110–180 MC/s and 50–80 steps/s on the 2.21M-cell first crop. New source CPU AVX2 temporal-blocked engine reached ~650 MC/s/~440 steps/s on ~1.49M crop, and ~700–845 MC/s/~60–75 steps/s on full board 11.31M cells in initial observation. Per-run stats are in logs. CPUs sampled, not a fixed throughput promise.
+- gerber2ems source was built and CLI started. Stock parser independently failed against GTL with macro `IndexError` and GBL with empty contour `IndexError`. Do not label direct Gerbonara/openEMS results as native gerber2ems solver output.
+
+## 2. Geometry and corrected ground classification
+
+`geometry.py`: Gerbonara primitives converted to Shapely polygons (1 µm max arc chord error), Boolean fill/polarity, separate copper and soldermask layers. Source Gerber measurement results `gerber_measurements.json`, `port_lumped_geometry_check.json`. `ground_network.py`: whole-board copper connected components across all four layers joined at centers of actual plated holes; GND seed roots from named FlyingProbeTesting pads; non-GND root conflicts rejected. 788 plated drill records across two drill exports include duplicates; 125 unique GND holes, 123 stitching vias + 2 plated through holes. All 125 touch all four ground layers, one graph ground root, no named-net conflict. **The via (115.694,49.072) mm is CHIP_EN, not GND. LCD_CS at (25,41.8) mm is LCD_CS, not GND.** USB DP/DM independently classified not GND. Initial handoff 13 RF vias actually includes one CHIP_EN; new model has 12 actual GND holes within RF ROI and whole-board verified 125. LCD_CS is discretized as separate floating named conductor in USB model; never added to GND. Actual PTH graph is neither guessed via count nor geographic polygon seed.
+
+## 3. Model and assumptions
+
+- The current fidelity path is `full_model.py` only: board-wide actual GND planes, genuine ground vias from drill and FPT graph, no artificial via stitching. RF includes actual selected four top copper nets ANT/AC/IN/BIAS and the exact seven lumped component positions/model in `model.py`. J2 port G1 antipad preserved, G2 reference; U4 G1 reference; 50 Ω ports. USB intended separate 4 excitation ports at requested crop reference planes, actual grounded global copper, DP/DM and nearby LCD_CS distinct. No unrelated net grounded.
+- Both RF comparison meshes use identical geometry and material assumptions: 35 µm outer copper, 17.5 µm nominal inner (user specified, JLC calculator notes finished 15.2 µm; discrepancy documented), 99.4 µm prepreg Dk 4.1, 1.265 mm core Dk 4.6, tanδ .020. D7 0.1 pF, L4 27 nH || 0.32462 pF || 3 kΩ (SRF 1.7 GHz assumption), C21 100 nF ideal, C15 100 pF ideal, pi resistors 300/18/300 Ω. Real package S-data and ESL unknown. Top/bottom soldermask from Boolean Gerber openings, step-conformal thickness 30.5 µm on exposed substrate /15.2 µm above copper, Er3.8, not uniform box. PML_12, ~16.5 mm XY and 9.3 mm Z pre-PML air. End criterion 1e-4 (-40 dB total energy), max 300k steps.
+- Remaining approximations: finite Cartesian sampling of actual shape; PEC copper (3D conductor/roughness loss absent), actual vias represented by solid PEC equivalent, assumed 25 µm plating and grid quantization, max medium far-field via center displacement 1.21 mm, near RF much finer (all offsets in config). Contract R8 outline, omitted NPTH and unrelated non-GND copper/networks; CHIP_EN omitted (not grounded); floating LCD_CS termination unknown. Soldermask aperture shape and coating thickness discretized; exact real topographic soldermask conformality and registration not measured. Dielectric loss equivalent conductivity calibrated at a single reference f, no dispersive vendor Dk. Ideal lumped components and source/load ports; no full connector/coax/antenna package model. PCB release cannot rely on incomplete solver evidence; independent 2D and ABCD screening separately labeled.
+
+## 4. Mesh execution ledger
+
+| Run | Solver cells | dt fs | Steps | Energy decay dB | Runtime (solver) | Disposition |
+|---|---:|---:|---:|---:|---:|---|
+| Initial RF crop medium, P1 | 2,211,632 | 43.10 | ~50k | fluctuating −28…−32 | ~14 min before interrupted | nonconverged, superseded; included wrong CHIP_EN via from handoff |
+| Initial fine crop setup | 3,705,988 | 40.55 | 0 | — | setup only | superseded |
+| Cropped CPWG bare P1 | 276,900 | 36.2736 | 45,580 | −46.40 | 325.725 s | converged, standalone diagnostic, not final fullboard |
+| Cropped CPWG bare P2 | 276,900 | 36.2736 | 45,580 | −46.41 | 328.958 s | converged, standalone diagnostic |
+| Compact synthetic stitch RF P1 | 1,491,639 | 42.5447 | 112,096 | −40.88 (single threshold crossing after oscillatory plateau) | 256.154 s | superseded: owner rejected artificial ground approximation |
+| Fullboard RF first attempt | 10.50M (339×413×75) | 21.14 | setup/start | invalid unused primitive warnings | stopped | rejected |
+| Fullboard RF corrected medium mask | 11,310,300 (354×426×75) | 21.1827 | P1 running | pending | pending | preflight zero unused/touch, CPU AVX2 |
+| Fullboard RF fine mask | 16,983,792 (406×504×83) | 20.4028 | 0 | — | 83.17 s setup | setup pass zero unused/touch; solve pending |
+| Fullboard USB medium mask | 6,223,425 (491×169×75) | 23.5678 | 0 | — | 29.20 s setup | setup pass zero unused; DP/DM/LCD_CS each one connected part, zero GND touch |
+
+The first crop and synthetic stitch are deliberately not validated as current RF model. A single late dip below criterion after long oscillation is not used as evidence of revised model convergence. See raw logs, `config.json` and `validated.json` (the latter only for completed/gated runs). Both CPWG ports amplitude <0.001 V, reciprocity complex delta 1.57e-6. USB medium mask setup completed; independent port solves remain pending. `SIM2_OPENEMS_REPORT.md` includes nominal/air/2D/JLC comparison and explicit manufacturing corners.
+
+## 5. Exact reproduction commands
+
+From repo checkout on Debian 13, use a **writable** user-space prefix outside the repo (not /usr, no sudo):
+
+```sh
+export SIM2_DEV_ROOT=/path/to/writable/sim2-dev
+cd /path/to/racebox-diy
+bash hardware/sim/dot_sim2/rebuild_toolchain.sh
+export PATH="$SIM2_DEV_ROOT/prefix/bin:$SIM2_DEV_ROOT/venv/bin:$PATH"
+export LD_LIBRARY_PATH="$SIM2_DEV_ROOT/prefix/lib:$SIM2_DEV_ROOT/debroot/usr/lib/x86_64-linux-gnu"
+export OPENBLAS_NUM_THREADS=1 MPLCONFIGDIR="$SIM2_DEV_ROOT/mpl-cache" XDG_CACHE_HOME="$SIM2_DEV_ROOT/cache"
+mkdir -p "$XDG_CACHE_HOME"
+cd hardware/sim/dot_sim2
+python geometry.py
+python ground_network.py
+python field2d.py
+python manufacturing.py
+python manufacturing_refine.py
+python rf_sensitivity.py
+# Actual current full-board solver runs. Save stdout/stderr separately for each; validate before postprocess.
+python full_model.py rf --port 1 --threads 8 > evidence/fullboard_rf_medium_mask_er3.8-p1.log 2>&1
+python validate_run.py runs/fullboard_rf_medium_mask_er3.8/p1 evidence/fullboard_rf_medium_mask_er3.8-p1.log
+python full_model.py rf --port 2 --threads 8 > evidence/fullboard_rf_medium_mask_er3.8-p2.log 2>&1
+python validate_run.py runs/fullboard_rf_medium_mask_er3.8/p2 evidence/fullboard_rf_medium_mask_er3.8-p2.log
+for p in 1 2; do
+  python full_model.py rf --fine --port "$p" --threads 8 > "evidence/fullboard_rf_fine_mask_er3.8-p$p.log" 2>&1
+  python validate_run.py "runs/fullboard_rf_fine_mask_er3.8/p$p" "evidence/fullboard_rf_fine_mask_er3.8-p$p.log"
+done
+for p in 1 2; do python full_model.py rf --air --port "$p" --threads 8 > "evidence/fullboard_rf_medium_air_er3.8-p$p.log" 2>&1; python validate_run.py "runs/fullboard_rf_medium_air_er3.8/p$p" "evidence/fullboard_rf_medium_air_er3.8-p$p.log"; done
+for p in 1 2 3 4; do python full_model.py usb --port "$p" --threads 8 > "evidence/fullboard_usb_medium_mask_er3.8-p$p.log" 2>&1; python validate_run.py "runs/fullboard_usb_medium_mask_er3.8/p$p" "evidence/fullboard_usb_medium_mask_er3.8-p$p.log"; done
+for p in 1 2 3 4; do python full_model.py usb --air --port "$p" --threads 8 > "evidence/fullboard_usb_medium_air_er3.8-p$p.log" 2>&1; python validate_run.py "runs/fullboard_usb_medium_air_er3.8/p$p" "evidence/fullboard_usb_medium_air_er3.8-p$p.log"; done
+python postprocess.py
+# Or use the continuation driver, which skips validated outputs and refuses to overwrite an existing unvalidated run.
+bash run_full.sh
+```
+
+Separate original crop diagnostic rerun (not approved full-board): `OPENEMS_ENGINE=cpu python model.py cpwg --fine --air --port 1 --threads 1`, repeat port 2, validate logs then postprocess. The `--stitch` option is preserved in older experimental `model.py` solely for traceability; **do not use on current full-board ticket**. `run_all.sh` refers to retired crop experiment and is not the current driver. Do not overwrite archived output or mix mesh models. `--setup-only` writes config/geometry and may generate empty probe headers; archive that directory before actual solve. Every run is simulated, not measured hardware.
+
+## 6. Artifact inventory
+
+- `SIM2_OPENEMS_REPORT.md` — current interim/final quantitative report; `SIM2_DOT_HANDOFF.md` this file; `SIM2_DOT_REVIEW_CHECKPOINT.zip` early checkpoint (explicitly interim).
+- `dot_sim2/{geometry,ground_network,full_model,model,field2d,manufacturing,rf_sensitivity,validate_run,postprocess}.py`; `rebuild_toolchain.sh`, `run_full.sh`, retired `run_all.sh` for provenance only.
+- `gerber_measurements.json`, `ground_network_check.json`, `port_lumped_geometry_check.json`, `gerber_geometry/fullground_vias.json`; generated WKB and original Gerber extraction can be rebuilt, raw duplicates not needed in Git.
+- `field2d_new.json`, `field2d_air_2p5um.json`, `manufacturing_corners.json`, `manufacturing_refined_extrema.json`, `manufacturing_extrema_2p5um.json`, `mask_registration.json`, `usb_candidate_sensitivity.json`, `rf_sensitivity.json` independent estimates. `results/` contains only validated complete matrix Touchstone and plots; invalid/incomplete runs deliberately excluded from release results.
+- `evidence/` raw toolchain and solver logs, source refs, Python version lock; `runs/*/p*/config.json`, `geometry.xml`, `validated.json`, `waves.npz` where valid, raw probe files as needed. `et`, `ht`, temporary Gerber copies, compiled libraries, Python caches, and GitHub auth are not source artifacts. Never stage secrets or board files.

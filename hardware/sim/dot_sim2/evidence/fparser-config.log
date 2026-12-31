@@ -1,0 +1,20 @@
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Warning (deprecated) at CMakeLists.txt:47 (remove):
+  The 'remove' command has been superseded.  Use 'list(REMOVE_ITEM)' instead.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    CMAKE_LIBRARY_PATH
+
+
+-- Build files have been written to: /workspace/scratch/61412d7b33e4/sim2-dev/build/fparser

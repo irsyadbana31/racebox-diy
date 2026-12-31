@@ -1,0 +1,47 @@
+[
+  {
+    "dx_mm": -0.025,
+    "dy_mm": -0.025,
+    "straight_trace_overlap_opening_mm2": 0.0
+  },
+  {
+    "dx_mm": -0.025,
+    "dy_mm": 0,
+    "straight_trace_overlap_opening_mm2": 0.0
+  },
+  {
+    "dx_mm": -0.025,
+    "dy_mm": 0.025,
+    "straight_trace_overlap_opening_mm2": 0.0
+  },
+  {
+    "dx_mm": 0,
+    "dy_mm": -0.025,
+    "straight_trace_overlap_opening_mm2": 0.0
+  },
+  {
+    "dx_mm": 0,
+    "dy_mm": 0,
+    "straight_trace_overlap_opening_mm2": 0.0
+  },
+  {
+    "dx_mm": 0,
+    "dy_mm": 0.025,
+    "straight_trace_overlap_opening_mm2": 0.0
+  },
+  {
+    "dx_mm": 0.025,
+    "dy_mm": -0.025,
+    "straight_trace_overlap_opening_mm2": 0.0
+  },
+  {
+    "dx_mm": 0.025,
+    "dy_mm": 0,
+    "straight_trace_overlap_opening_mm2": 0.0
+  },
+  {
+    "dx_mm": 0.025,
+    "dy_mm": 0.025,
+    "straight_trace_overlap_opening_mm2": 0.0
+  }
+]

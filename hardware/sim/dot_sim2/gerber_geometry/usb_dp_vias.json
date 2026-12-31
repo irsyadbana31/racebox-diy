@@ -1,0 +1,14 @@
+[
+  {
+    "x_mm": 14.5,
+    "y_mm": 33.05,
+    "drill_mm": 0.24892,
+    "source": "Drill_PTH_Through_Via.DRL",
+    "layers": [
+      "bottom",
+      "g1",
+      "g2",
+      "top"
+    ]
+  }
+]
