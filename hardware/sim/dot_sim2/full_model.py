@@ -64,14 +64,14 @@ def mesh(kind,fine,mask):
  lower=-.0152 if mask else 0; upper=ztop+.0152 if mask else ztop
  pad=np.cumsum([.04,.065,.1,.15,.23,.35,.5,.7,1.,1.4,2.,2.8,3.5,4.,4.,4.,4.,4.,4.,4.,4.,4.,4.,4.]); z=np.array(sorted(set(np.r_[z,lower-pad,upper+pad])))
  return x,y,z,(zb,zg2,zg2t,zg1,zg1t,zt,ztop)
-def build(kind,fine,mask,er,excite,threads,setup_only=False):
+def build(kind,fine,mask,er,excite,threads,setup_only=False,max_steps=300000,run_tag=""):
  from CSXCAD import ContinuousStructure
  from openEMS import openEMS
  x,y,z,zs=mesh(kind,fine,mask);zb,zg2,zg2t,zg1,zg1t,zt,ztop=zs; labels,vias=geometry(kind)
- name=f'fullboard_{kind}_{"fine" if fine else "medium"}_{"mask" if mask else "air"}_er{er:g}';path=OUT/name/f'p{excite}';path.mkdir(parents=True,exist_ok=True)
+ name=f'fullboard_{kind}_{"fine" if fine else "medium"}_{"mask" if mask else "air"}_er{er:g}';name += ('_'+run_tag) if run_tag else '';path=OUT/name/f'p{excite}';path.mkdir(parents=True,exist_ok=True)
  csx=ContinuousStructure(); g=csx.GetGrid();g.SetDeltaUnit(1e-3)
  for a,k in zip([x,y,z],'xyz'):g.AddLine(k,a)
- F=openEMS(NrTS=300000,EndCriteria=1e-4);F.SetCSX(csx);F.SetGaussExcite(1.75e9,1.5e9);F.SetBoundaryCond(['PML_12']*6)
+ F=openEMS(NrTS=max_steps,EndCriteria=1e-4);F.SetCSX(csx);F.SetGaussExcite(1.75e9,1.5e9);F.SetBoundaryCond(['PML_12']*6)
  fref=1.57542e9 if kind=='rf' else 1e9; board=ras(BOARD,x,y)
  for i,(k,e,a,b) in enumerate([('bottom_prepreg',4.1,zb,zg2),('core',4.6,zg2t,zg1),('top_prepreg',4.1,zg1t,zt),('g2_foil_space',4.6,zg2,zg2t),('g1_foil_space',4.6,zg1,zg1t)]):
   m=csx.AddMaterial(k,epsilon=e,kappa=2*np.pi*fref*8.8541878128e-12*e*.02);place(m,board,x,y,a,b,i%2)
@@ -115,11 +115,18 @@ def build(kind,fine,mask,er,excite,threads,setup_only=False):
   port(1,(112.3,66.7),(112.7,67.1),zg2t,zt);port(2,(111.4,48.25),(111.8,48.55),zg1t,zt)
  else:
   for n,(a,b) in enumerate([((17.45,40.631),(17.55,40.809)),((42.45,40.631),(42.55,40.809)),((17.45,40.251),(17.55,40.429)),((42.45,40.251),(42.55,40.429))],1):port(n,a,b,zg2,zb)
- config={'kind':kind,'fine':fine,'mask':mask,'mask_er':er,'mesh_lines':[len(x),len(y),len(z)],'axis_mm':{'x':x.tolist(),'y':y.tolist(),'z':z.tolist()},'solver_cell_estimate':len(x)*len(y)*len(z),'gates':gates,'actual_ground_holes':len(GVIA),'all_via_quantization':quant,'pml':'PML_12; >=10mm air before PML','excited_port':excite,'approximations':'Board-wide ground and selected RF/USB plus floating LCD_CS metal only (CHIP_EN omitted and never grounded); other nets omitted. Contract R8 outline, NPTH omitted. PEC copper; via solid PEC equivalent with assumed 25um plating and grid quantization; dielectric frequency-fixed loss conductivity; conformal step mask with exact Gerber aperture footprint rasterized, actual thickness discretized. Ideal lumped RLC from handoff; no package S-param/connector model; USB signals cropped per handoff. No artificial vias.'}
+ config={'kind':kind,'fine':fine,'mask':mask,'mask_er':er,'mesh_lines':[len(x),len(y),len(z)],'axis_mm':{'x':x.tolist(),'y':y.tolist(),'z':z.tolist()},'solver_cell_estimate':len(x)*len(y)*len(z),'gates':gates,'actual_ground_holes':len(GVIA),'all_via_quantization':quant,'pml':'PML_12; >=10mm air before PML','excited_port':excite,'max_steps':max_steps,'end_criteria':1e-4,'run_tag':run_tag,'approximations':'Board-wide ground and selected RF/USB plus floating LCD_CS metal only (CHIP_EN omitted and never grounded); other nets omitted. Contract R8 outline, NPTH omitted. PEC copper; via solid PEC equivalent with assumed 25um plating and grid quantization; dielectric frequency-fixed loss conductivity; conformal step mask with exact Gerber aperture footprint rasterized, actual thickness discretized. Ideal lumped RLC from handoff; no package S-param/connector model; USB signals cropped per handoff. No artificial vias.'}
  (path/'config.json').write_text(json.dumps(config,indent=2));print('CONFIG',name,config['solver_cell_estimate'],gates,flush=True);csx.Write2XML(str(path/'geometry.xml'));t=time.monotonic();F.Run(str(path),cleanup=False,setup_only=setup_only,numThreads=threads,engine='cpu',verbose=2,dump_statistics=True);config['runtime_s']=time.monotonic()-t;(path/'config.json').write_text(json.dumps(config,indent=2))
  if not setup_only:
   f=np.unique(np.r_[np.linspace(1e9,2.5e9,301) if kind=='rf' else np.linspace(.1e9,2.5e9,241),[1.559e9,1.57542e9,1.61e9,1.7e9]])
   for p in ports:p.CalcPort(str(path),f,ref_impedance=50)
   np.savez(path/'waves.npz',f=f,s=np.array([p.uf_ref/ports[excite-1].uf_inc for p in ports]),u=np.array([p.uf_tot for p in ports]),i=np.array([p.if_tot for p in ports]))
 if __name__=='__main__':
- p=argparse.ArgumentParser();p.add_argument('kind',choices=['rf','usb']);p.add_argument('--fine',action='store_true');p.add_argument('--air',action='store_true');p.add_argument('--er',type=float,default=3.8);p.add_argument('--port',type=int,default=1);p.add_argument('--threads',type=int,default=8);p.add_argument('--setup-only',action='store_true');a=p.parse_args();build(a.kind,a.fine,not a.air,a.er,a.port,a.threads,a.setup_only)
+ p=argparse.ArgumentParser();p.add_argument('kind',choices=['rf','usb']);p.add_argument('--fine',action='store_true');p.add_argument('--air',action='store_true');p.add_argument('--er',type=float,default=3.8);p.add_argument('--port',type=int,default=1);p.add_argument('--threads',type=int,default=8);p.add_argument('--setup-only',action='store_true');p.add_argument('--max-steps',type=int,default=300000);p.add_argument('--run-tag',default='');a=p.parse_args()
+ if a.max_steps<1 or (a.run_tag and not a.run_tag.replace('_','').isalnum()):p.error('invalid step cap or run tag')
+ if a.max_steps!=300000 and not a.run_tag:p.error('nonstandard step caps require a distinct --run-tag to preserve prior results')
+ # The controller may pause only future untagged queue runs; already-running solvers are untouched.
+ dev=os.environ.get('SIM2_DEV_ROOT')
+ if dev and (pathlib.Path(dev)/'pause-standard-queue').is_file() and not a.run_tag and not a.setup_only:
+  raise SystemExit('Standard queue paused before starting a new solve. Existing runs are preserved.')
+ build(a.kind,a.fine,not a.air,a.er,a.port,a.threads,a.setup_only,a.max_steps,a.run_tag)

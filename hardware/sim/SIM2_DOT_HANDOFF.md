@@ -86,3 +86,15 @@ Separate original crop diagnostic rerun (not approved full-board): `OPENEMS_ENGI
 ### 2027-01-01 01:30 WIB save-state
 
 Medium RF P1 reached the cap without meeting global decay. Preserve its explicit `nonconverged.json`, raw probes, `waves.npz`, `openEMS_stats.txt`, `openEMS_run_stats.txt` and final solver log for diagnostic review, **not** use in validated S-parameters. No `validated.json` was written. P2 is active. Validator now parses scientific-notation cell counts reported on larger meshes; pass criteria remain unchanged.
+
+### Planned longer-duration RF solve (02:15 WIB)
+
+P1's measured peak energy in successive 1 ns time windows fell from -11.66 dB (2–3 ns), -12.84 (3–4 ns), -14.11 (4–5 ns), -15.80 (5–6 ns), to -16.48 (partial 6–6.35 ns). This is evidence of persistent, slowly decaying energy, not proof of a particular resonant mode or the exact duration required. The 300k-step 6.35 ns record is too short to claim -40 dB. With the same geometry and material assumptions, 1.5M steps allows 31.77 ns on the medium grid, with a roughly 5.8-hour cap at the measured P1 throughput. No weakening of the convergence criterion. Actual runtime can stop earlier if the solver reaches -40 dB; acceptance still requires mesh and port checks.
+
+The running medium P2 is left untouched. To prioritize an extended RF medium run before launching more short-cap meshes, the current continuation queue has a local opt-in pause marker `$SIM2_DEV_ROOT/pause-standard-queue` that gates **future** untagged solver starts only. It is not a heartbeat. Once P2 completes and the old continuation queue is no longer executing any simulation, start:
+
+```sh
+bash hardware/sim/dot_sim2/run_extended.sh medium 1 1500000
+```
+
+The tagged output path is `runs/fullboard_rf_medium_mask_er3.8_long1500000/p1/`; it cannot overwrite the 300k diagnostic. Use the same cap/timing assumptions for ports and the fine mesh if the long medium evidence supports it. Remove the local pause marker before restarting the standard RF/USB driver, only when no extended solve is active. This plan is not a completed solve.
