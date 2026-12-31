@@ -1,6 +1,8 @@
 # RaceBox DIY Compact
 
-The owner approved the [Phase 5.4 canvas](docs/PHASE54_CANVAS_REVIEW.md). Run `make check` against the [current review bundle](hardware/output/pcb1-phase5.4-canvas-20261231/) with the PCB playbook tools installed. **Fabrication remains on hold** pending bench qualification and confirmation of U8 availability.
+Phase 5.5 surgical tuning is complete ([spec](docs/2026-12-31-phase55-spec.md), [status](hardware/phase55/STATUS.md), [review](hardware/output/pcb1-phase5.5-tuned-20261231/REVIEW.md)). Run `make check` against the [Phase 5.5 tuned bundle](hardware/output/pcb1-phase5.5-tuned-20261231/) with the PCB playbook tools installed. **Fabrication remains on hold** pending owner visual sign-off on Top/Bottom/canvas renders, U8 (`C919459`) pilot allocation, POFV/stencil confirmation, and bench qualification.
+
+Prior approved [Phase 5.4 canvas](docs/PHASE54_CANVAS_REVIEW.md) remains at `hardware/output/pcb1-phase5.4-canvas-20261231/`.
 
 The [Phase 5.3 review](docs/PHASE53_REVIEW.md), [exports](hardware/output/archive/pcb1-phase5.3-review-20261230/) and [contract](hardware/interface-contract-phase5.3.json) are archived.
 

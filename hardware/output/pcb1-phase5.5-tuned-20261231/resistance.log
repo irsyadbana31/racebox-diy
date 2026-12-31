@@ -1,0 +1,10 @@
+estimate VBUS J1.A4B9 J1.B4A9 to U2.1 U2.24 mesh mm 0.05 mOhm 20C 17.430 60C 20.170
+estimate BAT_RAW J5.1 to F1.1 mesh mm 0.05 mOhm 20C 0.722 60C 0.836
+estimate BAT_FUSED F1.2 to Q2.2 mesh mm 0.05 mOhm 20C 1.209 60C 1.399
+estimate VBAT_PROT Q3.2 to U2.13 U2.14 mesh mm 0.05 mOhm 20C 13.593 60C 15.730
+estimate VSYS L1.2 to U6.10 U6.11 U6.12 U6.13 mesh mm 0.05 mOhm 20C 9.709 60C 11.235
+estimate VSYS L1.2 to U2.15 U2.16 mesh mm 0.05 mOhm 20C 5.818 60C 6.733
+estimate 3V3_SYS U6.4 U6.5 to U1.2 mesh mm 0.05 mOhm 20C 46.302 60C 53.581
+estimate 3V3_SYS U6.4 U6.5 to U5.5 mesh mm 0.05 mOhm 20C 74.141 60C 85.796
+estimate 3V3_SYS U6.4 U6.5 to U8.2 U8.3 mesh mm 0.05 mOhm 20C 12.019 60C 13.908
+estimate 3V3_SYS U6.4 U6.5 to J3.4 mesh mm 0.05 mOhm 20C 78.017 60C 90.281

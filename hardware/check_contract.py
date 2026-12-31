@@ -100,7 +100,7 @@ def parse_excellon_mm(txt: str):
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--contract", default="hardware/interface-contract.json")
-    ap.add_argument("--export-dir", default="hardware/output/pcb1-phase5.4-canvas-20261231")
+    ap.add_argument("--export-dir", default="hardware/output/pcb1-phase5.5-tuned-20261231")
     ap.add_argument("--tol-mm", type=float, default=0.15)
     ap.add_argument("--strict-enclosure", action="store_true",
                     help="Also fail if enclosure_envelope contains TBD/PARKED fields.")
@@ -125,7 +125,7 @@ def main() -> int:
             errors.append("UNEXPECTED_RAW_CELL_BRANCH")
         required = {"pcb.asc", "schematic.asc", "Gerber_PCB1.zip", "cpl.csv",
                     "bom_jlc.csv", "bom_jlc_smt_only.csv", "prices.csv", "erc.json", "canvas.png"}
-        if contract.get("phase") in ("5.3", "5.4"):
+        if contract.get("phase") in ("5.3", "5.4", "5.5"):
             required.update({"bottom.png", "stock.csv", "pair.json", "smt-cpl.csv", "drc.json"})
             if any(n.startswith(("B_NEG", "DW01_", "FS_MID", "CELL_SNS_")) for n in pins52.values()):
                 errors.append("RETIRED_PROTECTION_NET")
@@ -210,6 +210,7 @@ def main() -> int:
         else:
             missing_lcsc = [
                 r.get("Designator", "?") for r in rows
+                if not (contract.get("phase") == "5.5" and r.get("Designator") == "RT1" and not r.get(lcsc_col))
                 if not re.match(r"^C\d+$", (r.get(lcsc_col) or "").strip())
             ]
             if missing_lcsc:
@@ -241,7 +242,22 @@ def main() -> int:
                     cost = sum(Decimal(r["USD_each"]) * int(r["per_board"]) for r in parts)
                     print(f"[estimate] {tier} lines={len(parts)} placements={qty} USD/board={cost}")
                 full = {ref.strip(): r for r in rows for ref in r["Designator"].split(",")}
-                if contract.get("phase") in ("5.3", "5.4"):
+                stock_rows = rows
+                if contract.get("phase") == "5.5":
+                    spec = contract["phase55"]
+                    stock_rows = smt_rows
+                    fuse = full.get("F1", {})
+                    if any(fuse.get(k) != spec["F1"][k] for k in ("lcsc", "mpn")):
+                        errors.append("F1_DEVICE_MISMATCH")
+                    if full.get("RT1", {}).get("mpn") != spec["RT1"]["manual_mpn"]:
+                        errors.append("RT1_DEVICE_MISMATCH")
+                    caps = [ref for ref, row in full.items()
+                            if row["lcsc"] == spec["parallel_C8"]["lcsc"]
+                            and pins52.get(ref + ".1") == "5V_LCD"
+                            and pins52.get(ref + ".2") == "GND"]
+                    if "C8" not in caps or len(caps) < 2:
+                        errors.append("MISSING_LCD_PARALLEL_CAP")
+                if contract.get("phase") in ("5.3", "5.4", "5.5"):
                     d9 = full.get("D9", {})
                     if (d9.get("lcsc"), d9.get("mpn"), d9.get("footprint")) != (
                         "C391389", "BAS116WS_R1_00001", "SOD-323_L1.9-W1.3-LS2.5-RD"
@@ -250,7 +266,7 @@ def main() -> int:
                     with (root / "stock.csv").open(newline="") as f:
                         stock = list(csv.DictReader(f))
                     if sorted((r["lcsc"], r["catalog_mpn"], r["quantity"]) for r in stock) != sorted(
-                        (r["lcsc"], r["mpn"], r["quantity"]) for r in rows
+                        (r["lcsc"], r["mpn"], r["quantity"]) for r in stock_rows
                     ) or any(int(r["stock"]) <= 0 for r in stock):
                         errors.append("STOCK_SNAPSHOT_MISMATCH_OR_OOS")
                 for r in rows + smt_rows:
@@ -366,6 +382,32 @@ def main() -> int:
                 fpt = json.loads(z.read("FlyingProbeTesting.json").decode("utf-8"))
                 pf = fpt["pins"]["fields"]
                 pins = [dict(zip(pf, r)) for r in fpt["pins"]["rows"]]
+                if contract.get("phase") == "5.5":
+                    land = contract["phase55"]["F1"]["land_pattern_mm"]
+                    pair = sorted((p for p in pins if p["PIN_NAME"].startswith("F1_")),
+                                  key=lambda p: p["PIN_NAME"])
+                    if [p["PIN_NAME"] for p in pair] != ["F1_1", "F1_2"]:
+                        errors.append("F1_PAD_COUNT_OR_NUMBER")
+                    else:
+                        a, b = pair
+                        angle = math.atan2(b["PIN_Y"] - a["PIN_Y"], b["PIN_X"] - a["PIN_X"])
+                        pitch = math.hypot(b["PIN_X"] - a["PIN_X"], b["PIN_Y"] - a["PIN_Y"]) * 0.0254
+                        lengths = []
+                        for p in pair:
+                            delta = math.radians(p["PAD_ANGLE"] or 0) - angle
+                            x, y = p["PAD_SIZEX"] * 0.0254, p["PAD_SIZEY"] * 0.0254
+                            if abs(math.sin(delta)) > abs(math.cos(delta)):
+                                x, y = y, x
+                            lengths.append(x)
+                            # Allow 0.005 mm for CAD export rounding only.
+                            if (p["PAD_SHAPE"] != "R" or p["LAYER"] != "T" or p["PIN_TYPE"] != "SMD"
+                                    or abs(math.sin(2 * delta)) > 0.002
+                                    or abs(x - land["along_axis"]) > 0.005
+                                    or abs(y - land["transverse"]) > 0.005):
+                                errors.append(f"F1_LAND_MISMATCH {p['PIN_NAME']} {x:.3f} x {y:.3f} mm")
+                        gap = pitch - sum(lengths) / 2
+                        if abs(gap - land["inner_gap"]) > 0.005:
+                            errors.append(f"F1_GAP_MISMATCH {gap:.3f} mm")
                 if "sense_nets" in contract:
                     probe = {p["PIN_NAME"].replace("_", "."): p["NET_NAME"] for p in pins}
                     groups = defaultdict(set)

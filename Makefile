@@ -1,4 +1,4 @@
-EXPORT_DIR ?= hardware/output/pcb1-phase5.4-canvas-20261231
+EXPORT_DIR ?= hardware/output/pcb1-phase5.5-tuned-20261231
 CONTRACT   ?= hardware/interface-contract.json
 WIDTH_MM   ?= 132.0
 HEIGHT_MM  ?= 68.0

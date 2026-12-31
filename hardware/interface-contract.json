@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "RaceBox DIY MyChron6",
-  "phase": "5.4",
-  "frozen_date": null,
-  "source": "hardware/output/pcb1-phase5.4-canvas-20261231",
+  "phase": "5.5",
+  "frozen_date": "2026-12-31",
+  "source": "hardware/output/pcb1-phase5.5-tuned-20261231",
   "board": {
     "width_mm": 132.0,
     "height_mm": 68.0,
@@ -11,8 +11,8 @@
     "layers": 4,
     "stackup": "JLC04161H-3313",
     "smt_side": "T",
-    "expected_total_components": 143,
-    "expected_smt_components": 135,
+    "expected_total_components": 157,
+    "expected_smt_components": 146,
     "dnp_refs": [
       "BT1",
       "J2",
@@ -21,7 +21,10 @@
       "TP1",
       "TP2",
       "U1",
-      "RT1"
+      "RT1",
+      "FID1",
+      "FID2",
+      "FID3"
     ],
     "manual_bom_refs": [
       "RT1"
@@ -334,12 +337,16 @@
     "mounting_style": "PARKED",
     "max_component_height_top_mm": "TBD"
   },
-  "status": "fabrication hold",
+  "status": "spec locked, fabrication and shipping hold",
   "bench_tests": [
     "Antenna bias startup/load-release peaks",
     "CR1220 cold-voltage qualification",
     "Cell simulator startup, overcharge, cutoff, reversal and USB hot-plug qualification",
-    "Cell-contact RT1 thermal response and charger cutoff"
+    "Cell-contact RT1 thermal response and charger cutoff",
+    "Reverse cell with USB isolation using a current-limited simulator",
+    "L1/L2 thermal and saturation qualification",
+    "VBUS four-wire resistance and loaded voltage drop",
+    "MAX17048 shutdown, residual drain and USB recovery"
   ],
   "sense_nets": {
     "BAT_RAW": [
@@ -354,7 +361,8 @@
     "GND": [
       "J5.2",
       "R28.2",
-      "Q5.2"
+      "Q5.2",
+      "RT1.2"
     ],
     "RPP_MID": [
       "Q2.3",
@@ -393,7 +401,128 @@
       "U11.1",
       "U11.5",
       "FB2.2"
+    ],
+    "3V3_SYS": [
+      "U5.5",
+      "R15.2",
+      "C44.2"
+    ],
+    "3V3_RF": [
+      "U5.8",
+      "C45.2",
+      "U7.5"
+    ],
+    "3V3_RF_IN": [
+      "U7.1",
+      "U7.3"
+    ],
+    "CHG_TS": [
+      "RT1.1",
+      "R34.1",
+      "R35.2"
     ]
   },
-  "battery_requirement": "Protected 21700 only. Verify fit, current limits, cell temperature sensing and independent cutoff."
+  "battery_requirement": "J5 BH-21700-B1BJ001, standard 70 mm unprotected flat-top 21700 only. No DW01A.",
+  "phase55": {
+    "provenance": "Limits from owner. Counts, geometry, and guardrails measured from cold-reopened Phase 5.5 tuned export (pcb1-phase5.5-tuned-20261231); copper resistances are 0.05 mm mesh estimates; fabrication and shipping on hold.",
+    "pilot_units": 5,
+    "spec": "docs/2026-12-31-phase55-spec.md",
+    "F1": {
+      "lcsc": "C883162",
+      "mpn": "BSMD1812-300-16V",
+      "hold_A": 3,
+      "max_V": 16,
+      "package": "1812",
+      "land_pattern_mm": {
+        "source": "from owner, ECO-02 override, BHFUSE page 7",
+        "shape": "rectangle",
+        "along_axis": 1.78,
+        "transverse": 3.15,
+        "inner_gap": 3.45
+      }
+    },
+    "RT1": {
+      "manual_mpn": "103AT-2",
+      "R25_ohm": 10000,
+      "B_K": 3435,
+      "mount": "insulated leads bonded to Bottom cell",
+      "R34_ohm": 5230,
+      "R35_ohm": 30100
+    },
+    "limits": {
+      "IINDPM_A": 2,
+      "ICHG_A": 1.5,
+      "continuous_discharge_max_A": 1.5,
+      "BATFET_DIS_V": 3,
+      "VBUS_resistance_exclusive_max_mohm": 40
+    },
+    "parallel_C8": {
+      "lcsc": "C86295",
+      "added_qty": 1,
+      "effective_total_exclusive_min_uF_at_4_95V": 4
+    },
+    "esd_candidate": "C7472904",
+    "global_fiducials": 3,
+    "POFV": [
+      "U2",
+      "U6"
+    ],
+    "esd_placed": {
+      "lcsc": "C461221",
+      "refs": [
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D14",
+        "D15",
+        "D16",
+        "D17",
+        "D18",
+        "D19"
+      ]
+    },
+    "tuned_tuning_results": {
+      "VBUS_mesh_estimate_mohm_20C_60C": [
+        17.43,
+        20.17
+      ],
+      "BAT_RAW_mesh_estimate_mohm_20C_60C": [
+        0.722,
+        0.836
+      ],
+      "BAT_FUSED_mesh_estimate_mohm_20C_60C": [
+        1.209,
+        1.399
+      ],
+      "VBAT_PROT_mesh_estimate_mohm_20C_60C": [
+        13.593,
+        15.73
+      ],
+      "VSYS_U6_mesh_estimate_mohm_20C_60C": [
+        9.709,
+        11.235
+      ],
+      "3V3_SYS_U8_mesh_estimate_mohm_20C_60C": [
+        12.019,
+        13.908
+      ],
+      "3V3_SYS_U1_mesh_estimate_mohm_20C_60C": [
+        46.302,
+        53.581
+      ],
+      "SPI3_MISO_G2_gap_mm": 3.4171,
+      "C23_to_U4_22_mm": 2.99,
+      "GBO_BAT_text_to_J6_min_clearance_mm": 1.906,
+      "native_drc_errors_warnings": [
+        0,
+        0
+      ],
+      "native_erc_errors_warnings": [
+        0,
+        1
+      ],
+      "erc_warning_note": "ATTRMATCHCODE on F1 approved custom footprint RaceBox_F1_BHFUSE_1812_P5.23; no rules suppressed"
+    }
+  }
 }
