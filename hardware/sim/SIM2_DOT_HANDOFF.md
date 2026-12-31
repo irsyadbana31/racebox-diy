@@ -31,7 +31,8 @@
 | Compact synthetic stitch RF P1 | 1,491,639 | 42.5447 | 112,096 | −40.88 (single threshold crossing after oscillatory plateau) | 256.154 s | superseded: owner rejected artificial ground approximation |
 | Fullboard RF first attempt | 10.50M (339×413×75) | 21.14 | setup/start | invalid unused primitive warnings | stopped | rejected |
 | Fullboard RF corrected medium mask P1 | 11,310,300 (354×426×75) | 21.182741 | 300,000 | −17.50 | 4169.536 s | nonconverged at cap, zero unused, AVX2; 813.781 MC/s |
-| Fullboard RF corrected medium mask P2 | 11,310,300 (354×426×75) | 21.1827 | running | pending | pending | same improved model, started 18:27:58 UTC |
+| Fullboard RF corrected medium mask P2 | 11,310,300 (354×426×75) | 21.182741 | 300,000 | −22.19 | 3665.245 s | nonconverged at cap, zero unused, AVX2; 925.747 MC/s |
+| Fullboard RF extended medium mask P1 | 11,310,300 (354×426×75) | 21.1827 | running | pending | pending | 1.5M cap, same model, started 19:31:03 UTC |
 | Fullboard RF fine mask | 16,983,792 (406×504×83) | 20.4028 | 0 | — | 83.17 s setup | setup pass zero unused/touch; solve pending |
 | Fullboard USB medium mask | 6,223,425 (491×169×75) | 23.5678 | 0 | — | 29.20 s setup | setup pass zero unused; DP/DM/LCD_CS each one connected part, zero GND touch |
 
@@ -98,3 +99,7 @@ bash hardware/sim/dot_sim2/run_extended.sh medium 1 1500000
 ```
 
 The tagged output path is `runs/fullboard_rf_medium_mask_er3.8_long1500000/p1/`; it cannot overwrite the 300k diagnostic. Use the same cap/timing assumptions for ports and the fine mesh if the long medium evidence supports it. Remove the local pause marker before restarting the standard RF/USB driver, only when no extended solve is active. This plan is not a completed solve.
+
+### 2027-01-01 02:31 WIB save-state
+
+P2 capped at 300k (−22.19 dB, 3665.245 s); preserved raw diagnostic files and log with explicit nonconverged marker. Standard queue successfully paused after P2 without starting any further simulation. Tagged extended medium P1 started 19:31:03 UTC (02:31 WIB), 1.5M cap, same model, unchanged −40 dB criterion. Do not run another solver concurrently. Recovery from GitHub uses the same run_extended.sh and rebuild script.

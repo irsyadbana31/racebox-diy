@@ -1,0 +1,41 @@
+{
+  "status": "nonconverged",
+  "reason": "Maximum 300000 steps reached before -40 dB global energy criterion. No validated.json; exclude from Touchstone release results.",
+  "solver_cells": 11310300,
+  "dt_fs": 21.182741481332098,
+  "steps": 300000,
+  "simulated_ns": 6.354822444399631,
+  "runtime_s": 3665.244955,
+  "speed_MC_s": 925.7471305898025,
+  "final_decay_db": -22.19,
+  "unused_primitive_count": 0,
+  "max_port_ut_V": {
+    "port_ut_1": 0.00329869322013,
+    "port_ut_2": 0.00478438311256
+  },
+  "late_1ns_window_peak_decay_dB": [
+    [
+      2,
+      -18.01
+    ],
+    [
+      3,
+      -18.47
+    ],
+    [
+      4,
+      -19.24
+    ],
+    [
+      5,
+      -20.47
+    ],
+    [
+      6,
+      -21.34
+    ]
+  ],
+  "engine": "CPU AVX2 temporal blocking",
+  "source_log": "evidence/fullboard_rf_medium_mask_er3.8-p2.log",
+  "raw_waves": "waves.npz; nonconverged diagnostic only"
+}

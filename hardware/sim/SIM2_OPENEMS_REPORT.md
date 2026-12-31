@@ -31,7 +31,7 @@ Mask implemented from exact GTS/GBS Gerber openings via Boolean coverage, then m
 
 | Run | Actual solver mesh cells | dt fs | Preflight | Time-domain solve |
 |---|---:|---:|---|---|
-| Fullboard RF medium, mask | 11,310,300 | 21.1827 | zero unused primitives, zero signal-GND touch | P1 capped at 300,000 steps; −17.50 dB, nonconverged; P2 running |
+| Fullboard RF medium, mask | 11,310,300 | 21.1827 | zero unused primitives, zero signal-GND touch | P1/P2 each capped at 300k steps, −17.50/−22.19 dB; both nonconverged; extended P1 started |
 | Fullboard RF fine, same material/geometry | 16,983,792 | 20.4028 | setup-only, zero unused primitives, zero signal-GND touch | pending |
 | Fullboard USB medium mask | 6,223,425 | 23.5678 | setup-only, 0 unused; DP, DM and LCD_CS each one connected part / zero GND-touch cells | pending |
 
@@ -42,6 +42,12 @@ An earlier 2.21163M-cell crop P1 stopped after persistent oscillatory energy dec
 The revised full-board medium P1 hit its configured 300,000-step cap (6.35482 ns of simulated time) after 4,169.536 s (69.49 min, 813.781 MC/s average). It ended at −17.50 dB versus the −40 dB requirement, with persistent late oscillation and zero unused primitives. Peak recorded probe voltages were 6.297 mV / 4.699 mV. This is a **nonconverged diagnostic**, not a valid two-port result, and is excluded from the comparison and Touchstone release. The raw port files, waves, solver statistics and explicit `nonconverged.json` are saved in `dot_sim2/runs/fullboard_rf_medium_mask_er3.8/p1/`; complete log in `dot_sim2/evidence/fullboard_rf_medium_mask_er3.8-p1.log`. P2 started 2026-12-31 18:27:58 UTC on the same model. No board edits. The validator's runtime pattern now also accepts the solver's scientific-notation cell count; this does not change the required −40 dB threshold or validate P1.
 
 The limited physical time window and prolonged global energy oscillation are the present bottleneck, not a claim that the nominal circuit is defective. A longer observation window and investigation of the persistent energy are needed before accepting the full-board model. The independent 2D and circuit screening remain estimates.
+
+### Checkpoint 2027-01-01 02:31 WIB — both medium ports failed the 300k cap, extended run started
+
+Medium P2 completed 300,000 steps (6.35482 ns) in 3,665.245 s (~61.1 min, 925.747 MC/s); final energy −22.19 dB versus −40 dB, zero unused primitives. Peak measured probe voltages 3.299 mV and 4.784 mV. Both ports' current wave data are explicitly saved as diagnostics, not validated S-parameters. P2's `nonconverged.json` contains windowed late-energy maxima and provenance. A 6.35 ns record leaves persistent slowly decaying energy, so neither medium-port S-column is accepted. Do not compare the nonconverged result to the old reported return loss as though it were accurate.
+
+The standard queue was paused **only before new solver starts**, after P2 finished normally. A new, tagged medium P1 run with identical geometry and materials, max 1,500,000 steps (31.77 ns), unchanged −40 dB criterion, started 2026-12-31 19:31:03 UTC. Existing raw results were not overwritten. At the observed throughput this cap could take roughly 5–6 hours, potentially less if the criterion is reached earlier. It is not yet a validated run. Exact command and plan are in the handoff.
 
 ## Three-way impedance comparison (simulation/estimate, not bench measurement)
 
