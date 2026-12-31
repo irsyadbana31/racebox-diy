@@ -103,3 +103,7 @@ The tagged output path is `runs/fullboard_rf_medium_mask_er3.8_long1500000/p1/`;
 ### 2027-01-01 02:31 WIB save-state
 
 P2 capped at 300k (−22.19 dB, 3665.245 s); preserved raw diagnostic files and log with explicit nonconverged marker. Standard queue successfully paused after P2 without starting any further simulation. Tagged extended medium P1 started 19:31:03 UTC (02:31 WIB), 1.5M cap, same model, unchanged −40 dB criterion. Do not run another solver concurrently. Recovery from GitHub uses the same run_extended.sh and rebuild script.
+
+### 2027-01-01 03:01 WIB interruption recovery
+
+Extended medium P1 log stopped at 130,680 steps (24m32s, −20.58 dB); its command session was no longer available and no waves.npz/final solver stats were produced. The workspace stayed accessible; the precise reason for interruption is unknown. Raw partial probe traces, progress log and interrupted.json are archived under p1-interrupted-130680. FDTD state cannot be resumed from these probes. Restarted the same tagged P1 from zero after archiving, with the original 1.5M cap and unchanged −40 dB criterion. No other solver launched concurrently.

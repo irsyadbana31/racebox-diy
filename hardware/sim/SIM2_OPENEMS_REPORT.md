@@ -107,3 +107,7 @@ Antenna/receiver mismatch: active QU1712B LNA/cable is not a guaranteed ideal 50
 ## Remaining work before final 3D validity statement
 
 Complete both ports on medium and fine identical improved full-board RF model, with −40 dB global energy, zero unused primitives, port amplitudes and reciprocal/passive verification; then full USB four excitations in air/mask, actual 3D tolerance corners and mask coverage sweep, and compare valid S11/S21/S12/S22 and Zin at GNSS points. Crop-only models retired as requested. `dot_sim2/run_full.sh` is a continuation driver; no unvalidated `.npz` or old Touchstone should be treated as a converged result. Duration governed by actual FDTD grid (>11M cells); no false full-wave claim.
+
+### 2027-01-01 03:01 WIB interruption recovery
+
+The first extended P1 attempt stopped at 130,680 steps without a completed solver record. It is archived as interrupted and invalid, not merged with any other run; the same 1.5M-step model was restarted from scratch. No evidence of VM filesystem loss, and no precise interruption reason established.

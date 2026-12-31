@@ -1,0 +1,10 @@
+{
+  "status": "interrupted_incomplete",
+  "reason": "Solver session no longer exists; log stopped updating and no completed wave or final statistics files. Workspace remained available. Exact cause unknown. Cannot resume FDTD state from probes.",
+  "last_logged_steps": 130680,
+  "last_logged_runtime_s": 1472,
+  "last_logged_decay_db": -20.58,
+  "solver_cells": 11310300,
+  "dt_fs": 21.1827,
+  "complete_s_parameters": false
+}
