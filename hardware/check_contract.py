@@ -125,7 +125,7 @@ def main() -> int:
             errors.append("UNEXPECTED_RAW_CELL_BRANCH")
         required = {"pcb.asc", "schematic.asc", "Gerber_PCB1.zip", "cpl.csv",
                     "bom_jlc.csv", "bom_jlc_smt_only.csv", "prices.csv", "erc.json", "canvas.png"}
-        if contract.get("phase") in ("5.3", "5.4", "5.5"):
+        if contract.get("phase") in ("5.3", "5.4", "5.5", "5.6"):
             required.update({"bottom.png", "stock.csv", "pair.json", "smt-cpl.csv", "drc.json"})
             if any(n.startswith(("B_NEG", "DW01_", "FS_MID", "CELL_SNS_")) for n in pins52.values()):
                 errors.append("RETIRED_PROTECTION_NET")
@@ -210,7 +210,7 @@ def main() -> int:
         else:
             missing_lcsc = [
                 r.get("Designator", "?") for r in rows
-                if not (contract.get("phase") == "5.5" and r.get("Designator") == "RT1" and not r.get(lcsc_col))
+                if not (contract.get("phase") in ("5.5", "5.6") and r.get("Designator") == "RT1" and not r.get(lcsc_col))
                 if not re.match(r"^C\d+$", (r.get(lcsc_col) or "").strip())
             ]
             if missing_lcsc:
@@ -243,7 +243,7 @@ def main() -> int:
                     print(f"[estimate] {tier} lines={len(parts)} placements={qty} USD/board={cost}")
                 full = {ref.strip(): r for r in rows for ref in r["Designator"].split(",")}
                 stock_rows = rows
-                if contract.get("phase") == "5.5":
+                if contract.get("phase") in ("5.5", "5.6"):
                     spec = contract["phase55"]
                     stock_rows = smt_rows
                     fuse = full.get("F1", {})
@@ -257,7 +257,7 @@ def main() -> int:
                             and pins52.get(ref + ".2") == "GND"]
                     if "C8" not in caps or len(caps) < 2:
                         errors.append("MISSING_LCD_PARALLEL_CAP")
-                if contract.get("phase") in ("5.3", "5.4", "5.5"):
+                if contract.get("phase") in ("5.3", "5.4", "5.5", "5.6"):
                     d9 = full.get("D9", {})
                     if (d9.get("lcsc"), d9.get("mpn"), d9.get("footprint")) != (
                         "C391389", "BAS116WS_R1_00001", "SOD-323_L1.9-W1.3-LS2.5-RD"
@@ -382,7 +382,7 @@ def main() -> int:
                 fpt = json.loads(z.read("FlyingProbeTesting.json").decode("utf-8"))
                 pf = fpt["pins"]["fields"]
                 pins = [dict(zip(pf, r)) for r in fpt["pins"]["rows"]]
-                if contract.get("phase") == "5.5":
+                if contract.get("phase") in ("5.5", "5.6"):
                     land = contract["phase55"]["F1"]["land_pattern_mm"]
                     pair = sorted((p for p in pins if p["PIN_NAME"].startswith("F1_")),
                                   key=lambda p: p["PIN_NAME"])

@@ -1,0 +1,75 @@
+{
+  "project_id": "4208571c8bd9425db59c62cdd44b830c",
+  "pours": [
+    {
+      "primitiveId": "3acd33339f4818b9",
+      "net": "GND",
+      "layer": 1,
+      "fillMethod": "solid",
+      "pourName": "GND_TOP",
+      "locked": false,
+      "copperLinkStatus": "present",
+      "pouredId": "3acd33339f4818b9",
+      "fillRecordCount": 301
+    },
+    {
+      "primitiveId": "a8e2601122727fdc",
+      "net": "GND",
+      "layer": 15,
+      "fillMethod": "solid",
+      "pourName": "GND_IN1",
+      "locked": false,
+      "copperLinkStatus": "present",
+      "pouredId": "a8e2601122727fdc",
+      "fillRecordCount": 23,
+      "fillRecordIds": [
+        "048ff3611bae4e2b",
+        "130237bcbde34c08",
+        "19622b15502676af",
+        "2292635ea684744d",
+        "415d5ecf8727174e",
+        "518198e387881fd2",
+        "5a95b15b54c41d49",
+        "62b34a0aaa1b48ff",
+        "663d0cf4cfac555e",
+        "7b630933003e36d6",
+        "8014cab783e773e1",
+        "80c65d9f843586c2",
+        "8736d3167dc02483",
+        "8e1e4529138d154d",
+        "8fa006d4f37ed0f2",
+        "a6838b1986f740cf",
+        "afc375421b7f931d",
+        "b1a4edca8828424d",
+        "bbaecc27266aefd9",
+        "ca0a0cf48004ca93",
+        "d83c64d4236e993a",
+        "e3d4276d20e15fb2",
+        "f14866ba6f109914"
+      ]
+    },
+    {
+      "primitiveId": "efe8d6c3b2ba90ae",
+      "net": "GND",
+      "layer": 16,
+      "fillMethod": "solid",
+      "pourName": "GND_IN2",
+      "locked": false,
+      "copperLinkStatus": "present",
+      "pouredId": "efe8d6c3b2ba90ae",
+      "fillRecordCount": 40
+    },
+    {
+      "primitiveId": "48cd23b02a3eb7f2",
+      "net": "GND",
+      "layer": 2,
+      "fillMethod": "solid",
+      "pourName": "GND_BOT",
+      "locked": false,
+      "copperLinkStatus": "present",
+      "pouredId": "48cd23b02a3eb7f2",
+      "fillRecordCount": 60
+    }
+  ],
+  "total": 4
+}

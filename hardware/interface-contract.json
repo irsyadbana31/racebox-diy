@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "RaceBox DIY MyChron6",
-  "phase": "5.5",
-  "frozen_date": null,
-  "source": "hardware/output/pcb1-phase5.5-prefreeze-20270101",
+  "phase": "5.6",
+  "frozen_date": "2027-01-02",
+  "source": "hardware/output/pcb1-phase5.6-20270102",
   "board": {
     "width_mm": 132.0,
     "height_mm": 68.0,
@@ -28,6 +28,22 @@
     ],
     "manual_bom_refs": [
       "RT1"
+    ],
+    "edge_cutouts_mm": [
+      {
+        "name": "U1_ANTENNA",
+        "edge": "+Y",
+        "min_x": 24.5,
+        "max_x": 44.5,
+        "min_y": 62.3,
+        "max_y": 68.0,
+        "inside_corner_radius_mm": 1.35,
+        "filleted_corners": [
+          "min_x_min_y",
+          "max_x_min_y"
+        ],
+        "basis": "Bounds from owner. Selected radius within owner range 1.2\u20131.5 mm."
+      }
     ]
   },
   "keepouts_mm": [
@@ -37,6 +53,20 @@
       "max_x": 44.9,
       "min_y": 62.2,
       "max_y": 68.0,
+      "layers": [
+        "GTL",
+        "G1",
+        "G2",
+        "GBL"
+      ],
+      "max_copper_pct": 0.0
+    },
+    {
+      "name": "ESP32_ANT_OPEN_SIDE",
+      "min_x": 43.5,
+      "max_x": 58.5,
+      "min_y": 62.5,
+      "max_y": 68.885,
       "layers": [
         "GTL",
         "G1",
@@ -197,14 +227,14 @@
     {
       "ref": "U10",
       "role": "LED buffer",
-      "x_mm": 49.4,
-      "y_mm": 62.5,
+      "x_mm": 54.8,
+      "y_mm": 60.3,
       "side": "T",
       "rotation_deg": 180
     },
     {
       "ref": "BT1",
-      "role": "CR1220-A1 holder, BR1220 recommended for manual fit",
+      "role": "CR1220-A1 holder, BR1220 recommended for 85 \u00b0C, CR1220 acceptable",
       "x_mm": 70.0,
       "y_mm": 52.0,
       "side": "B",
@@ -221,42 +251,42 @@
     {
       "ref": "LED1",
       "role": "Shift LED 1",
-      "x_mm": 55.0,
+      "x_mm": 62.0,
       "y_mm": 63.27,
       "side": "T",
-      "rotation_deg": 0
+      "rotation_deg": 270
     },
     {
       "ref": "LED2",
       "role": "Shift LED 2",
-      "x_mm": 64.0,
+      "x_mm": 69.0,
       "y_mm": 63.27,
       "side": "T",
-      "rotation_deg": 0
+      "rotation_deg": 270
     },
     {
       "ref": "LED3",
       "role": "Shift LED 3",
-      "x_mm": 73.0,
+      "x_mm": 76.0,
       "y_mm": 63.27,
       "side": "T",
-      "rotation_deg": 0
+      "rotation_deg": 270
     },
     {
       "ref": "LED4",
       "role": "Shift LED 4",
-      "x_mm": 82.0,
+      "x_mm": 83.0,
       "y_mm": 63.27,
       "side": "T",
-      "rotation_deg": 0
+      "rotation_deg": 270
     },
     {
       "ref": "LED5",
       "role": "Shift LED 5",
-      "x_mm": 91.0,
+      "x_mm": 90.0,
       "y_mm": 63.27,
       "side": "T",
-      "rotation_deg": 0
+      "rotation_deg": 270
     }
   ],
   "phase6_reserve_pads_mm": [
@@ -337,16 +367,17 @@
     "mounting_style": "PARKED",
     "max_component_height_top_mm": "TBD"
   },
-  "status": "Pre-freeze candidate. Fabrication and shipping on hold pending owner review and qualification.",
+  "status": "Phase 5.6 frozen (LED row 62/69/76/83/90 mm, C16 label fixed, power polygons & 45-degree chamfer pass, R9/R10 PCB1 metadata synced). Fabrication on hold pending owner sign-off, POFV, stencil and bench qualification. No order placed.",
   "bench_tests": [
     "Antenna bias startup/load-release peaks",
-    "BT1 BR1220 cold loaded voltage, retention, reverse current and high-temperature qualification",
+    "BT1 selected cell cold loaded voltage, retention, reverse current and high-temperature qualification",
     "Cell simulator startup, overcharge, cutoff, reversal and USB hot-plug qualification",
     "Cell-contact RT1 thermal response and charger cutoff",
     "Reverse cell with USB isolation using a current-limited simulator",
     "L1/L2 thermal and saturation qualification",
     "VBUS four-wire resistance and loaded voltage drop",
-    "MAX17048 shutdown, residual drain and USB recovery"
+    "MAX17048 shutdown, residual drain and USB recovery",
+    "Measure SDA and SCL rise time and low-level sink margin before qualifying 400 kHz operation"
   ],
   "sense_nets": {
     "BAT_RAW": [
@@ -405,7 +436,15 @@
     "3V3_SYS": [
       "U5.5",
       "R15.2",
-      "C44.2"
+      "C44.2",
+      "R9.2",
+      "R10.2"
+    ],
+    "I2C_SDA": [
+      "R9.1"
+    ],
+    "I2C_SCL": [
+      "R10.1"
     ],
     "3V3_RF": [
       "U5.8",
@@ -424,7 +463,7 @@
   },
   "battery_requirement": "J5 BH-21700-B1BJ001, standard 70 mm unprotected flat-top 21700 only. No DW01A.",
   "phase55": {
-    "provenance": "Pre-freeze limits from owner, 2027-01-01. Geometry and BOM measured from cold-reopened export in source. tuned_tuning_results retains the 2026-12-31 baseline, including resistance estimates.",
+    "provenance": "Phase 5.5 limits from owner, 2027-01-01. Geometry and BOM measured from cold-reopened export in source. The raw PCB CPL retains the prior R9/R10 metadata. Assembly CPL uses the reopened schematic values. tuned_tuning_results retains the 2026-12-31 baseline, including resistance estimates.",
     "pilot_units": 5,
     "spec": "docs/2026-12-31-phase55-spec.md",
     "F1": {
@@ -529,6 +568,20 @@
       ],
       "erc_warning_note": "ATTRMATCHCODE on F1 approved custom footprint RaceBox_F1_BHFUSE_1812_P5.23; no rules suppressed"
     },
+    "I2C_pullups": {
+      "basis": "From owner 2027-01-01 23:21 WIB. Part and pins measured from R46 and reopened schematic exports.",
+      "R9": "I2C_SDA",
+      "R10": "I2C_SCL",
+      "rail": "3V3_SYS",
+      "target_kHz": 400,
+      "value_ohm": 2200,
+      "package": "0402",
+      "tolerance_pct": 1,
+      "manufacturer": "UNI-ROYAL",
+      "mpn": "0402WGF2201TCE",
+      "lcsc": "C25879",
+      "same_part_as": "R46"
+    },
     "R24": {
       "value_ohm": 22000,
       "lcsc": "C25768",
@@ -554,7 +607,9 @@
       "footprint": "BAT-SMD_CR1220-2",
       "manual_cell_recommendation": "BR1220",
       "rated_max_C": 85,
-      "review": "Resolve CR1220 ONLY legend on both sides before assembly. Cell is manual, excluded from SMT."
+      "review": "From owner, BR1220 recommended for 85 \u00b0C. CR1220 acceptable within the selected cell\u2019s temperature rating. Fit one manually, excluded from SMT.",
+      "legend": "CR1220 / BR1220",
+      "manual_cell_alternative": "CR1220"
     },
     "firmware": {
       "charge": "Use limits.ICHG_default_A. Allow up to 1.5 A only in a cool room. Never enable 2.0 A charging. IINDPM is a separate input limit.",
@@ -563,6 +618,72 @@
       "PSRAM_target_C": 85,
       "ILI9488_SPI2_max_MHz": 20,
       "ILI9488_SPI2_bringup_MHz": 10
+    },
+    "antenna_review": {
+      "basis": "Nominal antenna and lateral targets from owner. Measure copper in the antenna Y projection on all four layers. The open-side routing exclusion starts at Y 62.5 mm. LED centers from owner. Quarter-turn chosen to clear the LED1 lands.",
+      "antenna_mm": [
+        25.5,
+        62.885,
+        43.5,
+        68.885
+      ],
+      "open_side_copper_min_mm": 15.07254,
+      "substrate_cutout": true,
+      "minimum_lateral_copper_mm": 15.0,
+      "feed_side_copper_min_mm": 15.50254,
+      "allowed_antenna_fr4_mm2": 0.0,
+      "allowed_antenna_copper_mm2": 0.0,
+      "measured_antenna_fr4_mm2": 0.0,
+      "measured_antenna_copper_mm2_per_layer": 0.0,
+      "measurement_file": "antenna-after.csv",
+      "measured_led1_pad_clearance_mm": 17.17497,
+      "estimated_led1_nominal_body_clearance_mm": 16.75,
+      "body_clearance_note": "OPSCO SK6812MINI-012 Rev B/0 p. 4. At 270\u00b0 projected width is 3.5 \u00b10.1 mm. At LED1 X = 62.0 mm, nominal body clearance is 16.75 mm and max-width body clearance is 16.70 mm (>= 15.0 mm target met).",
+      "estimated_led1_max_width_body_clearance_mm": 16.7
     }
+  },
+  "phase56": {
+    "date": "2027-01-02",
+    "led_row_x_mm": [
+      62.0,
+      69.0,
+      76.0,
+      83.0,
+      90.0
+    ],
+    "led_row_y_mm": 63.27,
+    "led_pitch_mm": 7.0,
+    "led_rotation_deg": 270,
+    "c16_designator_mm": [
+      112.95,
+      34.45
+    ],
+    "c16_gto_gts_overlaps": 0,
+    "polygons_before_after": [
+      30,
+      31
+    ],
+    "pours_present": "4/4",
+    "bends_90_deg2_before": 175,
+    "bends_90_deg2_after": 104,
+    "bends_90_chamfered": 71,
+    "bends_90_protected_net": 11,
+    "bends_90_protected_f1_u6": 5,
+    "bends_90_pad_stub_lt05": 15,
+    "bends_90_on_pad_via": 65,
+    "t_junctions_90_before_after": [
+      169,
+      165
+    ],
+    "native_drc": [
+      0,
+      0
+    ],
+    "native_erc": [
+      0,
+      1
+    ],
+    "unique_smt_parts": 57,
+    "smt_placements": 146
   }
 }
