@@ -111,3 +111,7 @@ Extended medium P1 log stopped at 130,680 steps (24m32s, −20.58 dB); its comma
 ### 2027-01-01 07:30 WIB save-state
 
 Extended medium RF P1 completed successfully: native openEMS stopping criterion reached −40.78 dB at 1,321,320 steps, 11,310,300 cells (354 × 426 × 75), dt 21.1827 fs, simulated duration 27.99 ns, solver runtime 15,621.5 s (4h20m21.5s), AVX2 multithreaded solver average 956.662 MC/s (84.58 steps/s). Zero unused primitives; nonzero voltage probes (6.297 mV and 4.699 mV peak). Validator accepted and wrote validated.json/waves.npz. Energy oscillated, so this is the native stopping criterion, not proof of sustained decay or mesh convergence. No complete 2-port S-matrix yet. P2 extended medium launched after P1 exited, using the same model/cap: `bash hardware/sim/dot_sim2/run_extended.sh medium 2 1500000`. Fine and USB runs remain outstanding. Store all P1 reproducible inputs, port traces, diagnostics, final log, validation and waves under the tagged directory.
+
+### 2027-01-01 07:46 WIB extended P2 interruption
+
+P2 first attempt stopped at 52,635 timesteps, 10m13s, −3.06 dB; session ID no longer exists, no completed stats/waves. Last log write 00:41:35 UTC, filesystem intact. Actual cause not established; previous P1 completed normally over 4h. Raw partial evidence archived as p2-interrupted-52635, invalid. Retry P2 once using identical model, cap and command. If repeat failure, report blocker rather than repeatedly discarding computation.

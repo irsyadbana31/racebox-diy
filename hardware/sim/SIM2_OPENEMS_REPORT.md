@@ -115,3 +115,5 @@ The first extended P1 attempt stopped at 130,680 steps without a completed solve
 ### 2027-01-01 07:30 WIB extended medium RF P1 result
 
 Native openEMS stopping criterion reached −40.78 dB at 1,321,320 steps on the full-board medium grid (11,310,300 cells, dt 21.1827 fs; simulated 27.99 ns; 15,621.5 s wall solver runtime, 956.662 MC/s). Zero unused primitives; both voltage probes nonzero; single-excitation validator passed. Energy had oscillatory decay; this result meets native termination but does not independently demonstrate sustained decay or mesh convergence. P2 is being run on the same tagged model, so no complete two-port Touchstone or final comparison is claimed. Fine and USB remain pending.
+
+07:46 WIB update: medium extended P2 interrupted after 52,635 steps without final stats. Invalid partial evidence archived; same model retried once, no change to the P1 result or acceptance criteria. No complete RF matrix yet.
