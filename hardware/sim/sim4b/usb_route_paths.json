@@ -1,0 +1,13 @@
+{
+  "USB_DP": {
+    "J1_A6": 52.82559784756223,
+    "J1_B6": 51.82560784756223
+  },
+  "USB_DM": {
+    "J1_A7": 53.6356049186104,
+    "J1_B7": 50.4956549186104
+  },
+  "A_skew_mm": -0.8100070710481688,
+  "B_skew_mm": 1.3299529289518333,
+  "scope": "CAD centerline shortest path from FPT connector pins to MCU, excludes equal via barrel lengths, package delay and pad/connector geometry. Actual differential skew is not total stroke sum."
+}

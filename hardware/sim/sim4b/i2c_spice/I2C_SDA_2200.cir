@@ -1,0 +1,18 @@
+* I2C lumped RC, stressed total C; 100 ohm illustrative sink switch
+Vdd vdd 0 3.45
+Rp vdd bus 2222.0
+Cbus bus 0 119.88757161675503p
+Vctl ctl 0 PULSE(1 0 1u 1n 1n 3u 6u)
+Ssink bus 0 ctl 0 sw
+.model sw SW(Ron=100 Roff=1e12 Vt=0.5 Vh=0)
+.tran 1n 4u
+.meas tran rise TRIG v(bus) VAL=1.035 RISE=1 TARG v(bus) VAL=2.415 RISE=1
+.meas tran low FIND v(bus) AT=0.8u
+.control
+run
+set wr_singlescale
+set wr_vecnames
+wrdata I2C_SDA_2200.dat v(bus)
+quit
+.endc
+.end

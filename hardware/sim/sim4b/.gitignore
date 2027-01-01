@@ -1,0 +1,4 @@
+gerber_geometry/
+usb_openems/*/*/et
+usb_openems/*/*/ht
+__pycache__/

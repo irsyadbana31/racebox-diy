@@ -1,0 +1,161 @@
+Warning: can't find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * usb fs differential-mode screening only
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+src                                        3.3
+a                                      3.29013
+q0                                     3.29013
+b0                                     3.29013
+q1                                     3.29013
+b1                                     3.29013
+q2                                     3.29012
+b2                                     3.29012
+q3                                     3.29012
+b3                                     3.29012
+q4                                     3.29012
+b4                                     3.29012
+q5                                     3.29012
+b5                                     3.29012
+qcab0                                  3.29012
+c0                                     3.29012
+qcab1                                  3.29012
+c1                                     3.29012
+qcab2                                  3.29011
+c2                                     3.29011
+qcab3                                  3.29011
+c3                                     3.29011
+qcab4                                  3.29011
+c4                                     3.29011
+qcab5                                  3.29011
+c5                                     3.29011
+qcab6                                  3.29011
+c6                                     3.29011
+qcab7                                  3.29011
+c7                                     3.29011
+qcab8                                  3.29011
+c8                                     3.29011
+qcab9                                  3.29011
+c9                                     3.29011
+qcab10                                 3.29011
+c10                                    3.29011
+qcab11                                 3.29011
+c11                                    3.29011
+qcab12                                 3.29011
+c12                                    3.29011
+qcab13                                 3.29011
+c13                                    3.29011
+qcab14                                 3.29011
+c14                                    3.29011
+qcab15                                 3.29011
+c15                                    3.29011
+qcab16                                  3.2901
+c16                                     3.2901
+qcab17                                  3.2901
+c17                                     3.2901
+qcab18                                  3.2901
+c18                                     3.2901
+qcab19                                  3.2901
+c19                                     3.2901
+qcab20                                  3.2901
+c20                                     3.2901
+qcab21                                  3.2901
+c21                                     3.2901
+qcab22                                  3.2901
+c22                                     3.2901
+qcab23                                  3.2901
+c23                                     3.2901
+qcab24                                  3.2901
+c24                                     3.2901
+qcab25                                  3.2901
+c25                                     3.2901
+qcab26                                  3.2901
+c26                                     3.2901
+qcab27                                  3.2901
+c27                                     3.2901
+qcab28                                  3.2901
+c28                                     3.2901
+qcab29                                  3.2901
+c29                                     3.2901
+qcab30                                  3.2901
+c30                                     3.2901
+qcab31                                 3.29009
+c31                                    3.29009
+qcab32                                 3.29009
+c32                                    3.29009
+qcab33                                 3.29009
+c33                                    3.29009
+qcab34                                 3.29009
+c34                                    3.29009
+qcab35                                 3.29009
+c35                                    3.29009
+qcab36                                 3.29009
+c36                                    3.29009
+qcab37                                 3.29009
+c37                                    3.29009
+qcab38                                 3.29009
+c38                                    3.29009
+qcab39                                 3.29009
+rx                                     3.29009
+lcab39#branch                       0.00010967
+lcab38#branch                       0.00010967
+lcab37#branch                       0.00010967
+lcab36#branch                       0.00010967
+lcab35#branch                       0.00010967
+lcab34#branch                       0.00010967
+lcab33#branch                       0.00010967
+lcab32#branch                       0.00010967
+lcab31#branch                       0.00010967
+lcab30#branch                       0.00010967
+lcab29#branch                       0.00010967
+lcab28#branch                       0.00010967
+lcab27#branch                       0.00010967
+lcab26#branch                       0.00010967
+lcab25#branch                       0.00010967
+lcab24#branch                       0.00010967
+lcab23#branch                       0.00010967
+lcab22#branch                       0.00010967
+lcab21#branch                       0.00010967
+lcab20#branch                       0.00010967
+lcab19#branch                       0.00010967
+lcab18#branch                       0.00010967
+lcab17#branch                       0.00010967
+lcab16#branch                       0.00010967
+lcab15#branch                       0.00010967
+lcab14#branch                       0.00010967
+lcab13#branch                       0.00010967
+lcab12#branch                       0.00010967
+lcab11#branch                       0.00010967
+lcab10#branch                       0.00010967
+lcab9#branch                        0.00010967
+lcab8#branch                        0.00010967
+lcab7#branch                        0.00010967
+lcab6#branch                        0.00010967
+lcab5#branch                        0.00010967
+lcab4#branch                        0.00010967
+lcab3#branch                        0.00010967
+lcab2#branch                        0.00010967
+lcab1#branch                        0.00010967
+lcab0#branch                        0.00010967
+lpcb5#branch                        0.00010967
+lpcb4#branch                        0.00010967
+lpcb3#branch                        0.00010967
+lpcb2#branch                        0.00010967
+lpcb1#branch                        0.00010967
+lpcb0#branch                        0.00010967
+vdrv#branch                        -0.00010967
+
+ Reference value :  1.17705e-06 Reference value :  2.57225e-06 Reference value :  3.91135e-06
+No. of Data Rows : 40271
+ngspice-44.2 done

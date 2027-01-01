@@ -1,0 +1,22 @@
+* BQ25601 watchdog behavioral charge screen, NOT the proprietary IC model.
+* Inputs: PSEL high initial 0.5 A IINDPM, host 2 A after 1 s; 0.96 A target.
+* At 41 s watchdog expires, 2 A retained, ICHG becomes 2.04 A (TI REG02).
+* Charge enable is disabled by host in warm case after 10 s, restored by WD.
+* Example battery 3.6 V OCV and 50 mohm (illustrative), 0.5 W load, eta=0.90.
+Vusb vbus 0 5
+Viin ilim 0 PWL(0 0.5 0.999 0.5 1 2 50 2)
+Vichg ichg 0 PWL(0 2.04 0.999 2.04 1 0.96 40.999 0.96 41 2.04 50 2.04)
+Ven enable 0 PWL(0 1 9.999 1 10 0 40.999 0 41 1 50 1)
+Vcell ocv 0 3.6
+Rb ocv bat 0.05
+Cbat bat 0 10u
+Bchg 0 bat I = v(enable)*min(v(ichg),max(0,(v(vbus)*v(ilim)*0.90-0.5)/max(v(bat),0.1)))
+.tran 0.01 50
+.control
+run
+set wr_singlescale
+set wr_vecnames
+wrdata charger_watchdog_screen.dat v(ilim) v(ichg) v(enable) v(bat) i(Vcell)
+quit
+.endc
+.end

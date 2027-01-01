@@ -1,0 +1,1156 @@
+[
+  {
+    "x_mm": 20,
+    "grid_mm": 0.01,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 87.76341474161502,
+    "epsilon_eff": 3.13131673405653,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0009842484448334419
+    },
+    "case": "nom_mask_float"
+  },
+  {
+    "x_mm": 20,
+    "grid_mm": 0.01,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 87.76341474161502,
+    "epsilon_eff": 3.13131673405653,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0009842484448334419
+    },
+    "case": "nom_mask_power_ac_gnd"
+  },
+  {
+    "x_mm": 20,
+    "grid_mm": 0.01,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 0,
+    "mask_sub_mm": 0,
+    "mask_cu_mm": 0,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 94.49276383110796,
+    "epsilon_eff": 2.701201115312773,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.000890062835790931
+    },
+    "case": "nom_air"
+  },
+  {
+    "x_mm": 20,
+    "grid_mm": 0.01,
+    "h_mm": 0.08946,
+    "cu_mm": 0.042,
+    "etch_factor": 1.2,
+    "dk": 4.3,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.035,
+    "mask_cu_mm": 0.03,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 69.0316989696755,
+    "epsilon_eff": 3.2506066645436444,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.001050869848596279
+    },
+    "case": "low_z_stress"
+  },
+  {
+    "x_mm": 20,
+    "grid_mm": 0.01,
+    "h_mm": 0.10934,
+    "cu_mm": 0.028,
+    "etch_factor": 0.8,
+    "dk": 3.9,
+    "mask_er": 3.5,
+    "mask_sub_mm": 0.025,
+    "mask_cu_mm": 0.01,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 111.9769457309616,
+    "epsilon_eff": 2.809649959758039,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0009639527694255334
+    },
+    "case": "high_z_stress"
+  },
+  {
+    "x_mm": 25,
+    "grid_mm": 0.01,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 87.76337654450144,
+    "epsilon_eff": 3.1313148544785245,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0009842540986698743
+    },
+    "case": "nom_mask_float"
+  },
+  {
+    "x_mm": 25,
+    "grid_mm": 0.01,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 87.76337654450144,
+    "epsilon_eff": 3.1313148544785245,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0009842540986698743
+    },
+    "case": "nom_mask_power_ac_gnd"
+  },
+  {
+    "x_mm": 25,
+    "grid_mm": 0.01,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 0,
+    "mask_sub_mm": 0,
+    "mask_cu_mm": 0,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 94.49272143869666,
+    "epsilon_eff": 2.701199566321255,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0008900698249087465
+    },
+    "case": "nom_air"
+  },
+  {
+    "x_mm": 25,
+    "grid_mm": 0.01,
+    "h_mm": 0.08946,
+    "cu_mm": 0.042,
+    "etch_factor": 1.2,
+    "dk": 4.3,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.035,
+    "mask_cu_mm": 0.03,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 69.03167362657972,
+    "epsilon_eff": 3.25060522369065,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0010508761142380763
+    },
+    "case": "low_z_stress"
+  },
+  {
+    "x_mm": 25,
+    "grid_mm": 0.01,
+    "h_mm": 0.10934,
+    "cu_mm": 0.028,
+    "etch_factor": 0.8,
+    "dk": 3.9,
+    "mask_er": 3.5,
+    "mask_sub_mm": 0.025,
+    "mask_cu_mm": 0.01,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 111.97687881750424,
+    "epsilon_eff": 2.809647668087516,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0009639606580370653
+    },
+    "case": "high_z_stress"
+  },
+  {
+    "x_mm": 31,
+    "grid_mm": 0.01,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 87.88206579315043,
+    "epsilon_eff": 3.1360686855144286,
+    "floating_net_V_for_2Vdiff": {
+      "3V3_SYS": -0.005388712004531838,
+      "LCD_CS": 0.0009805563378453448
+    },
+    "case": "nom_mask_float"
+  },
+  {
+    "x_mm": 31,
+    "grid_mm": 0.01,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 87.86854310761913,
+    "epsilon_eff": 3.1352814345822506,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0009810484936719779
+    },
+    "case": "nom_mask_power_ac_gnd"
+  },
+  {
+    "x_mm": 31,
+    "grid_mm": 0.01,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 0,
+    "mask_sub_mm": 0,
+    "mask_cu_mm": 0,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 94.60570162032057,
+    "epsilon_eff": 2.706147462248431,
+    "floating_net_V_for_2Vdiff": {
+      "3V3_SYS": -0.003975892334467929,
+      "LCD_CS": 0.0008872028350227238
+    },
+    "case": "nom_air"
+  },
+  {
+    "x_mm": 31,
+    "grid_mm": 0.01,
+    "h_mm": 0.08946,
+    "cu_mm": 0.042,
+    "etch_factor": 1.2,
+    "dk": 4.3,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.035,
+    "mask_cu_mm": 0.03,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 69.15897819550877,
+    "epsilon_eff": 3.2568485205473374,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0010463405121512448
+    },
+    "case": "low_z_stress"
+  },
+  {
+    "x_mm": 31,
+    "grid_mm": 0.01,
+    "h_mm": 0.10934,
+    "cu_mm": 0.028,
+    "etch_factor": 0.8,
+    "dk": 3.9,
+    "mask_er": 3.5,
+    "mask_sub_mm": 0.025,
+    "mask_cu_mm": 0.01,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 112.10934925707623,
+    "epsilon_eff": 2.813931466046058,
+    "floating_net_V_for_2Vdiff": {
+      "3V3_SYS": -0.00489353037219675,
+      "LCD_CS": 0.0009606019927043828
+    },
+    "case": "high_z_stress"
+  },
+  {
+    "x_mm": 35,
+    "grid_mm": 0.01,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 87.75251804075037,
+    "epsilon_eff": 3.1307844919957684,
+    "floating_net_V_for_2Vdiff": {
+      "3V3_SYS": -0.0054146280173665035,
+      "LCD_CS": 0.0006966880120737273
+    },
+    "case": "nom_mask_float"
+  },
+  {
+    "x_mm": 35,
+    "grid_mm": 0.01,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 87.73875546021414,
+    "epsilon_eff": 3.129981462320858,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0006971163800104841
+    },
+    "case": "nom_mask_power_ac_gnd"
+  },
+  {
+    "x_mm": 35,
+    "grid_mm": 0.01,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 0,
+    "mask_sub_mm": 0,
+    "mask_cu_mm": 0,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 94.48158673512678,
+    "epsilon_eff": 2.700710245693911,
+    "floating_net_V_for_2Vdiff": {
+      "3V3_SYS": -0.003994264740331488,
+      "LCD_CS": 0.0006747931907064832
+    },
+    "case": "nom_air"
+  },
+  {
+    "x_mm": 35,
+    "grid_mm": 0.01,
+    "h_mm": 0.08946,
+    "cu_mm": 0.042,
+    "etch_factor": 1.2,
+    "dk": 4.3,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.035,
+    "mask_cu_mm": 0.03,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 69.0051041314318,
+    "epsilon_eff": 3.248758788877945,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.000685334986432768
+    },
+    "case": "low_z_stress"
+  },
+  {
+    "x_mm": 35,
+    "grid_mm": 0.01,
+    "h_mm": 0.10934,
+    "cu_mm": 0.028,
+    "etch_factor": 0.8,
+    "dk": 3.9,
+    "mask_er": 3.5,
+    "mask_sub_mm": 0.025,
+    "mask_cu_mm": 0.01,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 111.96449701994985,
+    "epsilon_eff": 2.809197671990975,
+    "floating_net_V_for_2Vdiff": {
+      "3V3_SYS": -0.004915063355940483,
+      "LCD_CS": 0.0007045349685192586
+    },
+    "case": "high_z_stress"
+  },
+  {
+    "x_mm": 39,
+    "grid_mm": 0.01,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 87.75198794969239,
+    "epsilon_eff": 3.13075594236485,
+    "floating_net_V_for_2Vdiff": {
+      "I2C_SCL": -4.079151417942221e-05,
+      "3V3_SYS": -0.005414332257576367
+    },
+    "case": "nom_mask_float"
+  },
+  {
+    "x_mm": 39,
+    "grid_mm": 0.01,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 87.73823185479525,
+    "epsilon_eff": 3.129953360094821,
+    "floating_net_V_for_2Vdiff": {
+      "I2C_SCL": -3.1235361643134135e-05
+    },
+    "case": "nom_mask_power_ac_gnd"
+  },
+  {
+    "x_mm": 39,
+    "grid_mm": 0.01,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 0,
+    "mask_sub_mm": 0,
+    "mask_cu_mm": 0,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 94.48100681316,
+    "epsilon_eff": 2.7006861428517634,
+    "floating_net_V_for_2Vdiff": {
+      "I2C_SCL": -4.975416716895635e-05,
+      "3V3_SYS": -0.0039940821207413
+    },
+    "case": "nom_air"
+  },
+  {
+    "x_mm": 39,
+    "grid_mm": 0.01,
+    "h_mm": 0.08946,
+    "cu_mm": 0.042,
+    "etch_factor": 1.2,
+    "dk": 4.3,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.035,
+    "mask_cu_mm": 0.03,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 69.00473898074135,
+    "epsilon_eff": 3.248734608646118,
+    "floating_net_V_for_2Vdiff": {
+      "I2C_SCL": -3.727340026955625e-05
+    },
+    "case": "low_z_stress"
+  },
+  {
+    "x_mm": 39,
+    "grid_mm": 0.01,
+    "h_mm": 0.10934,
+    "cu_mm": 0.028,
+    "etch_factor": 0.8,
+    "dk": 3.9,
+    "mask_er": 3.5,
+    "mask_sub_mm": 0.025,
+    "mask_cu_mm": 0.01,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 111.96366363836968,
+    "epsilon_eff": 2.8091667622398444,
+    "floating_net_V_for_2Vdiff": {
+      "I2C_SCL": -5.1242006477008994e-05,
+      "3V3_SYS": -0.004914878402728947
+    },
+    "case": "high_z_stress"
+  },
+  {
+    "x_mm": 43,
+    "grid_mm": 0.01,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 87.76046250505013,
+    "epsilon_eff": 3.131149529771105,
+    "floating_net_V_for_2Vdiff": {
+      "PWR_BTN_SENSE": 0.0017686564618092518
+    },
+    "case": "nom_mask_float"
+  },
+  {
+    "x_mm": 43,
+    "grid_mm": 0.01,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 87.76046250505013,
+    "epsilon_eff": 3.131149529771105,
+    "floating_net_V_for_2Vdiff": {
+      "PWR_BTN_SENSE": 0.0017686564618092518
+    },
+    "case": "nom_mask_power_ac_gnd"
+  },
+  {
+    "x_mm": 43,
+    "grid_mm": 0.01,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 0,
+    "mask_sub_mm": 0,
+    "mask_cu_mm": 0,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 94.48961670236818,
+    "epsilon_eff": 2.7010550787077277,
+    "floating_net_V_for_2Vdiff": {
+      "PWR_BTN_SENSE": 0.0014477429214722196
+    },
+    "case": "nom_air"
+  },
+  {
+    "x_mm": 43,
+    "grid_mm": 0.01,
+    "h_mm": 0.08946,
+    "cu_mm": 0.042,
+    "etch_factor": 1.2,
+    "dk": 4.3,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.035,
+    "mask_cu_mm": 0.03,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 69.02833785315575,
+    "epsilon_eff": 3.2503692185786224,
+    "floating_net_V_for_2Vdiff": {
+      "PWR_BTN_SENSE": 0.0018914636051623654
+    },
+    "case": "low_z_stress"
+  },
+  {
+    "x_mm": 43,
+    "grid_mm": 0.01,
+    "h_mm": 0.10934,
+    "cu_mm": 0.028,
+    "etch_factor": 0.8,
+    "dk": 3.9,
+    "mask_er": 3.5,
+    "mask_sub_mm": 0.025,
+    "mask_cu_mm": 0.01,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 111.97320676357528,
+    "epsilon_eff": 2.8094984038628934,
+    "floating_net_V_for_2Vdiff": {
+      "PWR_BTN_SENSE": 0.0016804042446469424
+    },
+    "case": "high_z_stress"
+  },
+  {
+    "x_mm": 20,
+    "grid_mm": 0.005,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 88.63181968318683,
+    "epsilon_eff": 3.0625119296931063,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0010926092461517605
+    },
+    "case": "nom_mask_float"
+  },
+  {
+    "x_mm": 20,
+    "grid_mm": 0.005,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 88.63181968318683,
+    "epsilon_eff": 3.0625119296931063,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0010926092461517605
+    },
+    "case": "nom_mask_power_ac_gnd"
+  },
+  {
+    "x_mm": 20,
+    "grid_mm": 0.005,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 0,
+    "mask_sub_mm": 0,
+    "mask_cu_mm": 0,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 95.00871732367031,
+    "epsilon_eff": 2.665202493901261,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.001027454938984729
+    },
+    "case": "nom_air"
+  },
+  {
+    "x_mm": 20,
+    "grid_mm": 0.005,
+    "h_mm": 0.08946,
+    "cu_mm": 0.042,
+    "etch_factor": 1.2,
+    "dk": 4.3,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.035,
+    "mask_cu_mm": 0.03,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 72.7831141229795,
+    "epsilon_eff": 3.2639794426551503,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0011143953613502455
+    },
+    "case": "low_z_stress"
+  },
+  {
+    "x_mm": 20,
+    "grid_mm": 0.005,
+    "h_mm": 0.10934,
+    "cu_mm": 0.028,
+    "etch_factor": 0.8,
+    "dk": 3.9,
+    "mask_er": 3.5,
+    "mask_sub_mm": 0.025,
+    "mask_cu_mm": 0.01,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 109.6369279963382,
+    "epsilon_eff": 2.885930384780293,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.001052479001838455
+    },
+    "case": "high_z_stress"
+  },
+  {
+    "x_mm": 25,
+    "grid_mm": 0.005,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 88.63177741061921,
+    "epsilon_eff": 3.0625099364469044,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0010926158461077799
+    },
+    "case": "nom_mask_float"
+  },
+  {
+    "x_mm": 25,
+    "grid_mm": 0.005,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 88.63177741061921,
+    "epsilon_eff": 3.0625099364469044,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0010926158461077799
+    },
+    "case": "nom_mask_power_ac_gnd"
+  },
+  {
+    "x_mm": 25,
+    "grid_mm": 0.005,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 0,
+    "mask_sub_mm": 0,
+    "mask_cu_mm": 0,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 95.00867010349798,
+    "epsilon_eff": 2.665200866189745,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0010274634977728968
+    },
+    "case": "nom_air"
+  },
+  {
+    "x_mm": 25,
+    "grid_mm": 0.005,
+    "h_mm": 0.08946,
+    "cu_mm": 0.042,
+    "etch_factor": 1.2,
+    "dk": 4.3,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.035,
+    "mask_cu_mm": 0.03,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 72.78308813806801,
+    "epsilon_eff": 3.263978011794736,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.00111440148267679
+    },
+    "case": "low_z_stress"
+  },
+  {
+    "x_mm": 25,
+    "grid_mm": 0.005,
+    "h_mm": 0.10934,
+    "cu_mm": 0.028,
+    "etch_factor": 0.8,
+    "dk": 3.9,
+    "mask_er": 3.5,
+    "mask_sub_mm": 0.025,
+    "mask_cu_mm": 0.01,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 109.6368594425738,
+    "epsilon_eff": 2.885927738301527,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0010524860999245203
+    },
+    "case": "high_z_stress"
+  },
+  {
+    "x_mm": 31,
+    "grid_mm": 0.005,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 88.79057945699319,
+    "epsilon_eff": 3.0685821661993127,
+    "floating_net_V_for_2Vdiff": {
+      "3V3_SYS": -0.0060490793052599,
+      "LCD_CS": 0.00108788027110912
+    },
+    "case": "nom_mask_float"
+  },
+  {
+    "x_mm": 31,
+    "grid_mm": 0.005,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 88.77367382786812,
+    "epsilon_eff": 3.0676306981371955,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0010884865556429469
+    },
+    "case": "nom_mask_power_ac_gnd"
+  },
+  {
+    "x_mm": 31,
+    "grid_mm": 0.005,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 0,
+    "mask_sub_mm": 0,
+    "mask_cu_mm": 0,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 95.16068294580965,
+    "epsilon_eff": 2.6715077401199236,
+    "floating_net_V_for_2Vdiff": {
+      "3V3_SYS": -0.0046012972311563136,
+      "LCD_CS": 0.0010234501098175344
+    },
+    "case": "nom_air"
+  },
+  {
+    "x_mm": 31,
+    "grid_mm": 0.005,
+    "h_mm": 0.08946,
+    "cu_mm": 0.042,
+    "etch_factor": 1.2,
+    "dk": 4.3,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.035,
+    "mask_cu_mm": 0.03,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 72.93180041303512,
+    "epsilon_eff": 3.2702896629530076,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0011093506995920133
+    },
+    "case": "low_z_stress"
+  },
+  {
+    "x_mm": 31,
+    "grid_mm": 0.005,
+    "h_mm": 0.10934,
+    "cu_mm": 0.028,
+    "etch_factor": 0.8,
+    "dk": 3.9,
+    "mask_er": 3.5,
+    "mask_sub_mm": 0.025,
+    "mask_cu_mm": 0.01,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 109.77216836120465,
+    "epsilon_eff": 2.8901425321835337,
+    "floating_net_V_for_2Vdiff": {
+      "3V3_SYS": -0.005618199570661296,
+      "LCD_CS": 0.0010488509083227552
+    },
+    "case": "high_z_stress"
+  },
+  {
+    "x_mm": 35,
+    "grid_mm": 0.005,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 88.61754075400367,
+    "epsilon_eff": 3.0618281446507076,
+    "floating_net_V_for_2Vdiff": {
+      "3V3_SYS": -0.0060826087112043035,
+      "LCD_CS": 0.000746650050149097
+    },
+    "case": "nom_mask_float"
+  },
+  {
+    "x_mm": 35,
+    "grid_mm": 0.005,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 88.60030208618146,
+    "epsilon_eff": 3.0608554375974806,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0007471742046098795
+    },
+    "case": "nom_mask_power_ac_gnd"
+  },
+  {
+    "x_mm": 35,
+    "grid_mm": 0.005,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 0,
+    "mask_sub_mm": 0,
+    "mask_cu_mm": 0,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 94.99391267107255,
+    "epsilon_eff": 2.6645792773965105,
+    "floating_net_V_for_2Vdiff": {
+      "3V3_SYS": -0.004626975524256793,
+      "LCD_CS": 0.0007437543585646966
+    },
+    "case": "nom_air"
+  },
+  {
+    "x_mm": 35,
+    "grid_mm": 0.005,
+    "h_mm": 0.08946,
+    "cu_mm": 0.042,
+    "etch_factor": 1.2,
+    "dk": 4.3,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.035,
+    "mask_cu_mm": 0.03,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 72.75189701072134,
+    "epsilon_eff": 3.26195354446177,
+    "floating_net_V_for_2Vdiff": {
+      "LCD_CS": 0.0007065936770045731
+    },
+    "case": "low_z_stress"
+  },
+  {
+    "x_mm": 35,
+    "grid_mm": 0.005,
+    "h_mm": 0.10934,
+    "cu_mm": 0.028,
+    "etch_factor": 0.8,
+    "dk": 3.9,
+    "mask_er": 3.5,
+    "mask_sub_mm": 0.025,
+    "mask_cu_mm": 0.01,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 109.62520173413617,
+    "epsilon_eff": 2.8854946383618443,
+    "floating_net_V_for_2Vdiff": {
+      "3V3_SYS": -0.0056425873281995284,
+      "LCD_CS": 0.0007663160622590294
+    },
+    "case": "high_z_stress"
+  },
+  {
+    "x_mm": 39,
+    "grid_mm": 0.005,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 88.61693959594548,
+    "epsilon_eff": 3.0617968775300715,
+    "floating_net_V_for_2Vdiff": {
+      "I2C_SCL": -3.3058608542108944e-05,
+      "3V3_SYS": -0.006082159733110228
+    },
+    "case": "nom_mask_float"
+  },
+  {
+    "x_mm": 39,
+    "grid_mm": 0.005,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 88.59971230139418,
+    "epsilon_eff": 3.060824930849159,
+    "floating_net_V_for_2Vdiff": {
+      "I2C_SCL": -2.4316111941314442e-05
+    },
+    "case": "nom_mask_power_ac_gnd"
+  },
+  {
+    "x_mm": 39,
+    "grid_mm": 0.005,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 0,
+    "mask_sub_mm": 0,
+    "mask_cu_mm": 0,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 94.99325215462441,
+    "epsilon_eff": 2.6645529703085846,
+    "floating_net_V_for_2Vdiff": {
+      "I2C_SCL": -4.590533158922967e-05,
+      "3V3_SYS": -0.0046266431886235835
+    },
+    "case": "nom_air"
+  },
+  {
+    "x_mm": 39,
+    "grid_mm": 0.005,
+    "h_mm": 0.08946,
+    "cu_mm": 0.042,
+    "etch_factor": 1.2,
+    "dk": 4.3,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.035,
+    "mask_cu_mm": 0.03,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 72.7515020592977,
+    "epsilon_eff": 3.261928140982015,
+    "floating_net_V_for_2Vdiff": {
+      "I2C_SCL": -2.6778543772040745e-05
+    },
+    "case": "low_z_stress"
+  },
+  {
+    "x_mm": 39,
+    "grid_mm": 0.005,
+    "h_mm": 0.10934,
+    "cu_mm": 0.028,
+    "etch_factor": 0.8,
+    "dk": 3.9,
+    "mask_er": 3.5,
+    "mask_sub_mm": 0.025,
+    "mask_cu_mm": 0.01,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 109.62433405879776,
+    "epsilon_eff": 2.8854592717123824,
+    "floating_net_V_for_2Vdiff": {
+      "I2C_SCL": -4.928641895376698e-05,
+      "3V3_SYS": -0.0056423805088034506
+    },
+    "case": "high_z_stress"
+  },
+  {
+    "x_mm": 43,
+    "grid_mm": 0.005,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 88.62795640247342,
+    "epsilon_eff": 3.062297805524341,
+    "floating_net_V_for_2Vdiff": {
+      "PWR_BTN_SENSE": 0.0019783350655402467
+    },
+    "case": "nom_mask_float"
+  },
+  {
+    "x_mm": 43,
+    "grid_mm": 0.005,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 88.62795640247342,
+    "epsilon_eff": 3.062297805524341,
+    "floating_net_V_for_2Vdiff": {
+      "PWR_BTN_SENSE": 0.0019783350655402467
+    },
+    "case": "nom_mask_power_ac_gnd"
+  },
+  {
+    "x_mm": 43,
+    "grid_mm": 0.005,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 0,
+    "mask_sub_mm": 0,
+    "mask_cu_mm": 0,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 95.0045718592618,
+    "epsilon_eff": 2.6650163859297593,
+    "floating_net_V_for_2Vdiff": {
+      "PWR_BTN_SENSE": 0.0016690516086996208
+    },
+    "case": "nom_air"
+  },
+  {
+    "x_mm": 43,
+    "grid_mm": 0.005,
+    "h_mm": 0.08946,
+    "cu_mm": 0.042,
+    "etch_factor": 1.2,
+    "dk": 4.3,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.035,
+    "mask_cu_mm": 0.03,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 72.77942078531824,
+    "epsilon_eff": 3.2637280292583157,
+    "floating_net_V_for_2Vdiff": {
+      "PWR_BTN_SENSE": 0.0020307544371096506
+    },
+    "case": "low_z_stress"
+  },
+  {
+    "x_mm": 43,
+    "grid_mm": 0.005,
+    "h_mm": 0.10934,
+    "cu_mm": 0.028,
+    "etch_factor": 0.8,
+    "dk": 3.9,
+    "mask_er": 3.5,
+    "mask_sub_mm": 0.025,
+    "mask_cu_mm": 0.01,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 109.63333033887179,
+    "epsilon_eff": 2.885775754452493,
+    "floating_net_V_for_2Vdiff": {
+      "PWR_BTN_SENSE": 0.0018721902019083175
+    },
+    "case": "high_z_stress"
+  },
+  {
+    "x_mm": 31,
+    "grid_mm": 0.0025,
+    "h_mm": 0.10934,
+    "cu_mm": 0.028,
+    "etch_factor": 0.8,
+    "dk": 3.9,
+    "mask_er": 3.5,
+    "mask_sub_mm": 0.025,
+    "mask_cu_mm": 0.01,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 109.85957756621274,
+    "epsilon_eff": 2.863170765486116,
+    "floating_net_V_for_2Vdiff": {
+      "3V3_SYS": -0.006060062754334268,
+      "LCD_CS": 0.0011193678951298843
+    },
+    "case": "high_z_stress"
+  },
+  {
+    "x_mm": 35,
+    "grid_mm": 0.0025,
+    "h_mm": 0.0994,
+    "cu_mm": 0.035,
+    "etch_factor": 1.0,
+    "dk": 4.1,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.0305,
+    "mask_cu_mm": 0.0152,
+    "ac_ground_3v3": false,
+    "zdiff_ohm": 89.48605972149954,
+    "epsilon_eff": 3.051468650665983,
+    "floating_net_V_for_2Vdiff": {
+      "3V3_SYS": -0.0065095851496332876,
+      "LCD_CS": 0.0007697616181175103
+    },
+    "case": "nom_mask_float"
+  },
+  {
+    "x_mm": 39,
+    "grid_mm": 0.0025,
+    "h_mm": 0.08946,
+    "cu_mm": 0.042,
+    "etch_factor": 1.2,
+    "dk": 4.3,
+    "mask_er": 3.8,
+    "mask_sub_mm": 0.035,
+    "mask_cu_mm": 0.03,
+    "ac_ground_3v3": true,
+    "zdiff_ohm": 73.29888044554157,
+    "epsilon_eff": 3.232304292755461,
+    "floating_net_V_for_2Vdiff": {
+      "I2C_SCL": -1.927343758208358e-05
+    },
+    "case": "low_z_stress"
+  }
+]

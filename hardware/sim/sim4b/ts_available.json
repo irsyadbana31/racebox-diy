@@ -1,0 +1,1759 @@
+{
+  "model": "voltage divider R34 from REGN, R35 parallel RT1 to GND. Constant beta contract; not calibrated thermistor table. R/B tolerance +/-3% illustrative. Comparator limits from local BQ PDF p12. No thermal attachment or transient validation.",
+  "nominal_ratios": {
+    "0": 0.7374865783048431,
+    "10": 0.685950031712775,
+    "25": 0.5893605731482624,
+    "45": 0.44389172710676805,
+    "60": 0.3414967591157703,
+    "85": 0.20932313019433313
+  },
+  "crossings": {
+    "hot_threshold_group1": [
+      56.12256528783698,
+      63.360022896014385
+    ],
+    "hot_threshold_group2": [
+      54.50110089675522,
+      62.03836017677466
+    ],
+    "warm_threshold_group1": [
+      41.26534216981864,
+      47.82359830316196
+    ],
+    "warm_threshold_group2": [
+      40.73626670582203,
+      45.94969883505283
+    ]
+  },
+  "cases": [
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.438,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 45.883881242449064
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.438,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 44.587422219202296
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.438,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 47.727876057602515
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.438,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 46.30929683124137
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.438,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 45.978506309403855
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.438,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 44.675810733462896
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.438,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 47.82359830316196
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.438,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 46.39864606155001
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.438,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 45.177667483356316
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.438,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 43.92765081333809
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.438,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 47.01348410783899
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.438,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 45.64236272133425
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.438,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 45.27407943620486
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.438,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 44.01773316816306
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.438,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 47.11101146576985
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.438,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 45.733422156249645
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.447,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 44.5963192547334
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.447,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 43.38439736634487
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.447,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 46.42541739068375
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.447,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 45.09322279647816
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.447,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 44.694234229816374
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.447,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 43.47590474531924
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.447,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 46.52446307590722
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.447,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 45.185721000276516
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.447,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 43.8916482401614
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.447,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 42.725737423976426
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.447,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 45.71261928571474
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.447,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 44.42743952535679
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.447,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 43.991424945523846
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.447,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 42.81901025038306
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.447,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 45.81354562674031
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.447,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 44.521720177134654
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.458,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 43.03295211801694
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.458,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 41.92286504922495
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.458,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 44.844044275987216
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.458,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 43.61590441045834
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.458,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 43.135058251270465
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.458,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 42.01834733566196
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.458,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 44.94732367578305
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.458,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 43.71241575634153
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.458,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 42.32992543706828
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.458,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 41.26534216981864
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.458,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 44.13294972859623
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.458,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 42.951303619409515
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.458,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 42.43398992559892
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.458,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 41.36268237641971
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.458,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 44.238207309036596
+    },
+    {
+      "threshold": "warm_threshold_group1",
+      "ratio": 0.458,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 43.04969070567526
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.451,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 44.02660997910485
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.451,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 42.85190090658054
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.451,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 45.84913615228223
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.451,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 44.55496629281001
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.451,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 44.12602668308077
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.451,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 42.94483232159919
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.451,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 45.94969883505283
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.451,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 44.648902247903806
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.451,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 43.32256789058599
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.451,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 42.19368293054359
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.451,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 45.13698891914092
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.451,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 43.88964184751083
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.451,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 43.42388078143162
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.451,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 42.288412765428546
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.451,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 45.23946703552102
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.451,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 43.985393515574145
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.457,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 43.17466003959012
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.457,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 42.055379048198034
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.457,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 44.987380617497735
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.457,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 43.749846662405474
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.457,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 43.27637706816458
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.457,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 42.15049223093237
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.457,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 45.090266969078044
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.457,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 43.84598536051422
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.457,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 42.4714949934033
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.457,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 41.3977630313548
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.457,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 44.276142467048174
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.457,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 43.08514872799347
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.457,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 42.575161346130386
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.457,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 41.494725489963315
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.457,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 44.38099788416477
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.457,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 43.183154445678696
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.462,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 42.466870821089714
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.462,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 41.39343780374699
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.462,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 44.2714652641487
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.462,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 43.08077697103013
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.462,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 42.57055014803396
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.462,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 41.490412571940595
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.462,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 44.376333786752895
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.462,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 43.17879511630426
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.462,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 41.76437507770012
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.462,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 40.73626670582203
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.462,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 43.56092231391639
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.462,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 42.41654373926619
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.462,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 41.87004940045247
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.462,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 40.83513446785409
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.462,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 43.66780599818176
+    },
+    {
+      "threshold": "warm_threshold_group2",
+      "ratio": 0.462,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 42.51647300883948
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.337,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 61.26821446824525
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.337,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 58.91517765114409
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.337,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 63.294902910658465
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.337,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 60.7963024027587
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.337,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 61.332552197529395
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.337,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 58.97491715904172
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.337,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 63.360022896014385
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.337,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 60.8567207291712
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.337,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 60.53276905064817
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.337,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 58.23218858932901
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.337,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 62.55052630255037
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.337,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 60.10556130572715
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.337,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 60.598245153984095
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.337,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 58.29300245068353
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.337,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 62.61679673786105
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.337,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 60.16706476134149
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.342,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 60.448413253985706
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.342,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 58.15383709001051
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.342,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 62.465147364249134
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.342,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 60.026321533529455
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.342,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 60.51402157356054
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.342,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 58.214775746381946
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.342,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 62.53155141693534
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.342,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 60.087951034643055
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.342,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 59.71494893856166
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.342,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 57.47247135378157
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.342,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 61.72279794741334
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.342,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 59.33724006791229
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.342,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 59.781721398551184
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.342,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 57.53450893581626
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.342,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 61.790378464733834
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.342,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 59.399979495540805
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.351,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 58.992490711340196
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.351,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 56.801140282482294
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.351,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 60.99160723691378
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.351,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 58.658322565831355
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.351,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 59.06043581374658
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.351,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 56.86428504451206
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.351,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 61.060372788450394
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.351,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 58.72218023778785
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.351,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 58.262442721523854
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.351,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 56.12256528783698
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.351,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 60.25275447280123
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.351,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 57.97209508258763
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.351,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 58.33159967556688
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.351,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 56.186854486288524
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.351,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 60.32274465896259
+    },
+    {
+      "threshold": "hot_threshold_group1",
+      "ratio": 0.351,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 58.037108607839315
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.345,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 59.9603565883709
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.345,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 57.70046908598792
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.345,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 61.97117624018037
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.345,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 59.56781784429191
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.345,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 60.026736619595084
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.345,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 57.76213619748066
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.345,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 62.03836017677466
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.345,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 59.63018309490016
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.345,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 59.22805222985184
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.345,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 57.020052192499605
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.345,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 61.230013926573264
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.345,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 58.87970659887188
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.345,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 59.295612111488566
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.345,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 57.08283321358496
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.345,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 61.29839018900586
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.345,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 58.943196897022545
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.353,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 58.672231910567945
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.353,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 56.503485428011146
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.353,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 60.66748353460653
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.353,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 58.35730901453971
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.353,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 58.740705259693726
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.353,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 56.567129021230784
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.353,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 60.736782907837295
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.353,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 58.42167049646147
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.353,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 57.94291744052052
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.353,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 55.82550804345951
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.353,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 59.92938169422021
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.353,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 57.67169283652689
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.353,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 58.0126134849875
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.353,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 55.89030641857411
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.353,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 59.999916649866435
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.353,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 57.737220611628146
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.362,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 57.24494721736451
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.362,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 55.17648875264601
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.362,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 59.223020030958395
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.362,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 57.015375881230085
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.362,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 57.3158396529071
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.362,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 55.24241729583534
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.362,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 59.29476396501914
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.362,
+      "r34_ohm": 5177.7,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 57.08204507111529
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.362,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 56.5188204354599
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.362,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 54.50110089675522
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.362,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 58.48818225618183
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.362,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 29799.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 56.332409299099055
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.362,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3331.95,
+      "crossing_C": 56.59098549999524
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.362,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 9700.0,
+      "beta_K": 3538.05,
+      "crossing_C": 54.568231869874495
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.362,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3331.95,
+      "crossing_C": 58.56121218477571
+    },
+    {
+      "threshold": "hot_threshold_group2",
+      "ratio": 0.362,
+      "r34_ohm": 5282.3,
+      "r35_ohm": 30401.0,
+      "r25_ohm": 10300.0,
+      "beta_K": 3538.05,
+      "crossing_C": 56.40029286429805
+    }
+  ]
+}

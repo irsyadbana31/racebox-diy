@@ -1,0 +1,31 @@
+Warning: can't find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * i2c lumped rc, stressed total c; 100 ohm illustrative sink switch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                       3.45
+bus                                   0.071178
+ctl                                          1
+vctl#branch                                  0
+vdd#branch                         -0.00071178
+
+
+No. of Data Rows : 4015
+
+  Measurements for Transient Analysis
+
+rise                =  4.822025e-07 targ=  1.673724e-06 trig=  1.191522e-06
+low                 =  7.117805e-02
+
+ngspice-44.2 done
