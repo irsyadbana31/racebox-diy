@@ -1,0 +1,101 @@
+{
+  "passed": false,
+  "errorCount": 3,
+  "warningCount": 1,
+  "basicCount": 21,
+  "extendedCount": 37,
+  "padOverlapCount": 1,
+  "padGapTightCount": 0,
+  "minPadGapMil": 0,
+  "tightestPadPair": {
+    "padA": "C8.1",
+    "padB": "C50.1",
+    "netA": "5V_LCD",
+    "netB": "5V_LCD",
+    "gapMil": 0,
+    "gapMm": 0,
+    "pasteOverlapMil2": 0.2,
+    "pasteAssumedFromPad": true,
+    "shapeApproximated": false
+  },
+  "silkOffBoardCount": 1,
+  "gtoBoundsMil": {
+    "minX": 196.85,
+    "minY": 405.51,
+    "maxX": 3068.9,
+    "maxY": 2726
+  },
+  "gboBoundsMil": {
+    "minX": 842.64,
+    "minY": 1476.38,
+    "maxX": 4074.8,
+    "maxY": 2228.35
+  },
+  "allowedOverhang": [],
+  "liveEnrichment": {
+    "applied": true,
+    "pcbUuid": "e28c279a3001edce",
+    "counts": {
+      "components": 157,
+      "pads": 542,
+      "silkTexts": 18,
+      "freeSilkTexts": 18,
+      "designatorSilkTexts": 0,
+      "tracks": 1846,
+      "arcs": 0,
+      "vias": 386,
+      "pours": 4,
+      "fills": 30,
+      "regions": 22,
+      "outlineSegments": 52
+    },
+    "outlineBoundsMil": {
+      "minX": 0,
+      "minY": 0,
+      "maxX": 5196.85,
+      "maxY": 2677.17
+    },
+    "warnings": []
+  },
+  "diagnostics": [
+    {
+      "code": "PCB_COURTYARD_OVERLAP",
+      "severity": "error",
+      "category": "layout",
+      "message": "Courtyard overlap between C8 and C50 on top.",
+      "refs": [
+        "C8",
+        "C50"
+      ],
+      "suggestion": "Move C8 or C50 to clear courtyard collision."
+    },
+    {
+      "code": "PCB_MISSING_DFM_FEATURES",
+      "severity": "warning",
+      "category": "layout",
+      "message": "DFM/testability gaps: fiducials=0 (need >=3), mounting_holes=0 (need >=2), test_points=0 (need >=1).",
+      "suggestion": "Add 3 global fiducials, >=2 M3 mounting holes, and oscilloscope test points."
+    },
+    {
+      "code": "PCB_PAD_OVERLAP",
+      "severity": "error",
+      "category": "layout",
+      "message": "Pad overlap between C8.1 and C50.1 (same net 5V_LCD): gap=0 mil (0 mm). pasteOverlap=0.2 mil² [pasteAssumedFromPad]",
+      "refs": [
+        "C8",
+        "C50"
+      ],
+      "nets": [
+        "5V_LCD"
+      ],
+      "suggestion": "Separate C8 and C50 so copper pads and paste apertures have >= 6 mil clearance."
+    },
+    {
+      "code": "PCB_SILK_OFF_BOARD",
+      "severity": "error",
+      "category": "layout",
+      "message": "Silkscreen free_text \"1\" on GTO extends 48.83 mil (1.24 mm) outside board outline [0..5196.850393700787, 0..2677.165354330709]; bbox=[215..248.9, 2675..2726] (estimated:true).",
+      "suggestion": "Move \"1\" inside board outline."
+    }
+  ]
+}

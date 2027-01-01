@@ -1,4 +1,8 @@
-# RaceBox Phase 5.5 (Tuned) • owner review • fabrication hold
+# Phase 5.5 pre-freeze • 2027-01-01 • fabrication hold
+
+[Current review and verification](../output/pcb1-phase5.5-prefreeze-20270101/REVIEW.md) supersedes the historical snapshot below. Measured after GUI save and cold reopen, R24 is C25768 22 kΩ and USB_90R is 0.160 mm wide with 0.220 mm parallel gap. ERC retains the F1 warning. Review the existing C8/C50 paste contact and silk clipping. Both CR1220 ONLY legends conflict with the new manual BR1220 recommendation. See the [updated specification](../../docs/2026-12-31-phase55-spec.md) for owner firmware limits.
+
+## Historical tuned baseline
 
 Measured on 2026-12-31 UTC from EasyEDA project `4208571c8bd9425db59c62cdd44b830c`, PCB `e28c279a3001edce`. The original EasyEDA project name still contains `Phase 5.2 WIP`; schematic sheet versions are `Phase 5.5`. All surgical tuning edits were journaled in `hardware/phase55/tune-journal.jsonl`, saved via GUI `Ctrl+S`, cold-reopened after graceful Close All, and freshly exported here. Owner review of `top.png`, `bottom.png`, and `canvas.png` is pending. **No JLCPCB order has been placed.**
 

@@ -17,7 +17,7 @@ old={r['lcsc']:r['value'] for r in read(o.parent/'pcb1-phase5.4-canvas-20261231'
 def row(refs):
  p=parts[refs[0]]
  assert len({(parts[k]['SupplierId'],parts[k]['ManufacturerId'],parts[k]['Footprint']['name']) for k in refs})==1
- return dict(Designator=', '.join(refs),value=old.get(p['SupplierId'],p['ManufacturerId'] or p['Footprint']['name']),footprint=p['Footprint']['name'],lcsc=p['SupplierId'],quantity=len(refs),manufacturer=p['Manufacturer'],mpn=p['ManufacturerId'])
+ return dict(Designator=', '.join(refs),value=old.get(p['SupplierId'],p['OtherProperty'].get('Value') or p['ManufacturerId'] or p['Footprint']['name']),footprint=p['Footprint']['name'],lcsc=p['SupplierId'],quantity=len(refs),manufacturer=p['Manufacturer'],mpn=p['ManufacturerId'])
 smt=[];prices=[];total=Decimal(0);pilot=Decimal(0)
 for s in stock:
  refs=sorted(k for k,p in parts.items() if k not in dnp and p['SupplierId']==s['lcsc'])

@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "project": "RaceBox DIY MyChron6",
   "phase": "5.5",
-  "frozen_date": "2026-12-31",
-  "source": "hardware/output/pcb1-phase5.5-tuned-20261231",
+  "frozen_date": null,
+  "source": "hardware/output/pcb1-phase5.5-prefreeze-20270101",
   "board": {
     "width_mm": 132.0,
     "height_mm": 68.0,
@@ -204,7 +204,7 @@
     },
     {
       "ref": "BT1",
-      "role": "CR1220 cell",
+      "role": "CR1220-A1 holder, BR1220 recommended for manual fit",
       "x_mm": 70.0,
       "y_mm": 52.0,
       "side": "B",
@@ -337,10 +337,10 @@
     "mounting_style": "PARKED",
     "max_component_height_top_mm": "TBD"
   },
-  "status": "spec locked, fabrication and shipping hold",
+  "status": "Pre-freeze candidate. Fabrication and shipping on hold pending owner review and qualification.",
   "bench_tests": [
     "Antenna bias startup/load-release peaks",
-    "CR1220 cold-voltage qualification",
+    "BT1 BR1220 cold loaded voltage, retention, reverse current and high-temperature qualification",
     "Cell simulator startup, overcharge, cutoff, reversal and USB hot-plug qualification",
     "Cell-contact RT1 thermal response and charger cutoff",
     "Reverse cell with USB isolation using a current-limited simulator",
@@ -424,7 +424,7 @@
   },
   "battery_requirement": "J5 BH-21700-B1BJ001, standard 70 mm unprotected flat-top 21700 only. No DW01A.",
   "phase55": {
-    "provenance": "Limits from owner. Counts, geometry, and guardrails measured from cold-reopened Phase 5.5 tuned export (pcb1-phase5.5-tuned-20261231); copper resistances are 0.05 mm mesh estimates; fabrication and shipping on hold.",
+    "provenance": "Pre-freeze limits from owner, 2027-01-01. Geometry and BOM measured from cold-reopened export in source. tuned_tuning_results retains the 2026-12-31 baseline, including resistance estimates.",
     "pilot_units": 5,
     "spec": "docs/2026-12-31-phase55-spec.md",
     "F1": {
@@ -451,10 +451,15 @@
     },
     "limits": {
       "IINDPM_A": 2,
-      "ICHG_A": 1.5,
+      "ICHG_A": 1.0,
       "continuous_discharge_max_A": 1.5,
       "BATFET_DIS_V": 3,
-      "VBUS_resistance_exclusive_max_mohm": 40
+      "VBUS_resistance_exclusive_max_mohm": 40,
+      "ICHG_default_A": 1.0,
+      "ICHG_max_cool_room_only_A": 1.5,
+      "ICHG_prohibited_A": [
+        2.0
+      ]
     },
     "parallel_C8": {
       "lcsc": "C86295",
@@ -523,6 +528,41 @@
         1
       ],
       "erc_warning_note": "ATTRMATCHCODE on F1 approved custom footprint RaceBox_F1_BHFUSE_1812_P5.23; no rules suppressed"
+    },
+    "R24": {
+      "value_ohm": 22000,
+      "lcsc": "C25768",
+      "mpn": "0402WGF2202TCE",
+      "manufacturer": "UNI-ROYAL",
+      "package": "0402",
+      "tolerance_pct": 1,
+      "jlcpcb_class": "Basic"
+    },
+    "USB_90R": {
+      "positive": "USB_DP",
+      "negative": "USB_DM",
+      "width_mm": 0.16,
+      "gap_mm": 0.22,
+      "pitch_mm": 0.38,
+      "skew_exclusive_max_mm": 0.05,
+      "reference": "Bottom over continuous G2 GND",
+      "connector_escape_width_mm": 0.15,
+      "scope": "Nominal spacing on coupled runs. Preserve existing centerlines and J1 escapes."
+    },
+    "BT1": {
+      "holder": "CR1220-A1",
+      "footprint": "BAT-SMD_CR1220-2",
+      "manual_cell_recommendation": "BR1220",
+      "rated_max_C": 85,
+      "review": "Resolve CR1220 ONLY legend on both sides before assembly. Cell is manual, excluded from SMT."
+    },
+    "firmware": {
+      "charge": "Use limits.ICHG_default_A. Allow up to 1.5 A only in a cool room. Never enable 2.0 A charging. IINDPM is a separate input limit.",
+      "RT1_TS_WARM_charge_cutoff_required": true,
+      "ESP32_S3_Octal_PSRAM_ECC_enabled": true,
+      "PSRAM_target_C": 85,
+      "ILI9488_SPI2_max_MHz": 20,
+      "ILI9488_SPI2_bringup_MHz": 10
     }
   }
 }

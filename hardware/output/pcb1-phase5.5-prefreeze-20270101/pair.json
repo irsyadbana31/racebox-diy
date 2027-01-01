@@ -1,0 +1,1 @@
+{"ok":true,"path":"PCB_Drc.getAllDifferentialPairs","resolvedPath":"eda.pcb_Drc.getAllDifferentialPairs","result":[{"name":"USB_90R","positiveNet":"USB_DP","negativeNet":"USB_DM"}],"targetDocument":{"uuid":"e28c279a3001edce","name":"PCB1","documentType":"pcb"}}

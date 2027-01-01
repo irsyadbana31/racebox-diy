@@ -1,0 +1,18 @@
+schematic.asc 489 pin/net symmetric differences 0 []
+pcb.asc 489 pin/net symmetric differences 0 []
+probe nets 93 missing pads set() splits {}
+SMD bounding box via overlaps 16 ['U2.25', 'U6.15']
+USB_DM layer 16 crossings []
+USB_DP layer 16 crossings []
+unique EP overlaps [('U2.25', 'GND', 45.4007982, 9.4005654), ('U2.25', 'GND', 45.4007982, 10.5005632), ('U2.25', 'GND', 45.4007982, 11.600560999999997), ('U2.25', 'GND', 45.798739999999995, 9.788905999999999), ('U2.25', 'GND', 45.798739999999995, 11.211305999999999), ('U2.25', 'GND', 46.500796, 9.4005654), ('U2.25', 'GND', 46.500796, 11.600560999999997), ('U2.25', 'GND', 46.50993999999999, 10.500105999999999), ('U2.25', 'GND', 47.22114, 9.788905999999999), ('U2.25', 'GND', 47.22114, 11.211305999999999), ('U2.25', 'GND', 47.650793699999994, 9.4005654), ('U2.25', 'GND', 47.650793699999994, 10.5005632), ('U2.25', 'GND', 47.650793699999994, 11.600560999999997), ('U6.15', 'GND', 65.600072, 10.750042), ('U6.15', 'GND', 66.49999400000002, 11.500103999999999), ('U6.15', 'GND', 67.650106, 11.500103999999999)]
+USB_DM sum mm 53.635588607340566 Bottom mm 42.58279086055137
+G2 uncovered mm2 0.0 (nan, nan, nan, nan) edge margin mm 0.04274328742808108
+USB_DP sum mm 53.63561400734056 Bottom mm 44.81275846055137
+G2 uncovered mm2 0.0 (nan, nan, nan, nan) edge margin mm 0.0029123440564621963
+GND via region area mm2 306.72380034849556
+GND-connected coverage USB_DM 0.0
+USB_DM raw G2 void bounds incl. launch antipad (15.31999476, 34.86999376, 15.479994439999999, 35.38617)
+USB_DM launch G2 clearance measured from via center mm 0.4361764000000008
+GND-connected coverage USB_DP 0.0
+USB_DP raw G2 void bounds incl. launch antipad (14.41999656, 32.96999756, 14.579996239999998, 33.532352047938446)
+USB_DP launch G2 clearance measured from via center mm 0.4823476078150209

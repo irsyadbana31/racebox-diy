@@ -1,0 +1,14 @@
+R24 common attributes, library device, footprint, pads and placement verified
+Via 386 unchanged
+Fill 30 unchanged
+Centerline lengths mm Counter({'USB_DP': 53.63561400734056, 'USB_DM': 53.635588607340566}) skew mm 2.5399999991293498e-05
+All 1846 centerlines retained. Width-only changes 24
+USB_90R rule assigned to both nets. All 4 pours linked.
+TopLayer.GTL changed mm2 0.1586851 bounds (8.12492, 8.43659, 118.92941, 62.0124) R24 ±3 mm 0.0 keepout mm2 0.0
+Gerber 0.160 mm segments 10 outside local 0.5 mm USB corridor delta mm2 3.514040928611735e-05
+BottomLayer.GBL changed mm2 1.9375487 bounds (14.0174, 32.5674, 46.57376, 46.59714) R24 ±3 mm 0.0 keepout mm2 0.0
+Gerber 0.160 mm segments 14 outside local 0.5 mm USB corridor delta mm2 0.000845898609945524
+long parallel section length mm 12.6 Gerber pitch mm 0.38000999999999857 edge gap mm 0.22000999999999857
+long parallel section length mm 14.900020000000001 Gerber pitch mm 0.3800099999999986 edge gap mm 0.22000999999999862
+InnerLayer1.G1 changed mm2 0.0 bounds (nan, nan, nan, nan) R24 ±3 mm 0.0 keepout mm2 0.0
+InnerLayer2.G2 changed mm2 0.0 bounds (nan, nan, nan, nan) R24 ±3 mm 0.0 keepout mm2 0.0

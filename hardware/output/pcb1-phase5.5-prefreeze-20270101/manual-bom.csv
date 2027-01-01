@@ -1,0 +1,3 @@
+Designator,mpn,quantity,assembly,connections
+RT1,103AT-2,1,Insulated leads bonded to Bottom cell with strain relief,CHG_TS/GND
+BT1,BR1220,1,Recommended 85 °C cell for existing CR1220-A1 holder (BAT-SMD_CR1220-2). Resolve CR1220 ONLY legends before fitting. Manual only.,BT1 holder contacts
