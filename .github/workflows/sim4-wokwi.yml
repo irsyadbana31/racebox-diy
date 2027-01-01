@@ -1,0 +1,77 @@
+name: RaceBox Simulation 4 Wokwi
+on:
+  workflow_dispatch:
+    inputs:
+      gnss_baud:
+        description: GNSS fixture provisioned baud
+        required: true
+        default: '38400'
+        type: choice
+        options:
+          - '38400'
+          - '115200'
+          - '460800'
+permissions:
+  contents: read
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Prepare pinned CLI and prebuilt Wokwi firmware
+        shell: bash
+        working-directory: firmware/sim_hil
+        env:
+          GNSS_BAUD: ${{ inputs.gnss_baud }}
+        run: |
+          set -euo pipefail
+          mkdir -p runtime-output
+          cp -a artifacts/wokwi build-wokwi
+          sha256sum -c evidence/firmware_sha256.txt
+          sha256sum -c evidence/wasm_sha256.txt
+          python3 - <<'PY'
+          import json,os
+          p='diagram.json'
+          d=json.load(open(p))
+          for part in d['parts']:
+              if part['id']=='neo_m9n':
+                  part.setdefault('attrs',{})['baud']=os.environ['GNSS_BAUD']
+          json.dump(d,open(p,'w'),indent=2)
+          PY
+          curl -fsSL https://github.com/wokwi/wokwi-cli/releases/download/v0.29.1/wokwi-cli-linuxstatic-x64 -o "$RUNNER_TEMP/wokwi-cli"
+          chmod +x "$RUNNER_TEMP/wokwi-cli"
+          "$RUNNER_TEMP/wokwi-cli" --version
+          "$RUNNER_TEMP/wokwi-cli" lint --offline .
+      - name: Execute Wokwi virtual simulation
+        shell: bash
+        working-directory: firmware/sim_hil
+        env:
+          WOKWI_CLI_TOKEN: ${{ secrets.WOKWI_CLI_TOKEN }}
+        run: |
+          set -uo pipefail
+          if [[ -z "$WOKWI_CLI_TOKEN" ]]; then
+            echo "::error::Wokwi CI token is missing."
+            exit 1
+          fi
+          # Allow 45s of simulated time, independently guard wall time.
+          timeout 285 "$RUNNER_TEMP/wokwi-cli" --timeout 45000 --timeout-exit-code 0 \
+            --serial-log-file runtime-output/serial.log --vcd-file runtime-output/logic.vcd \
+            --screenshot-part lcd --screenshot-time 4000 --screenshot-file runtime-output/lcd.png . \
+            2>&1 | tee runtime-output/cli.log
+          rc=${PIPESTATUS[0]}
+          printf '%s\n' "$rc" > runtime-output/exit-code.txt
+          if [[ ! -s runtime-output/serial.log ]]; then
+            echo "::error::No simulator serial evidence; not a successful run."
+            exit 1
+          fi
+          cat runtime-output/serial.log
+          exit "$rc"
+      - name: Save actual simulator evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: sim4-wokwi-${{ inputs.gnss_baud }}
+          path: firmware/sim_hil/runtime-output/
+          if-no-files-found: warn
+          retention-days: 7
