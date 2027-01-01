@@ -1,0 +1,49 @@
+name: RaceBox Sim4B buttons and regression
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    defaults:
+      run:
+        working-directory: firmware/sim_hil
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify original firmware and fixture hashes
+        run: |
+          set -euo pipefail
+          mkdir -p runtime-output
+          cp -a artifacts/wokwi build-wokwi
+          sha256sum -c evidence/firmware_sha256.txt
+          sha256sum -c evidence/wasm_sha256.txt
+          curl -fsSL https://github.com/wokwi/wokwi-cli/releases/download/v0.29.1/wokwi-cli-linuxstatic-x64 -o "$RUNNER_TEMP/wokwi-cli"
+          chmod +x "$RUNNER_TEMP/wokwi-cli"
+          "$RUNNER_TEMP/wokwi-cli" lint --offline .
+      - name: Assert button count, capture actual LCD and serial
+        env:
+          WOKWI_CLI_TOKEN: ${{ secrets.WOKWI_CLI_TOKEN }}
+        run: |
+          set -uo pipefail
+          test -n "$WOKWI_CLI_TOKEN" || { echo "::error::Wokwi token not configured"; exit 1; }
+          timeout 285 "$RUNNER_TEMP/wokwi-cli" --timeout 45000 --timeout-exit-code 1 \
+            --scenario scenarios/buttons.yaml --serial-log-file runtime-output/serial.log \
+            --vcd-file runtime-output/logic.vcd . 2>&1 | tee runtime-output/cli.log
+          rc=${PIPESTATUS[0]}
+          printf '%s\n' "$rc" > runtime-output/exit-code.txt
+          test -s runtime-output/serial.log || exit 1
+          cat runtime-output/serial.log
+          test "$rc" -eq 0 || exit "$rc"
+          grep -F 'PASS button GPIO5 press count 2' runtime-output/serial.log || exit 1
+          grep -F 'PASS button GPIO3 press count 1' runtime-output/serial.log || exit 1
+          grep -F 'PASS button GPIO0 press count 1' runtime-output/serial.log || exit 1
+      - name: Save evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: sim4b-buttons
+          path: firmware/sim_hil/runtime-output/
+          if-no-files-found: warn
+          retention-days: 7

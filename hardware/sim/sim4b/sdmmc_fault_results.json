@@ -1,0 +1,21 @@
+{
+  "scope": "New host reference fixture, not actual ESP-IDF driver or real card wiring/capabilities; FAT16 uses pyfatfs, not IDF FatFS. No sudden power-loss atomicity guarantee. Native SDMMC/CRC/DMA controller still MARGIN. Golden CRC7/16; injection of named logical faults.",
+  "checks": {
+    "command CRC7 golden CMD0/CMD8 and CRC16 golden vector": "PASS",
+    "SDHC modeled init CMD0/8/55/41/2/3/7": "PASS",
+    "verified sector write and readback": "PASS",
+    "corrupt write CRC fails bounded retries": "PASS",
+    "corrupt read CRC cannot return data": "PASS",
+    "timeout bounded": "PASS",
+    "removed midwrite no phantom success": "PASS",
+    "after reinsert remount modeled, data intact": "PASS",
+    "ambiguous response never reports write success": "PASS",
+    "explicit readback reconciles ambiguous write": "PASS",
+    "absent card no read success": "PASS",
+    "real FAT16 write/reopen SHA256": "PASS",
+    "simulated partial staging file detected on remount": "PASS",
+    "previous file preserved before staging commit": "PASS",
+    "recovery write and remount verified": "PASS"
+  },
+  "count": 15
+}

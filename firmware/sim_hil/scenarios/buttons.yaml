@@ -1,0 +1,33 @@
+name: RaceBox Phase 5.5 button and peripheral regression
+version: 1
+author: RaceBox DIY test fixture
+steps:
+  - wait-serial: 'PASS PSRAM 8 MiB and 1 MiB pattern'
+  - delay: 1500ms
+  # 10 ms press should be rejected by 40ms debounce, then two real action presses.
+  - set-control: {part-id: btn5, name: pressed, value: 1}
+  - delay: 10ms
+  - set-control: {part-id: btn5, name: pressed, value: 0}
+  - delay: 150ms
+  - set-control: {part-id: btn5, name: pressed, value: 1}
+  - delay: 200ms
+  - set-control: {part-id: btn5, name: pressed, value: 0}
+  - delay: 200ms
+  - set-control: {part-id: btn5, name: pressed, value: 1}
+  - delay: 1000ms
+  - set-control: {part-id: btn5, name: pressed, value: 0}
+  - delay: 200ms
+  # Normal operating-state GPIO sense only. No claim of charger QON wake or boot straps.
+  - set-control: {part-id: btn3, name: pressed, value: 1}
+  - delay: 200ms
+  - set-control: {part-id: btn3, name: pressed, value: 0}
+  - delay: 200ms
+  - set-control: {part-id: btn0, name: pressed, value: 1}
+  - delay: 200ms
+  - set-control: {part-id: btn0, name: pressed, value: 0}
+  - delay: 200ms
+  - wait-serial: 'PASS button GPIO5 press count 2'
+  - wait-serial: 'PASS button GPIO3 press count 1'
+  - wait-serial: 'PASS button GPIO0 press count 1'
+  - wait-serial: 'PASS Touch two or more interrupts'
+  - take-screenshot: {part-id: lcd, save-to: runtime-output/lcd-final.png}
