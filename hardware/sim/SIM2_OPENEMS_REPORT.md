@@ -132,3 +132,18 @@ Independent offline quality checks on the extended P1 archive: 303 exact frequen
 | 1.700 | −10.924 | −3.401 | 32.088 + j15.608 |
 
 At 1.57542 GHz, versus previous coarse 0.362M/0.673M runs: S11 is 2.47/1.23 dB more negative, S21 is 1.06/0.75 dB less attenuated, and Zin real and imaginary components are higher (+8.40/+5.10 Ω real and +8.30/+6.10 Ω imaginary respectively). This is a limited comparison of a valid medium-model column, not confirmation of full mesh convergence or a guaranteed production result. S12/S22 and Zin U4 unavailable; USB 3D incomplete. Manufacturing corner screens and production HOLD remain as above. No board edits.
+
+## 2027-01-01 14:30 WIB: medium RF two-port simulation completed
+
+Both medium excitations used identical 11,310,300-cell physical model (354 × 426 × 75), f0=1.75 GHz, fc=1.50 GHz, PML_12, dt=21.1827 fs. P1 reached −40.78 dB at 1,321,320 steps (27.99 ns, 15,621.5 s). Supervised P2 reached −41.35 dB at 889,350 steps (18.84 ns, 9,993.14 s, 1,006.57 MC/s), exit status 0. Both had zero unused primitives and finite nonzero probes. P2's earlier interrupted attempts remain separate invalid evidence. Neither criterion implies strict monotonic energy decay or final mesh convergence.
+
+| GHz | S11 dB | S21 dB | S12 dB | S22 dB | Zin J2 Ω | Zin U4 Ω |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1.559 | −11.071 | −3.387 | −3.360 | −14.771 | 31.568+j13.983 | 34.656−j1.884 |
+| 1.57542 | −11.040 | −3.389 | −3.364 | −14.853 | 31.604+j14.197 | 34.758−j1.661 |
+| 1.610 | −10.991 | −3.397 | −3.371 | −15.079 | 31.706+j14.621 | 35.054−j1.141 |
+| 1.700 | −10.924 | −3.401 | −3.382 | −15.782 | 32.088+j15.608 | 36.020+j0.069 |
+
+P2 minimum relative incident amplitude 0.56835, wave reconstruction residual 1.13e−16, 491 samples per raw trace. Paired model/config matched exactly except intentional port excitation, IDs/display colors and elapsed runtime. The 303-point complex matrix has maximum singular value 0.85156 (2.5 GHz), so passive over sampled band; maximum complex reciprocity discrepancy |S21−S12| = 0.02809 at 2.45 GHz, at L1 0.01339 and magnitude difference 0.02469 dB. This is within the provisional 0.03 absolute preliminary screen, **not exact reciprocity**, and no symmetry or passivity enforced; do not mistake the screen for production spec. 50 Ω S2P round trip exact. Offline same-probe multi-cutoff DFT reproduces full records; at 90% time worst full-band complex change P1 0.00303, P2 0.00244 relative to full record. At 95% P1 0.00257, P2 0.00216. They indicate modest late-time sensitivity but are not absolute error bounds and do not waive fine-mask comparison. Prior coarse comparison at L1 as above: S11 −11.04 vs −8.57/−9.81 dB; S21 −3.39 vs −4.45/−4.14 dB. Medium result does not certify production robustness or mesh convergence.
+
+Artifacts: `dot_sim2/results/fullboard_rf_medium_mask_er3.8_long1500000.{s2p,csv,png}`, `..._matrix_qa.json`, and `check_rf_matrix.py`. The fine model will use the owner-requested narrower fc=0.90 GHz, setup-only grid 406×504×83 = 16,983,792 cells, dt 20.4028 fs; cap 1.6M steps ≈32.64 ns. Distinct excitation makes this a mesh-plus-excitation comparison; if material discrepancy, a same-pulse medium control is needed. USB four-port and RF air remain outstanding. Production HOLD remains.

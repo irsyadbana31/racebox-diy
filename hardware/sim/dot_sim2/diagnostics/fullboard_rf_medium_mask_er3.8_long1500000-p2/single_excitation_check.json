@@ -1,0 +1,29 @@
+{
+  "status": "single_excitation_only",
+  "excitation_port": 2,
+  "freq_points": 303,
+  "incident_min": 1.6462496061269597e-12,
+  "incident_max": 2.896549268423921e-12,
+  "incident_relative_min": 0.568348560155071,
+  "wave_reconstruction_error": 1.1295700899707568e-16,
+  "max_output_power_fraction": 0.50472158440605,
+  "trace_checks": {
+    "port_ut_1": {
+      "samples": 491,
+      "peak_absolute": 0.00329869322013
+    },
+    "port_ut_2": {
+      "samples": 491,
+      "peak_absolute": 0.00478438311256
+    },
+    "port_it_1": {
+      "samples": 491,
+      "peak_absolute": 6.6205553594e-05
+    },
+    "port_it_2": {
+      "samples": 491,
+      "peak_absolute": 0.000109000691737
+    }
+  },
+  "limitation": "Native stop met, no reciprocal column, fine mesh or sustained decay validation; not a complete two-port network."
+}

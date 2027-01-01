@@ -1,0 +1,239 @@
+{
+  "status": "medium_or_fine_matrix_simulated_not_mesh_convergence",
+  "geometry_matches_excluding_intentional_port_excitation_ids_display_colors": true,
+  "config_matches_except_driven_port_and_runtime": true,
+  "reference_ohm": 50,
+  "frequency_points": 303,
+  "max_singular_value": 0.8515556548265968,
+  "singular_value_worst_GHz": 2.5,
+  "reciprocity_max_complex_difference": 0.028093331358318416,
+  "reciprocity_worst_GHz": 2.45,
+  "reciprocity_L1_complex_difference": 0.01339484423721761,
+  "reciprocity_L1_magnitude_delta_dB": -0.02468663677762934,
+  "reciprocity_screen_limit_absolute": 0.03,
+  "reciprocity_preliminary_screen_pass": true,
+  "tail_diagnostics": [
+    {
+      "driven_port": 1,
+      "cuts": [
+        {
+          "fraction": 0.7,
+          "time_ns": 19.592425981869997,
+          "max_complex_error": [
+            0.01124421728976365,
+            0.0054720761369459765
+          ],
+          "worst_frequency_GHz": [
+            2.19,
+            2.18
+          ],
+          "L1_complex_error": [
+            0.00038638309022142865,
+            0.0002880544381466746
+          ],
+          "L1_magnitude_delta_dB": [
+            -0.010919126659468148,
+            -0.0036967783945764943
+          ],
+          "incident_relative_min": 0.5690534612027313
+        },
+        {
+          "fraction": 0.8,
+          "time_ns": 22.391343979280002,
+          "max_complex_error": [
+            0.005998233728345562,
+            0.003569321578517692
+          ],
+          "worst_frequency_GHz": [
+            2.19,
+            2.5
+          ],
+          "L1_complex_error": [
+            0.0004926513700166728,
+            0.00018662528404289326
+          ],
+          "L1_magnitude_delta_dB": [
+            -0.006449066603943621,
+            0.0012324508875161122
+          ],
+          "incident_relative_min": 0.5690568825183077
+        },
+        {
+          "fraction": 0.9,
+          "time_ns": 25.19026197669,
+          "max_complex_error": [
+            0.002996453070284047,
+            0.003030684292076081
+          ],
+          "worst_frequency_GHz": [
+            2.5,
+            2.5
+          ],
+          "L1_complex_error": [
+            0.00023787221782381202,
+            0.0002430918708915065
+          ],
+          "L1_magnitude_delta_dB": [
+            0.0065228390974869654,
+            -0.0009611437074048546
+          ],
+          "incident_relative_min": 0.569054179524428
+        },
+        {
+          "fraction": 0.95,
+          "time_ns": 26.589720975395,
+          "max_complex_error": [
+            0.0025723317583023217,
+            0.0009905059904302203
+          ],
+          "worst_frequency_GHz": [
+            2.5,
+            2.5
+          ],
+          "L1_complex_error": [
+            0.0004719344395820315,
+            0.0004652284406263392
+          ],
+          "L1_magnitude_delta_dB": [
+            -0.004101609888424562,
+            -0.0006804490508249827
+          ],
+          "incident_relative_min": 0.5690570849625142
+        },
+        {
+          "fraction": 1.0,
+          "time_ns": 27.9891799741,
+          "max_complex_error": [
+            1.2412670766236366e-16,
+            0.0
+          ],
+          "worst_frequency_GHz": [
+            2.06,
+            1.0
+          ],
+          "L1_complex_error": [
+            5.551115123125783e-17,
+            0.0
+          ],
+          "L1_magnitude_delta_dB": [
+            1.7763568394002505e-15,
+            0.0
+          ],
+          "incident_relative_min": 0.569055008080348
+        }
+      ]
+    },
+    {
+      "driven_port": 2,
+      "cuts": [
+        {
+          "fraction": 0.7,
+          "time_ns": 13.187209795480001,
+          "max_complex_error": [
+            0.00892688800639239,
+            0.006135262166075969
+          ],
+          "worst_frequency_GHz": [
+            2.195,
+            2.185
+          ],
+          "L1_complex_error": [
+            0.0005917008944868778,
+            0.0005756869521405863
+          ],
+          "L1_magnitude_delta_dB": [
+            -0.006651916191801721,
+            -0.019384843864052925
+          ],
+          "incident_relative_min": 0.5683208382550596
+        },
+        {
+          "fraction": 0.8,
+          "time_ns": 15.071096909120003,
+          "max_complex_error": [
+            0.00520900180149937,
+            0.0038269008655033923
+          ],
+          "worst_frequency_GHz": [
+            2.185,
+            2.5
+          ],
+          "L1_complex_error": [
+            0.0004317508647461379,
+            0.0003334362524982436
+          ],
+          "L1_magnitude_delta_dB": [
+            -0.00529675961205367,
+            -0.007385550095786897
+          ],
+          "incident_relative_min": 0.568296644838543
+        },
+        {
+          "fraction": 0.9,
+          "time_ns": 16.95498402276,
+          "max_complex_error": [
+            0.002438098919820008,
+            0.0019388190376556029
+          ],
+          "worst_frequency_GHz": [
+            2.235,
+            2.5
+          ],
+          "L1_complex_error": [
+            0.0004497063924483215,
+            0.00014477928253319892
+          ],
+          "L1_magnitude_delta_dB": [
+            -0.004404467043545246,
+            0.0018732972608752618
+          ],
+          "incident_relative_min": 0.56834553186479
+        },
+        {
+          "fraction": 0.95,
+          "time_ns": 17.896927579579998,
+          "max_complex_error": [
+            0.000757016973281603,
+            0.002159802403972164
+          ],
+          "worst_frequency_GHz": [
+            2.48,
+            2.5
+          ],
+          "L1_complex_error": [
+            0.00019641298269689085,
+            0.00014846777005823327
+          ],
+          "L1_magnitude_delta_dB": [
+            -0.000708642213992583,
+            -0.006780451012685873
+          ],
+          "incident_relative_min": 0.5683435660189593
+        },
+        {
+          "fraction": 1.0,
+          "time_ns": 18.8388711364,
+          "max_complex_error": [
+            0.0,
+            1.1295700899707568e-16
+          ],
+          "worst_frequency_GHz": [
+            1.0,
+            1.655
+          ],
+          "L1_complex_error": [
+            0.0,
+            0.0
+          ],
+          "L1_magnitude_delta_dB": [
+            0.0,
+            0.0
+          ],
+          "incident_relative_min": 0.568348560155071
+        }
+      ]
+    }
+  ],
+  "limitations": "Native energy stop and finite record only; no enforced symmetry. 0.03 complex residual is a provisional numerical screen, not a customer specification. Whole-band tail comparison is not ground-truth error.",
+  "touchstone_roundtrip_max_complex_error": 0.0
+}
