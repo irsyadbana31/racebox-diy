@@ -1,0 +1,1 @@
+WASI SDK 25.0, official Wokwi API header; clang target wasm32-unknown-wasi -Werror; five compiled successfully. Not executed in Wokwi.

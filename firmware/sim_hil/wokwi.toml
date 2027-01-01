@@ -1,0 +1,25 @@
+[wokwi]
+version = 1
+firmware = "build-wokwi/flasher_args.json"
+elf = "build-wokwi/hw_selftest.elf"
+vcdFile = "evidence/wokwi.vcd"
+
+[[chip]]
+name = "bq25601"
+binary = "chips/bq25601.chip.wasm"
+
+[[chip]]
+name = "max17048"
+binary = "chips/max17048.chip.wasm"
+
+[[chip]]
+name = "lsm6dsv32x"
+binary = "chips/lsm6dsv32x.chip.wasm"
+
+[[chip]]
+name = "xpt2046"
+binary = "chips/xpt2046.chip.wasm"
+
+[[chip]]
+name = "neo_m9n"
+binary = "chips/neo_m9n.chip.wasm"

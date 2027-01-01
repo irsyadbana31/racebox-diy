@@ -1,0 +1,14 @@
+Wokwi CLI v0.29.1 (0aa185144b92)
+✗ [invalid-pin] Invalid pin "RESET" for part "lcd" (type: wokwi-ili9341). Valid pins: D/C, CS, SCK, MOSI, MISO, RST, LED, VCC, GND (lcd)
+✗ [invalid-pin] Invalid pin "3V3" for part "esp" (type: board-esp32-s3-devkitc-1). Valid pins: 0, 1, 2, 3, 3V3.1, 3V3.2, 4, 5, 5V, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 35, 36, 37, 38, 39, 40, 41, 42, 45, 46, 47, 48, GND.1, GND.2, GND.3, GND.4, RST, RX, TX (esp)
+✗ [invalid-pin] Invalid pin "3V3" for part "esp" (type: board-esp32-s3-devkitc-1). Valid pins: 0, 1, 2, 3, 3V3.1, 3V3.2, 4, 5, 5V, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 35, 36, 37, 38, 39, 40, 41, 42, 45, 46, 47, 48, GND.1, GND.2, GND.3, GND.4, RST, RX, TX (esp)
+✗ [invalid-pin] Invalid pin "3V3" for part "esp" (type: board-esp32-s3-devkitc-1). Valid pins: 0, 1, 2, 3, 3V3.1, 3V3.2, 4, 5, 5V, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 35, 36, 37, 38, 39, 40, 41, 42, 45, 46, 47, 48, GND.1, GND.2, GND.3, GND.4, RST, RX, TX (esp)
+✗ [invalid-pin] Invalid pin "3V3" for part "esp" (type: board-esp32-s3-devkitc-1). Valid pins: 0, 1, 2, 3, 3V3.1, 3V3.2, 4, 5, 5V, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 35, 36, 37, 38, 39, 40, 41, 42, 45, 46, 47, 48, GND.1, GND.2, GND.3, GND.4, RST, RX, TX (esp)
+✗ [invalid-pin] Invalid pin "3V3" for part "esp" (type: board-esp32-s3-devkitc-1). Valid pins: 0, 1, 2, 3, 3V3.1, 3V3.2, 4, 5, 5V, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 35, 36, 37, 38, 39, 40, 41, 42, 45, 46, 47, 48, GND.1, GND.2, GND.3, GND.4, RST, RX, TX (esp)
+✗ [invalid-pin] Invalid pin "3V3" for part "esp" (type: board-esp32-s3-devkitc-1). Valid pins: 0, 1, 2, 3, 3V3.1, 3V3.2, 4, 5, 5V, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 35, 36, 37, 38, 39, 40, 41, 42, 45, 46, 47, 48, GND.1, GND.2, GND.3, GND.4, RST, RX, TX (esp)
+✗ [invalid-pin] Invalid pin "3V3" for part "esp" (type: board-esp32-s3-devkitc-1). Valid pins: 0, 1, 2, 3, 3V3.1, 3V3.2, 4, 5, 5V, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 35, 36, 37, 38, 39, 40, 41, 42, 45, 46, 47, 48, GND.1, GND.2, GND.3, GND.4, RST, RX, TX (esp)
+✗ [invalid-pin] Invalid pin "3V3" for part "esp" (type: board-esp32-s3-devkitc-1). Valid pins: 0, 1, 2, 3, 3V3.1, 3V3.2, 4, 5, 5V, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 35, 36, 37, 38, 39, 40, 41, 42, 45, 46, 47, 48, GND.1, GND.2, GND.3, GND.4, RST, RX, TX (esp)
+✗ [invalid-pin] Invalid pin "3V3" for part "esp" (type: board-esp32-s3-devkitc-1). Valid pins: 0, 1, 2, 3, 3V3.1, 3V3.2, 4, 5, 5V, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 35, 36, 37, 38, 39, 40, 41, 42, 45, 46, 47, 48, GND.1, GND.2, GND.3, GND.4, RST, RX, TX (esp)
+ℹ [unsupported-part] Part "esp" uses undocumented type "board-esp32-s3-devkitc-1". This part may change or be removed in future versions. (esp)
+
+Found 10 error(s), 1 info

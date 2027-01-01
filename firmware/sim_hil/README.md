@@ -1,0 +1,4 @@
+# RaceBox Simulation #4 — review-only
+Read SIM4_HIL_REPORT.md first. This is an uncommitted verification workspace, not production firmware. Do not flash the Wokwi binary to hardware. No board editing or purchasing is authorized. Real profile only reads BQ/MAX registers. The host test runs actual WASM fixture callbacks and actual pure C policy/encoder logic; it does not execute ESP32 hardware drivers. Wokwi simulator token not available in Dot; simulator/physical HIL remain unrun. Source, configs, logs, ELF/BIN and WASM review artifacts included in checkpoint ZIP.
+
+Owner authorized publishing this verification-only checkpoint. `artifacts/{real,wokwi}` hold compiled ELF/BIN/bootloader/partition and flash args. Firmware and Wokwi simulator must still be tested on the intended target, and the charger reset-register FAIL remains unresolved. For prebuilt Wokwi setup, copy `artifacts/wokwi` to `build-wokwi`, or build from source with the commands in the report.

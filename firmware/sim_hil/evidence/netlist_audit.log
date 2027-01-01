@@ -1,0 +1,60 @@
+PASS LCD_CS
+PASS LCD_MOSI
+PASS LCD_CLK
+PASS LCD_RST
+PASS LCD_DC
+PASS LCD_BL_PWM
+PASS SPI3_CLK
+PASS SPI3_MOSI
+PASS SPI3_MISO
+PASS IMU_CS
+PASS IMU_INT1
+PASS TOUCH_CS
+PASS TOUCH_IRQ
+PASS SD_CLK
+PASS SD_CMD
+PASS SD_D0
+PASS GPS_TX
+PASS GPS_RX
+PASS GPS_PPS
+PASS GPS_RST_N
+PASS I2C_SDA
+PASS I2C_SCL
+PASS LED_RGB_DATA
+PASS BUZZER_PWM
+PASS BTN_ACTION
+PASS PWR_BTN_SENSE
+PASS BTN_BOOT
+PASS USB_DM
+PASS USB_DP
+PASS EXT_IO1
+PASS EXT_IO2
+PASS LCD clock resistor
+PASS LCD backlight resistor
+PASS SD D1 pull
+PASS SD D2 pull
+PASS SD D3 pull
+PASS GNSS TX translator
+PASS GNSS TX endpoint
+PASS GNSS RX translator
+PASS GNSS PPS translator
+PASS GNSS reset translator
+PASS GNSS open drain reset
+PASS QON separate sense
+PASS SYS pulls/IMU I/O rail
+PASS IMU core rail
+PASS RF regulator input
+PASS EN reset independent
+PASS EXT IO1 series
+PASS EXT IO2 series
+PASS RGB level translator
+PASS RGB input
+PASS GPIO35 unused
+PASS GPIO36 unused
+PASS GPIO37 unused
+PASS GPIO45 unused
+PASS GPIO46 unused
+PASS LCD SDO disconnected
+PASS No duplicate GPIO assignments
+PASS PCB/schematic netlist parity
+59/59 static checks pass

@@ -1,0 +1,2 @@
+PASS 31 firmware GPIO constants vs netlist, virtual bus edges and reserved pins
+MARGIN Native SDMMC, USB and debug serial physical interfaces not exercised by diagram.

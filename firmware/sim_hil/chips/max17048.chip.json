@@ -1,0 +1,10 @@
+{
+  "name": "max17048",
+  "author": "RaceBox DIY test fixture",
+  "pins": [
+    "SDA",
+    "SCL",
+    "VCC",
+    "GND"
+  ]
+}

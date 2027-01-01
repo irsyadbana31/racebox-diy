@@ -1,0 +1,12 @@
+aaa818cafdb8a0ad08d7d71e285540910cd5812fc26f9ca5888c74784c2bb330  ../../hardware/datasheets/pdf/C22461202_LSM6DSV32XTR.pdf
+70dc8eef0e012276dcdc58b6dce64af08258304bcf865ceace64e856b8029330  ../../hardware/datasheets/pdf/C2682616_MAX17048G_T10.pdf
+1420f0420483f7a034f2ef3fe6d1fb02546d2b0e49d431ccb4f16c602ccbb432  ../../hardware/datasheets/pdf/C2886570_SK6812mini-012.pdf
+d053da7fbeb6896bff4bd973239d1512924867d58e6ef6317fd678f7bf881ebe  ../../hardware/datasheets/pdf/C2913202_ESP32-S3-WROOM-1-N16R8.pdf
+1da39d8af8789279624b3dc42a2fa91c1862bc57a6392c87afd8e477995ce666  ../../hardware/datasheets/pdf/C468236_BQ25601RTWR.pdf
+e21b35c1a4fd04f353e298a3c3c411c08e683a318d87ad3af9f570da40a40150  ../../hardware/datasheets/pdf/C49652916_NEO-M9N-00B-00.pdf
+b9f095aa46ed00e3ebfb3ac23155247b8dfc79a14865ec3653d67c498a00239d  ../../hardware/datasheets/pdf/MSP3520_User_Manual_EN.pdf
+3dab5664f813f1fff6fef0fd962117124de0e701332552b1a864a3b05a2a338d  ../../hardware/datasheets/pdf/MSP3520_Schematic.pdf
+fd4fcb8e8db2da98515f168b21c7adb9e5b8869380ecc0aed430897ac2f91e4b  ../../hardware/datasheets/pdf/UBLOX_NEO-M9N_IntegrationManual_UBX-19014286.pdf
+0acb9da30ef37e9897ceccc8c401e4ae9634e9a81273db30992734412dfeec27  ../../hardware/datasheets/pdf/C22629_BAT54WS_L9.pdf
+16939df0841808d2a3bfbf8d7815e6bec7cbfb3d728da1314d442baf244ff164  ../../hardware/datasheets/pdf/C7484_SN74AHCT1G125DBVR.pdf
+235612d290a4a0e742037d6eeee448c9ba6e9057d1596ecb421664a4a4d3950d  ../../hardware/datasheets/pdf/C91145_TF-01A.pdf

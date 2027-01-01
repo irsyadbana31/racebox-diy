@@ -1,0 +1,14 @@
+{
+  "name": "lsm6dsv32x",
+  "author": "RaceBox DIY test fixture",
+  "pins": [
+    "SCK",
+    "MOSI",
+    "MISO",
+    "CS",
+    "OTHER_CS",
+    "INT1",
+    "VCC",
+    "GND"
+  ]
+}

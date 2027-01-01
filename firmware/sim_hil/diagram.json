@@ -1,0 +1,634 @@
+{
+  "version": 1,
+  "author": "RaceBox simulation",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 0,
+      "left": -200,
+      "attrs": {
+        "flashSize": "16",
+        "psramSize": "8",
+        "psramType": "octal"
+      }
+    },
+    {
+      "type": "wokwi-ili9341",
+      "id": "lcd",
+      "top": -180,
+      "left": 100,
+      "attrs": {}
+    },
+    {
+      "type": "chip-bq25601",
+      "id": "bq25601",
+      "top": 180,
+      "left": 130,
+      "attrs": {}
+    },
+    {
+      "type": "chip-max17048",
+      "id": "max17048",
+      "top": 180,
+      "left": 280,
+      "attrs": {}
+    },
+    {
+      "type": "chip-lsm6dsv32x",
+      "id": "lsm6dsv32x",
+      "top": 280,
+      "left": 130,
+      "attrs": {}
+    },
+    {
+      "type": "chip-xpt2046",
+      "id": "xpt2046",
+      "top": 280,
+      "left": 280,
+      "attrs": {}
+    },
+    {
+      "type": "chip-neo_m9n",
+      "id": "neo_m9n",
+      "top": 380,
+      "left": 130,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-neopixel",
+      "id": "led1",
+      "top": 560,
+      "left": -20,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-neopixel",
+      "id": "led2",
+      "top": 560,
+      "left": 35,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-neopixel",
+      "id": "led3",
+      "top": 560,
+      "left": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-neopixel",
+      "id": "led4",
+      "top": 560,
+      "left": 145,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-neopixel",
+      "id": "led5",
+      "top": 560,
+      "left": 200,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzz",
+      "top": 280,
+      "left": -340,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn0",
+      "top": 80,
+      "left": -350,
+      "attrs": {
+        "color": "blue"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "pull0",
+      "top": 80,
+      "left": -430,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn3",
+      "top": 145,
+      "left": -350,
+      "attrs": {
+        "color": "blue"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "pull3",
+      "top": 145,
+      "left": -430,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn5",
+      "top": 210,
+      "left": -350,
+      "attrs": {
+        "color": "blue"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "pull5",
+      "top": 210,
+      "left": -430,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic",
+      "top": 0,
+      "left": 350,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "esp:10",
+      "lcd:CS",
+      "green",
+      []
+    ],
+    [
+      "esp:11",
+      "lcd:MOSI",
+      "green",
+      []
+    ],
+    [
+      "esp:12",
+      "lcd:SCK",
+      "green",
+      []
+    ],
+    [
+      "esp:6",
+      "lcd:RST",
+      "green",
+      []
+    ],
+    [
+      "esp:7",
+      "lcd:D/C",
+      "green",
+      []
+    ],
+    [
+      "esp:4",
+      "lcd:LED",
+      "green",
+      []
+    ],
+    [
+      "esp:3V3.1",
+      "lcd:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "lcd:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:3V3.1",
+      "bq25601:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "bq25601:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:3V3.1",
+      "max17048:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "max17048:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:3V3.1",
+      "lsm6dsv32x:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "lsm6dsv32x:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:3V3.1",
+      "xpt2046:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "xpt2046:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:3V3.1",
+      "neo_m9n:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "neo_m9n:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:8",
+      "bq25601:SDA",
+      "green",
+      []
+    ],
+    [
+      "esp:9",
+      "bq25601:SCL",
+      "green",
+      []
+    ],
+    [
+      "esp:8",
+      "max17048:SDA",
+      "green",
+      []
+    ],
+    [
+      "esp:9",
+      "max17048:SCL",
+      "green",
+      []
+    ],
+    [
+      "esp:13",
+      "lsm6dsv32x:SCK",
+      "green",
+      []
+    ],
+    [
+      "esp:14",
+      "lsm6dsv32x:MOSI",
+      "green",
+      []
+    ],
+    [
+      "esp:15",
+      "lsm6dsv32x:MISO",
+      "green",
+      []
+    ],
+    [
+      "esp:38",
+      "lsm6dsv32x:CS",
+      "green",
+      []
+    ],
+    [
+      "esp:16",
+      "lsm6dsv32x:OTHER_CS",
+      "green",
+      []
+    ],
+    [
+      "esp:39",
+      "lsm6dsv32x:INT1",
+      "green",
+      []
+    ],
+    [
+      "esp:13",
+      "xpt2046:SCK",
+      "green",
+      []
+    ],
+    [
+      "esp:14",
+      "xpt2046:MOSI",
+      "green",
+      []
+    ],
+    [
+      "esp:15",
+      "xpt2046:MISO",
+      "green",
+      []
+    ],
+    [
+      "esp:16",
+      "xpt2046:CS",
+      "green",
+      []
+    ],
+    [
+      "esp:38",
+      "xpt2046:OTHER_CS",
+      "green",
+      []
+    ],
+    [
+      "esp:21",
+      "xpt2046:IRQ",
+      "green",
+      []
+    ],
+    [
+      "esp:18",
+      "neo_m9n:RX",
+      "green",
+      []
+    ],
+    [
+      "esp:17",
+      "neo_m9n:TX",
+      "green",
+      []
+    ],
+    [
+      "esp:40",
+      "neo_m9n:PPS",
+      "green",
+      []
+    ],
+    [
+      "esp:41",
+      "neo_m9n:RST",
+      "green",
+      []
+    ],
+    [
+      "esp:5V",
+      "led1:VDD",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "led1:VSS",
+      "black",
+      []
+    ],
+    [
+      "esp:2",
+      "led1:DIN",
+      "green",
+      []
+    ],
+    [
+      "esp:5V",
+      "led2:VDD",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "led2:VSS",
+      "black",
+      []
+    ],
+    [
+      "led1:DOUT",
+      "led2:DIN",
+      "green",
+      []
+    ],
+    [
+      "esp:5V",
+      "led3:VDD",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "led3:VSS",
+      "black",
+      []
+    ],
+    [
+      "led2:DOUT",
+      "led3:DIN",
+      "green",
+      []
+    ],
+    [
+      "esp:5V",
+      "led4:VDD",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "led4:VSS",
+      "black",
+      []
+    ],
+    [
+      "led3:DOUT",
+      "led4:DIN",
+      "green",
+      []
+    ],
+    [
+      "esp:5V",
+      "led5:VDD",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "led5:VSS",
+      "black",
+      []
+    ],
+    [
+      "led4:DOUT",
+      "led5:DIN",
+      "green",
+      []
+    ],
+    [
+      "esp:1",
+      "buzz:2",
+      "green",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "buzz:1",
+      "black",
+      []
+    ],
+    [
+      "esp:0",
+      "btn0:1.l",
+      "green",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "btn0:2.l",
+      "black",
+      []
+    ],
+    [
+      "esp:3V3.1",
+      "pull0:1",
+      "red",
+      []
+    ],
+    [
+      "pull0:2",
+      "btn0:1.l",
+      "green",
+      []
+    ],
+    [
+      "esp:3",
+      "btn3:1.l",
+      "green",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "btn3:2.l",
+      "black",
+      []
+    ],
+    [
+      "esp:3V3.1",
+      "pull3:1",
+      "red",
+      []
+    ],
+    [
+      "pull3:2",
+      "btn3:1.l",
+      "green",
+      []
+    ],
+    [
+      "esp:5",
+      "btn5:1.l",
+      "green",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "btn5:2.l",
+      "black",
+      []
+    ],
+    [
+      "esp:3V3.1",
+      "pull5:1",
+      "red",
+      []
+    ],
+    [
+      "pull5:2",
+      "btn5:1.l",
+      "green",
+      []
+    ],
+    [
+      "esp:38",
+      "logic:D0",
+      "green",
+      []
+    ],
+    [
+      "esp:16",
+      "logic:D1",
+      "green",
+      []
+    ],
+    [
+      "esp:15",
+      "logic:D2",
+      "green",
+      []
+    ],
+    [
+      "esp:13",
+      "logic:D3",
+      "green",
+      []
+    ],
+    [
+      "esp:2",
+      "logic:D4",
+      "green",
+      []
+    ],
+    [
+      "esp:21",
+      "logic:D5",
+      "green",
+      []
+    ],
+    [
+      "esp:40",
+      "logic:D6",
+      "green",
+      []
+    ],
+    [
+      "esp:4",
+      "logic:D7",
+      "green",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "logic:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "blue",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "blue",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

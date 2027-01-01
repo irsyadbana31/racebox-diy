@@ -1,0 +1,14 @@
+{
+  "name": "xpt2046",
+  "author": "RaceBox DIY test fixture",
+  "pins": [
+    "SCK",
+    "MOSI",
+    "MISO",
+    "CS",
+    "OTHER_CS",
+    "IRQ",
+    "VCC",
+    "GND"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "neo_m9n",
+  "author": "RaceBox DIY test fixture",
+  "pins": [
+    "RX",
+    "TX",
+    "PPS",
+    "RST",
+    "VCC",
+    "GND"
+  ]
+}
