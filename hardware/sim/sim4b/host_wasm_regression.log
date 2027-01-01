@@ -1,0 +1,7 @@
+FAIL design register ceiling after POR/watchdog: 0x22 (2.04 A) > 0x19 (1.5 A); CHG_CONFIG re-enabled, IINDPM retained; physical current not established
+PASS actual BQ WASM register masks, watchdog kick/expiry, BATFET bit
+PASS actual MAX WASM discharge, big-endian voltage/SOC
+PASS actual IMU WASM ID, OIS, IRQ and changing burst
+PASS actual touch WASM second press/rearm, interleaved IMU, PD0 negative control
+PASS actual GNSS WASM reset, 25Hz epochs, configured 38400/115200/460800, one corrupted frame
+All custom chip callbacks executed in deterministic host shim; timing is virtual and does not establish ESP32/Wokwi electrical or DMA behavior.

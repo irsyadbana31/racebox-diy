@@ -30,4 +30,4 @@ steps:
   - wait-serial: 'PASS button GPIO3 press count 1'
   - wait-serial: 'PASS button GPIO0 press count 1'
   - wait-serial: 'PASS Touch two or more interrupts'
-  - take-screenshot: {part-id: lcd, save-to: runtime-output/lcd-final.png}
+  - take-screenshot: {part-id: lcd, save-to: ../runtime-output/lcd-final.png}

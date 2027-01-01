@@ -1,0 +1,217 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x1564
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xd24
+load:0x403cb700,len:0x2ed4
+entry 0x403c8928
+I (6) boot: ESP-IDF v5.4.2 2nd stage bootloader
+I (6) boot: compile time Jan  1 2027 21:51:06
+I (7) boot: Multicore bootloader
+I (8) boot: chip revision: v0.0
+I (9) boot: efuse block revision: v1.0
+I (12) boot.esp32s3: Boot SPI Speed : 80MHz
+I (16) boot.esp32s3: SPI Mode       : DIO
+I (20) boot.esp32s3: SPI Flash Size : 16MB
+I (24) boot: Enabling RNG early entropy source...
+I (28) boot: Partition Table:
+I (31) boot: ## Label            Usage          Type ST Offset   Length
+I (37) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (44) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (50) boot:  2 factory          factory app      00 00 00010000 00100000
+I (57) boot: End of partition table
+I (60) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=10408h ( 66568) map
+I (110) esp_image: segment 1: paddr=00020430 vaddr=3fc97e00 size=03270h ( 12912) load
+I (123) esp_image: segment 2: paddr=000236a8 vaddr=40374000 size=0c970h ( 51568) load
+I (168) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=26e80h (159360) map
+I (272) esp_image: segment 4: paddr=00056ea8 vaddr=40380970 size=073ach ( 29612) load
+I (298) esp_image: segment 5: paddr=0005e25c vaddr=600fe000 size=0001ch (    28) load
+I (331) boot: Loaded app from partition at offset 0x10000
+I (332) boot: Disabling RNG early entropy source...
+I (342) octal_psram: vendor id    : 0x0d (AP)
+I (343) octal_psram: dev id       : 0x02 (generation 3)
+I (344) octal_psram: density      : 0x03 (64 Mbit)
+I (344) octal_psram: good-die     : 0x01 (Pass)
+I (349) octal_psram: Latency      : 0x01 (Fixed)
+I (353) octal_psram: VCC          : 0x01 (3V)
+I (357) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (362) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (367) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (371) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (377) octal_psram: DriveStrength: 0x00 (1/1)
+W (384) MSPI Timing: tuning fail, best point is fallen back to index 5
+I (387) MSPI Timing: PSRAM timing tuning index: 5
+I (392) esp_psram: Found 8MB PSRAM device
+I (395) esp_psram: Speed: 80MHz
+I (398) cpu_start: Multicore app
+I (1286) esp_psram: SPI SRAM memory test OK
+I (648) cpu_start: Pro cpu start user code
+I (649) cpu_start: cpu freq: 160000000 Hz
+I (650) app_init: Application information:
+I (650) app_init: Project name:     hw_selftest
+I (653) app_init: App version:      aedf4e6
+I (657) app_init: Compile time:     Jan  1 2027 21:51:00
+I (662) app_init: ELF file SHA256:  8ddca5adb...
+I (666) app_init: ESP-IDF:          v5.4.2
+I (670) efuse_init: Min chip rev:     v0.0
+I (674) efuse_init: Max chip rev:     v0.99 
+I (678) efuse_init: Chip rev:         v0.0
+I (682) heap_init: Initializing. RAM available for dynamic allocation:
+I (688) heap_init: At 3FC9BC70 len 0004DAA0 (310 KiB): RAM
+I (693) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (698) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (703) heap_init: At 600FE01C len 00001FCC (7 KiB): RTCRAM
+I (709) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (717) spi_flash: detected chip: gd
+I (718) spi_flash: flash io: dio
+I (722) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (729) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (736) main_task: Started on CPU0
+I (738) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations
+I (746) main_task: Calling app_main()
+I (2747) SELFTEST: PASS PSRAM 8 MiB and 1 MiB patternI (2748) gpio: GPIO[6]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (2750) gpio: GPIO[7]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (2759) gpio: GPIO[41]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (2767) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (2776) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (2784) gpio: GPIO[5]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (2792) gpio: GPIO[21]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (2801) gpio: GPIO[39]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (2809) gpio: GPIO[40]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (2821) SELFTEST: PASS IMU WHO_AM_I 0x70
+I (2823) SELFTEST: PASS IMU OIS_PU_DIS
+I (2826) SELFTEST: IMU burst 0 ff9c
+W (2828) SELFTEST: MARGIN Wokwi SD SPI-only: native SDMMC transfer unexercised
+I (2835) SELFTEST: Touch X=2400 Y=1200 Z1=1800 Z2=2100
+W (2840) i2c.master: Please check pull-up resistances whether be connected properly. Otherwise unexpected behavior would happen. For more detailed information, please read docs
+I (2855) main_task: Returned from app_main()
+I (2855) SELFTEST: PASS BQ25601 address 0x6B
+I (2863) SELFTEST: PASS MAX17048 address 0x36
+I (2870) SELFTEST: VCELL 3898750 uV SOC raw 22016
+I (3122) SELFTEST: VCELL 3884375 uV SOC raw 21760
+I (3233) SELFTEST: PASS LEDC independent buzzer timer change
+I (3374) SELFTEST: VCELL 3870000 uV SOC raw 21504
+I (3627) SELFTEST: VCELL 3855625 uV SOC raw 21248
+I (3826) SELFTEST: IMU burst 120 0014
+I (3835) SELFTEST: Touch X=2500 Y=1300 Z1=1900 Z2=2200
+I (3878) SELFTEST: VCELL 3841250 uV SOC raw 20992
+I (3940) SELFTEST: PASS RMT 5 LED frames and PWM API
+I (4130) SELFTEST: VCELL 3826875 uV SOC raw 20736
+I (4382) SELFTEST: VCELL 3812500 uV SOC raw 20480
+I (4451) SELFTEST: button 5 stable 0
+I (4634) SELFTEST: VCELL 3798125 uV SOC raw 20224
+I (4652) SELFTEST: button 5 stable 1
+I (4826) SELFTEST: IMU burst 240 ffc4
+I (4835) SELFTEST: Touch X=2600 Y=1400 Z1=2000 Z2=2300
+I (4843) SELFTEST: button 5 stable 0
+I (4886) SELFTEST: VCELL 3783750 uV SOC raw 19968
+I (5138) SELFTEST: VCELL 3769375 uV SOC raw 19712
+I (5390) SELFTEST: VCELL 3755000 uV SOC raw 19456
+I (5642) SELFTEST: VCELL 3740625 uV SOC raw 19200
+I (5826) SELFTEST: IMU burst 360 003c
+I (5835) SELFTEST: Touch X=2700 Y=1500 Z1=2100 Z2=2400
+I (5854) SELFTEST: button 5 stable 1
+I (5894) SELFTEST: VCELL 3726250 uV SOC raw 18944
+I (6045) SELFTEST: button 3 stable 0
+I (6146) SELFTEST: VCELL 3711875 uV SOC raw 18688
+I (6246) SELFTEST: button 3 stable 1
+I (6398) SELFTEST: VCELL 3697500 uV SOC raw 18432
+I (6447) SELFTEST: button 0 stable 0
+I (6648) SELFTEST: button 0 stable 1
+I (6650) SELFTEST: VCELL 3683125 uV SOC raw 18176
+I (6826) SELFTEST: IMU burst 480 ffec
+I (6835) SELFTEST: Touch X=2800 Y=1600 Z1=2200 Z2=2500
+I (6901) SELFTEST: VCELL 3668750 uV SOC raw 17920
+I (7153) SELFTEST: VCELL 3654375 uV SOC raw 17664
+I (7405) SELFTEST: VCELL 3640000 uV SOC raw 17408
+I (7657) SELFTEST: VCELL 3625625 uV SOC raw 17152
+I (7826) SELFTEST: IMU burst 600 ff9c
+I (7835) SELFTEST: Touch X=2900 Y=1700 Z1=2300 Z2=2600
+I (7909) SELFTEST: VCELL 3611250 uV SOC raw 16896
+I (8161) SELFTEST: VCELL 3596875 uV SOC raw 16640
+I (8413) SELFTEST: VCELL 3582500 uV SOC raw 16384
+I (8665) SELFTEST: VCELL 3568125 uV SOC raw 16128
+I (8826) SELFTEST: IMU burst 720 0014
+I (8835) SELFTEST: Touch X=3000 Y=1800 Z1=2400 Z2=2700
+I (8917) SELFTEST: VCELL 3553750 uV SOC raw 15872
+I (9169) SELFTEST: VCELL 3539375 uV SOC raw 15616
+I (9421) SELFTEST: VCELL 3525000 uV SOC raw 15360
+I (9457) SELFTEST: PASS LCD write-only init and pixel transfer
+I (9673) SELFTEST: VCELL 3510625 uV SOC raw 15104
+I (9826) SELFTEST: IMU burst 840 ffc4
+I (9835) SELFTEST: Touch X=3100 Y=1900 Z1=2500 Z2=2800
+I (9926) SELFTEST: VCELL 3496250 uV SOC raw 14848
+I (10177) SELFTEST: VCELL 3481875 uV SOC raw 14592
+I (10429) SELFTEST: VCELL 3467500 uV SOC raw 14336
+I (10681) SELFTEST: VCELL 3453125 uV SOC raw 14080
+I (10826) SELFTEST: IMU burst 960 003c
+I (10835) SELFTEST: Touch X=3200 Y=2000 Z1=2600 Z2=2900
+I (10933) SELFTEST: VCELL 3438750 uV SOC raw 13824
+I (11185) SELFTEST: VCELL 3424375 uV SOC raw 13568
+I (11437) SELFTEST: VCELL 3410000 uV SOC raw 13312
+I (11689) SELFTEST: VCELL 3395625 uV SOC raw 13056
+I (11826) SELFTEST: IMU burst 1080 ffec
+I (11835) SELFTEST: Touch X=3300 Y=2100 Z1=2700 Z2=3000
+I (11941) SELFTEST: VCELL 3381250 uV SOC raw 12800
+I (12193) SELFTEST: VCELL 3366875 uV SOC raw 12544
+I (12445) SELFTEST: VCELL 3352500 uV SOC raw 12288
+I (12697) SELFTEST: VCELL 3338125 uV SOC raw 12032
+I (12818) SELFTEST: PASS IMU 1200 IRQ bursts
+I (12835) SELFTEST: Touch X=3400 Y=2200 Z1=2800 Z2=3100
+I (12949) SELFTEST: VCELL 3323750 uV SOC raw 11776
+I (13085) SELFTEST: PASS GNSS 38400 RX UBX=249 NMEA=0 bad=1
+I (13201) SELFTEST: VCELL 3309375 uV SOC raw 11520
+I (13453) SELFTEST: VCELL 3295000 uV SOC raw 11264
+I (13705) SELFTEST: VCELL 3280625 uV SOC raw 11008
+I (13835) SELFTEST: Touch X=3500 Y=2300 Z1=2900 Z2=3200
+I (13957) SELFTEST: VCELL 3266250 uV SOC raw 10752
+I (14209) SELFTEST: VCELL 3251875 uV SOC raw 10496
+I (14461) SELFTEST: VCELL 3237500 uV SOC raw 10240
+I (14713) SELFTEST: VCELL 3223125 uV SOC raw 9984
+I (14835) SELFTEST: Touch X=3600 Y=2400 Z1=3000 Z2=3300
+I (14965) SELFTEST: VCELL 3208750 uV SOC raw 9728
+I (15217) SELFTEST: VCELL 3194375 uV SOC raw 9472
+I (15469) SELFTEST: VCELL 3180000 uV SOC raw 9216
+I (15721) SELFTEST: VCELL 3165625 uV SOC raw 8960
+I (15835) SELFTEST: Touch X=3700 Y=2500 Z1=3100 Z2=3400
+I (15973) SELFTEST: VCELL 3151250 uV SOC raw 8704
+I (16225) SELFTEST: VCELL 3136875 uV SOC raw 8448
+I (16477) SELFTEST: VCELL 3122500 uV SOC raw 8192
+I (16729) SELFTEST: VCELL 3108125 uV SOC raw 7936
+I (16835) SELFTEST: Touch X=3800 Y=2600 Z1=3200 Z2=3500
+I (16981) SELFTEST: VCELL 3093750 uV SOC raw 7680
+I (17233) SELFTEST: VCELL 3079375 uV SOC raw 7424
+I (17485) SELFTEST: VCELL 3065000 uV SOC raw 7168
+I (17737) SELFTEST: VCELL 3050625 uV SOC raw 6912
+I (17835) SELFTEST: Touch X=3900 Y=2700 Z1=3300 Z2=3600
+I (17989) SELFTEST: VCELL 3036250 uV SOC raw 6656
+I (18241) SELFTEST: VCELL 3021875 uV SOC raw 6400
+I (18493) SELFTEST: VCELL 3007500 uV SOC raw 6144
+I (18745) SELFTEST: VCELL 2993125 uV SOC raw 5888
+I (18747) SELFTEST: PASS mock BATFET_DIS assertion
+I (18835) SELFTEST: Touch X=4000 Y=2800 Z1=3400 Z2=3700
+I (19835) SELFTEST: Touch X=4 Y=2900 Z1=3500 Z2=3800
+I (20835) SELFTEST: Touch X=104 Y=3000 Z1=3600 Z2=3900
+I (21835) SELFTEST: Touch X=204 Y=3100 Z1=3700 Z2=4000
+I (22835) SELFTEST: Touch X=304 Y=3200 Z1=3800 Z2=4
+I (23222) SELFTEST: MARGIN GNSS 115200 RX UBX=0 NMEA=0 bad=0
+I (23835) SELFTEST: Touch X=404 Y=3300 Z1=3900 Z2=104
+I (24835) SELFTEST: Touch X=504 Y=3400 Z1=4000 Z2=204
+I (25835) SELFTEST: Touch X=604 Y=3500 Z1=4 Z2=304
+I (26835) SELFTEST: Touch X=704 Y=3600 Z1=104 Z2=404
+I (27835) SELFTEST: Touch X=804 Y=3700 Z1=204 Z2=504
+I (28835) SELFTEST: Touch X=904 Y=3800 Z1=304 Z2=604
+I (29835) SELFTEST: Touch X=1004 Y=3900 Z1=404 Z2=704
+I (30835) SELFTEST: Touch X=1104 Y=4000 Z1=504 Z2=804
+I (31835) SELFTEST: Touch X=1204 Y=4 Z1=604 Z2=904
+I (32835) SELFTEST: Touch X=1304 Y=104 Z1=704 Z2=1004
+I (33324) SELFTEST: MARGIN GNSS 460800 RX UBX=0 NMEA=0 bad=0
+I (33325) SELFTEST: PASS PPS 30 last 33000015 gap us 1000000
+I (33327) SELFTEST: PASS GNSS no backup TX (RX-only test)
+I (33835) SELFTEST: Touch X=1404 Y=204 Z1=804 Z2=1104
+I (33949) SELFTEST: PASS button GPIO5 press count 2I (33950) SELFTEST: PASS button GPIO3 press count 1I (33951) SELFTEST: PASS button GPIO0 press count 1I (34835) SELFTEST: Touch X=1504 Y=304 Z1=904 Z2=1204
+I (35835) SELFTEST: Touch X=1604 Y=404 Z1=1004 Z2=1304
+I (36337) SELFTEST: PASS Touch two or more interrupts

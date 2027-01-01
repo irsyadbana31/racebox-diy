@@ -1,0 +1,29 @@
+{
+  "SDA_release_after_0": {
+    "recovered": true,
+    "pulses": 0,
+    "stop": true
+  },
+  "SDA_release_after_1": {
+    "recovered": true,
+    "pulses": 1,
+    "stop": true
+  },
+  "SDA_release_after_5": {
+    "recovered": true,
+    "pulses": 5,
+    "stop": true
+  },
+  "SDA_release_after_9": {
+    "recovered": true,
+    "pulses": 9,
+    "stop": true
+  },
+  "SDA_release_after_None": {
+    "recovered": false,
+    "pulses": 9,
+    "stop": false
+  },
+  "SCL_stuck_low": "bounded failure",
+  "NACK_after_recovery": "failure, never report success"
+}

@@ -1,0 +1,3 @@
+PASS 65536 16-sample bounce sequences vs four-sample reference
+PASS short pulse rejected; action 2, power sense 1, BOOT read 1, long hold no repeat
+MARGIN independent QON cold wake, CHIP_EN reset and boot strap voltage/ROM need physical test

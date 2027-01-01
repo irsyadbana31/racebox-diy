@@ -1,0 +1,660 @@
+{
+  "source": "hardware/output/pcb1-phase5.5-prefreeze-20270101/schematic.asc",
+  "sha256": "d1bd1e08b11c6f4c88b6a8695d50cda7537fc419f3740c8ed4ebe46638400748",
+  "rows": [
+    {
+      "check": "LCD_CS",
+      "gpio": 10,
+      "net": "LCD_CS",
+      "pins": [
+        "U1.18",
+        "J6.3",
+        "R16.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "LCD_MOSI",
+      "gpio": 11,
+      "net": "LCD_MOSI",
+      "pins": [
+        "U1.19",
+        "J6.6"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "LCD_CLK",
+      "gpio": 12,
+      "net": "LCD_CLK_MCU",
+      "pins": [
+        "U1.20",
+        "R2.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "LCD_RST",
+      "gpio": 6,
+      "net": "LCD_RST",
+      "pins": [
+        "U1.6",
+        "J6.4"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "LCD_DC",
+      "gpio": 7,
+      "net": "LCD_DC",
+      "pins": [
+        "U1.7",
+        "J6.5"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "LCD_BL_PWM",
+      "gpio": 4,
+      "net": "LCD_BL_PWM",
+      "pins": [
+        "U1.4",
+        "R32.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "SPI3_CLK",
+      "gpio": 13,
+      "net": "SPI3_CLK",
+      "pins": [
+        "U1.21",
+        "U5.13",
+        "J6.10"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "SPI3_MOSI",
+      "gpio": 14,
+      "net": "SPI3_MOSI",
+      "pins": [
+        "U1.22",
+        "U5.14",
+        "J6.12"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "SPI3_MISO",
+      "gpio": 15,
+      "net": "SPI3_MISO",
+      "pins": [
+        "U1.8",
+        "U5.1",
+        "J6.13"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "IMU_CS",
+      "gpio": 38,
+      "net": "IMU_CS",
+      "pins": [
+        "U1.31",
+        "U5.12",
+        "R15.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "IMU_INT1",
+      "gpio": 39,
+      "net": "IMU_INT1",
+      "pins": [
+        "U1.32",
+        "U5.4"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "TOUCH_CS",
+      "gpio": 16,
+      "net": "TOUCH_CS",
+      "pins": [
+        "U1.9",
+        "J6.11",
+        "R17.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "TOUCH_IRQ",
+      "gpio": 21,
+      "net": "TOUCH_IRQ",
+      "pins": [
+        "U1.23",
+        "J6.14",
+        "R18.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "SD_CLK",
+      "gpio": 42,
+      "net": "SD_CLK",
+      "pins": [
+        "U1.35",
+        "J3.5",
+        "D17.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "SD_CMD",
+      "gpio": 47,
+      "net": "SD_CMD",
+      "pins": [
+        "U1.24",
+        "J3.3",
+        "R20.1",
+        "D16.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "SD_D0",
+      "gpio": 48,
+      "net": "SD_D0",
+      "pins": [
+        "U1.25",
+        "J3.7",
+        "R21.1",
+        "D18.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "GPS_TX",
+      "gpio": 18,
+      "net": "GPS_RXD_MCU",
+      "pins": [
+        "U1.11",
+        "U12.2"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "GPS_RX",
+      "gpio": 17,
+      "net": "GPS_TXD",
+      "pins": [
+        "U1.10",
+        "U12.4"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "GPS_PPS",
+      "gpio": 40,
+      "net": "GPS_PPS",
+      "pins": [
+        "U1.33",
+        "U12.5"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "GPS_RST_N",
+      "gpio": 41,
+      "net": "GPS_RST_N",
+      "pins": [
+        "U1.34",
+        "U12.3",
+        "R47.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "I2C_SDA",
+      "gpio": 8,
+      "net": "I2C_SDA",
+      "pins": [
+        "U1.12",
+        "U2.6",
+        "U3.8",
+        "R9.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "I2C_SCL",
+      "gpio": 9,
+      "net": "I2C_SCL",
+      "pins": [
+        "U1.17",
+        "U2.5",
+        "U3.7",
+        "R10.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "LED_RGB_DATA",
+      "gpio": 2,
+      "net": "LED_RGB_DATA",
+      "pins": [
+        "U1.38",
+        "U10.2"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "BUZZER_PWM",
+      "gpio": 1,
+      "net": "BUZZER_PWM",
+      "pins": [
+        "U1.39",
+        "R33.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "BTN_ACTION",
+      "gpio": 5,
+      "net": "BTN_ACTION",
+      "pins": [
+        "U1.5",
+        "R22.1",
+        "SW1.1",
+        "SW1.2"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "PWR_BTN_SENSE",
+      "gpio": 3,
+      "net": "PWR_BTN_SENSE",
+      "pins": [
+        "U1.15",
+        "R39.1",
+        "D8.2"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "BTN_BOOT",
+      "gpio": 0,
+      "net": "BTN_BOOT",
+      "pins": [
+        "U1.27",
+        "R14.1",
+        "SW4.1",
+        "SW4.2"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "USB_DM",
+      "gpio": 19,
+      "net": "USB_DM",
+      "pins": [
+        "U1.13",
+        "J1.A7",
+        "J1.B7"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "USB_DP",
+      "gpio": 20,
+      "net": "USB_DP",
+      "pins": [
+        "U1.14",
+        "J1.A6",
+        "J1.B6"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "EXT_IO1",
+      "gpio": 43,
+      "net": "EXT_IO1_MCU",
+      "pins": [
+        "U1.37",
+        "R5.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "EXT_IO2",
+      "gpio": 44,
+      "net": "EXT_IO2_MCU",
+      "pins": [
+        "U1.36",
+        "R6.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "LCD clock resistor",
+      "gpio": null,
+      "net": "LCD_CLK",
+      "pins": [
+        "J6.7",
+        "R2.2"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "LCD backlight resistor",
+      "gpio": null,
+      "net": "LCD_LED",
+      "pins": [
+        "J6.8",
+        "R32.2",
+        "R19.2"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "SD D1 pull",
+      "gpio": null,
+      "net": "SD_D1",
+      "pins": [
+        "J3.8",
+        "R36.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "SD D2 pull",
+      "gpio": null,
+      "net": "SD_D2",
+      "pins": [
+        "J3.1",
+        "R37.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "SD D3 pull",
+      "gpio": null,
+      "net": "SD_D3",
+      "pins": [
+        "J3.2",
+        "R38.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "GNSS TX translator",
+      "gpio": null,
+      "net": "RX_RF_BUF",
+      "pins": [
+        "R4.1",
+        "U12.13"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "GNSS TX endpoint",
+      "gpio": null,
+      "net": "GPS_RXD",
+      "pins": [
+        "U4.21",
+        "R4.2"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "GNSS RX translator",
+      "gpio": null,
+      "net": "GNSS_TX_RF",
+      "pins": [
+        "U4.20",
+        "U12.11"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "GNSS PPS translator",
+      "gpio": null,
+      "net": "GNSS_PPS_RF",
+      "pins": [
+        "U4.3",
+        "U12.10"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "GNSS reset translator",
+      "gpio": null,
+      "net": "RESET_RF_N",
+      "pins": [
+        "U12.12",
+        "U13.2",
+        "R48.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "GNSS open drain reset",
+      "gpio": null,
+      "net": "GNSS_RESET_OD",
+      "pins": [
+        "U4.8",
+        "U13.4"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "QON separate sense",
+      "gpio": null,
+      "net": "QON_PWR_BTN",
+      "pins": [
+        "U2.12",
+        "D8.1",
+        "SW2.1",
+        "SW2.2"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "SYS pulls/IMU I/O rail",
+      "gpio": null,
+      "net": "3V3_SYS",
+      "pins": [
+        "U5.5",
+        "R15.2",
+        "C44.2",
+        "R9.2",
+        "R10.2",
+        "R14.2",
+        "R16.2",
+        "R17.2",
+        "R18.2",
+        "R20.2",
+        "R21.2",
+        "R36.2",
+        "R37.2",
+        "R38.2",
+        "R39.2",
+        "R22.2"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "IMU core rail",
+      "gpio": null,
+      "net": "3V3_RF",
+      "pins": [
+        "U5.8",
+        "C45.2",
+        "U12.14",
+        "U13.5",
+        "R48.2"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "RF regulator input",
+      "gpio": null,
+      "net": "3V3_RF_IN",
+      "pins": [
+        "U7.1",
+        "U7.3"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "EN reset independent",
+      "gpio": null,
+      "net": "CHIP_EN",
+      "pins": [
+        "U1.3",
+        "R13.1",
+        "SW3.1",
+        "SW3.2"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "EXT IO1 series",
+      "gpio": null,
+      "net": "EXT_IO1",
+      "pins": [
+        "J4.3",
+        "R5.2"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "EXT IO2 series",
+      "gpio": null,
+      "net": "EXT_IO2",
+      "pins": [
+        "J4.4",
+        "R6.2"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "RGB level translator",
+      "gpio": null,
+      "net": "LED_5V_PRE",
+      "pins": [
+        "U10.4",
+        "R31.1"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "RGB input",
+      "gpio": null,
+      "net": "LED_5V_DIN",
+      "pins": [
+        "LED1.1",
+        "R31.2"
+      ],
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "check": "GPIO35 unused",
+      "gpio": 35,
+      "status": "PASS",
+      "pin": "U1.28"
+    },
+    {
+      "check": "GPIO36 unused",
+      "gpio": 36,
+      "status": "PASS",
+      "pin": "U1.29"
+    },
+    {
+      "check": "GPIO37 unused",
+      "gpio": 37,
+      "status": "PASS",
+      "pin": "U1.30"
+    },
+    {
+      "check": "GPIO45 unused",
+      "gpio": 45,
+      "status": "PASS",
+      "pin": "U1.26"
+    },
+    {
+      "check": "GPIO46 unused",
+      "gpio": 46,
+      "status": "PASS",
+      "pin": "U1.16"
+    },
+    {
+      "check": "LCD SDO disconnected",
+      "status": "PASS"
+    },
+    {
+      "check": "No duplicate GPIO assignments",
+      "status": "PASS"
+    },
+    {
+      "check": "PCB/schematic netlist parity",
+      "status": "PASS",
+      "schematic_nets": 93,
+      "schematic_pins": 489,
+      "pcb_nets": 93,
+      "pcb_pins": 489
+    }
+  ]
+}
