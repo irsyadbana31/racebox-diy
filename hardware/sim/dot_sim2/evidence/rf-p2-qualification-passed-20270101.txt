@@ -1,0 +1,2 @@
+[@    47m20s] Timestep:       248655 || Speed: 1011.9 MC/s ( 89.5 TS/s) || Energy: ~2.41e-15 (-28.97dB)
+2027-01-01T04:43:15Z START wrapper_pid=6 boot_uptime_s=1770.00 host_threads=9 command=run_extended.sh medium 2 1500000

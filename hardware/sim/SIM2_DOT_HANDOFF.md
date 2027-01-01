@@ -133,3 +133,5 @@ bash hardware/sim/dot_sim2/run_supervised.sh "$SIM2_DEV_ROOT/logs/extended-rf-me
 ```
 
 If the process disappears again, archive genuine logs, do not blindly restart, and use a different stable compute runner.
+
+12:30 WIB: short runner qualification passed: active P2 solve 248,655 timesteps, 47m20s, −28.97 dB (previous failed attempt 39m32s, 194,205 steps). Same model and target; continue the currently running solve without restarting. This is progress evidence only, not a new converged result or proof of guaranteed long-run durability.
