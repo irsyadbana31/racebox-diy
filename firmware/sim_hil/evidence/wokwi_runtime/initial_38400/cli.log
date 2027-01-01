@@ -1,0 +1,1399 @@
+Wokwi CLI v0.29.1 (0aa185144b92)
+Connected to Wokwi Simulation API 1.0.0-20261229-g1d337d51
+Starting simulation...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x1564
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xd24
+load:0x403cb700,len:0x2ed4
+entry 0x403c8928
+I (6) boot: ESP-IDF v5.4.2 2nd stage bootloader
+I (6) boot: compile time Jan  1 2027 21:51:06
+I (7) boot: Multicore bootloader
+I (8) boot: chip revision: v0.0
+I (9) boot: efuse block revision: v1.0
+I (12) boot.esp32s3: Boot SPI Speed : 80MHz
+I (16) boot.esp32s3: SPI Mode       : DIO
+I (20) boot.esp32s3: SPI Flash Size : 16MB
+I (24) boot: Enabling RNG early entropy source...
+I (28) boot: Partition Table:
+I (31) boot: ## Label            Usage          Type ST Offset   Length
+I ([chip-neo_m9n] FAIL GNSS TX buffer busy
+37) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (44) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (50) boot:  2 factory          factory app      00 00 00010000 00100000
+I (57) boot: End of partition table
+I (60) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=10408h ( 66568) map
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (110) esp_image: segment 1: paddr=00020430 vaddr=3fc97e00 [chip-neo_m9n] FAIL GNSS TX buffer busy
+size=03270h ( 12912) load
+I (123) esp_image: segment 2: paddr=000236a8 vaddr=40374000 size=0c970h ( 51568) load
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (168) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=26e80h (159360) map
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (272) esp_image: segment 4: paddr=00056ea8 vaddr=40380970 size=073ach ( 29612) load
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (298) esp_image: segment 5: paddr=0005e25c vaddr=600fe000 size=0001ch (    28) load
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (331) boot: Loaded app from partition at offset 0x10000
+I (332) boot: Disabling RNG early entropy source...
+I (342) octal_psram: vendor id    : 0x0d (AP)
+I (343) octal_psram: dev id[chip-neo_m9n] FAIL GNSS TX buffer busy
+       : 0x02 (generation 3)
+I (344) octal_psram: density      : 0x03 (64 Mbit)
+I (344) octal_psram: good-die     : 0x01 (Pass)
+I (349) octal_psram: Latency      : 0x01 (Fixed)
+I (353) octal_psram: VCC          : 0x01 (3V)
+I (357) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (362) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (367) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (371) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (377) octal_psram: DriveStrength: 0x00 (1/1)
+W (384) MSPI Timing: tuning fail, best point is fallen back to index 5
+I (387) MSPI Timing: PSRAM timing tuning index: 5
+I (392) esp_psram: Found 8MB PSRAM device
+I (395) esp_psram: Speed: 80MHz
+I (398) cpu_start: Multicore app
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 1
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (1286) esp_psram: SPI SRAM memory test OK
+I (648) cpu_start: Pro cpu start user code
+I (649) cpu_start: cpu freq: 160000000 Hz
+I (650) app_init: Application information:
+I (650) app_init: Project name:     hw_selftest
+I (653) app_init: App version:      aedf4e6[chip-neo_m9n] FAIL GNSS TX buffer busy
+
+I (657) app_init: Compile time:     Jan  1 2027 21:51:00
+I (662) app_init: ELF file SHA256:  8ddca5adb...
+I (666) app_init: ESP-IDF:          v5.4.2
+I (670) efuse_init: Min chip rev:     v0.0
+I (674) efuse_init: Max chip rev:     v0.99 
+I (678) efuse_init: Chip rev:         v0.0
+I (682) heap_init: Initializing. RAM available for dynamic allocation:
+I (688) heap_init: At 3F[chip-neo_m9n] FAIL GNSS TX buffer busy
+C9BC70 len 0004DAA0 (310 KiB): RAM
+I (693) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (698) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (703) heap_init: At 600FE01C len 00001FCC (7 KiB): RTCRAM
+I (709) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (717) spi_flash: detected chip: gd
+I (718) spi_flash: flash io: dio
+I (722) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (729) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (736) main_task: Started on CPU0
+I (738) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations
+I (746) main_task: Calling app_main()
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 2
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 3
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] GNSS RESET asserted
+[chip-neo_m9n] GNSS RESET released
+I (2747) SELFTEST: PASS PSRAM 8 MiB and 1 MiB pattern
+I (2748) gpio: GPIO[6]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (2750) gpio: GPIO[7]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0[chip-neo_m9n] FAIL GNSS TX buffer busy
+| Intr:0 
+I (2759) gpio: GPIO[41]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (2767) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (2776) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (2784) gpio: GPIO[5]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: [chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-lsm6dsv32x] IMU OIS_PU_DIS PASS
+[chip-neo_m9n] GNSS RESET asserted
+[chip-xpt2046] TOUCH press 4
+0| Intr:0 
+I (2792) gpio: GPIO[21]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (2801) gpio: GPIO[39]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (2809) gpio: GPIO[40]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (2821) SELFTEST: PASS IMU WHO_AM_I 0x70
+I (2823) SELFTEST: PASS IMU OIS_PU_DIS[chip-bq25601] BQ IINDPM PASS raw=13
+
+I (2826) SELFTEST: IMU burst 0 ff9c
+W (2828) SELFTEST: MARGIN Wokwi SD SPI-only: native SDMMC transfer unexercised
+I (2835) SELFTEST: Touch X=2400 Y=1200 Z1=1800 Z2=2100
+W (2840) i2c.master: Please check pull-up resistances whether be connected properly. Otherwise unexpected behavior would happen. For more detailed information, please read docs
+I (2855) main_task: Returned fr[chip-bq25601] BQ ICHG PASS raw=19
+[chip-bq25601] BQ WATCHDOG PASS
+[chip-bq25601] BQ watchdog kick
+om app_main()
+I (2855) SELFTEST: PASS BQ25601 address 0x6B
+I (2863) SELFTEST: PASS MAX17048 address 0x36
+I (2870) SELFTEST: VCELL 3898750 uV SOC raw 22016
+[chip-neo_m9n] GNSS RESET released
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (3122) SELFTEST: VCELL 3884375 uV SOC raw 21760
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (3233) SELFTE[chip-neo_m9n] FAIL GNSS TX buffer busy
+ST: PASS LEDC independent buzzer timer change
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (3374) SELFTEST: VCELL 3870000 uV SOC raw 21504
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (3627) SELFTEST: VCELL 3855625 uV SOC raw 21248
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 5
+I (3826) SELFTEST: IMU burst 120 0014
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (3835) SELFTEST: Touch X=2500 Y=1300 Z1=1900 Z2=2200
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (3878) SELFTEST: VCELL 3841250 uV SOC raw 20992
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (3940) SELFTEST: PASS RMT 5 LED frames and PWM API
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (4130) SELFTEST: VCELL 3826875 uV SOC raw 20736
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (4382) SELFTEST: VCELL 3812500 uV SOC raw 20480
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (4634) SELFTEST: VCELL 3798125 uV SOC raw 20224
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 6
+I (4826) SELFTEST: IMU burst 240 ffc4
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (4835) SELFTEST: Touch X=2600 Y=1400 Z1=2000 Z2=2300
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (4886) SELFTEST: VCELL 3783750 uV SOC raw 19968
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (5138) SELFTEST: VCELL 3769375 uV SOC raw 19712
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (5390) SELFTEST: VCELL 3755000 uV SOC raw 19456
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (5642) SELFTEST: VCELL 3740625 uV SOC raw 19200
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 7
+I (5826) SELFTEST: IMU burst 360 003c
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (5835) SELFTEST: Touch X=2700 Y=1500 Z1=2100 Z2=2400
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (5894) SELFTEST: VCELL 3726250 uV SOC raw 18944
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (6146) SELFTEST: VCELL 3711875 uV SOC raw 18688
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (6398) SELFTEST: VCELL [chip-neo_m9n] FAIL GNSS TX buffer busy
+3697500 uV SOC raw 18432
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (6650) SELFTEST: VCELL 3683125 uV SOC raw 18176
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 8
+I (6826) SELFTEST: IMU burst 480 ffec
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (6835) SELFTEST: Touch X=2800 Y=1600 Z1=2200 Z2=2500
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (6901) SELFTEST: VCELL 3668750 uV SOC raw 17920
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (7153) SELFTEST: VCELL 3654375 uV SOC raw 17664
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (7405) SELFTEST: VCELL 3640000 uV SOC raw 17408
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (7657) SELFTEST: VCELL 3625625 uV SOC raw 17152
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 9
+I (7826) SELFTEST: IMU burst 600 ff9c
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (7835) SELFTEST: Touch X=2900 Y=1700 Z1=2300 Z2=2600
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-bq25601] BQ watchdog kick
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (7909) SELFTEST: VCELL 3611250 uV SOC raw 16896
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (8161) SELFTEST: VCELL 3596875 uV SOC raw 16640
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (8413) SELFTEST: VCELL 3582500 uV SOC raw 16384
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (8665) SELFTEST: VCE[chip-neo_m9n] FAIL GNSS TX buffer busy
+LL 3568125 uV SOC raw 16128
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 10
+I (8826) SELFTEST: IMU burst 720 0014
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (8835) SELFTEST: Touch X=3000 Y=1800 Z1=2400 Z2=2700
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (8917) SELFTEST: VCELL 3553750 uV SOC raw 15872
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (9169) SELFTEST: VCELL 3539375 uV SOC raw 15616
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (9421) SELFTEST: VCELL 3525000 uV SOC raw 15360
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (9457) SELFTEST: PASS LCD write-only init and pixel transfer
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (9673) SELFTEST: VCELL 3510625 uV SOC raw 15104
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 11
+I (9826) SELFTEST: IMU burst 840 ffc4
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (9835) SELFTEST: Touch X=3100 Y=1900 Z1=2500 Z2=2800
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (9925) SELFTEST: VCELL 3496250 uV SOC raw 14848
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (10177) SELFTEST: VCELL 3481875 uV SOC raw 14592
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (10429) SELFTEST: VCELL 3467500 uV SOC raw 14336
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (10681) SELFTEST: VCELL 3453125 uV SOC raw 14080
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 12
+I (10826) SELFTEST: IMU burst 960 003c
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (10835) SELFTEST: Touch X=3200 Y=2000 Z1=2600 Z2=2900
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (10933) SELFTEST: VCELL 3438750 uV SOC raw 13824
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (11185) SELFTEST: VCELL 3424375 uV SOC raw 13568
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (11437) SELFTEST: VCELL 3410000 uV SOC raw 13312
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (11689) SELFTEST: VCELL 3395625 uV SOC raw 13056
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 13
+I (11826) SELFTEST: IMU burst 1080 ffec
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (11835) SELFTEST: Touch X=3300 Y=2100 Z1=2700 Z2=3000
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (11941) SELFTEST: VCELL 3381250 uV SOC raw 12800
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (12193) SELFTEST: VCELL 3366875 uV SOC raw 12544
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (12445) SELFTEST: VCELL 3352500 uV SOC raw 12288
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (12697) SELFTEST: VCELL 3338125 uV [chip-neo_m9n] FAIL GNSS TX buffer busy
+SOC raw 12032
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 14
+I (12818) SELFTEST: PASS IMU 1200 IRQ bursts
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (12835) SELFTEST: Touch X=3400 Y=2200 Z1=2800 Z2=3100
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-bq25601] BQ watchdog kick
+I (12949) SELFTEST: VCELL 3323750 uV SOC raw 11776
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (13128) SELFTEST: MARGIN GNSS 38400 RX UBX=0 NMEA=0 bad=0
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (13202) SELFTEST: VCELL 3309375 uV SOC raw 11520
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (13454) SELFTEST: VCELL 3295000 uV SOC raw 11264
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (13706) SELFTEST: VCELL 3280625 uV SOC raw 11008
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 15
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (13835) SELFTEST: Touch X=3500 Y=2300 Z1=2900 Z2=3200
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (13958) SELFTEST: VCELL 3266250 uV SOC raw 10752
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (14210) SELFTEST: VCELL 3251875 uV SOC raw 10496
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (14462) SELFTEST: VCELL 3237500 uV SOC raw 10240
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (14714) SELFTEST: VCELL 3223125 uV SOC raw 9984
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 16
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (14835) SELFTEST: Touch X=3600 Y=2400 Z1=3000 Z2=3300
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (14966) [chip-neo_m9n] FAIL GNSS TX buffer busy
+SELFTEST: VCELL 3208750 uV SOC raw 9728
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (15218) SELFTEST: VCELL 3194375 uV SOC raw 9472
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (15470) SELFTEST: VCELL 3180000 uV SOC raw 9216
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (15722) SELFTEST: VCELL 3165625 uV SOC raw 8960
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 17
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (15835) SELFTEST: Touch X=3700 Y=2500 Z1=3100 Z2=3400
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (15974) SELFTEST: VCELL 3151250 uV SOC raw 8704
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (16226) SELFTEST: VCELL 3136875 uV SOC raw 8448
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (16478) SELFTEST: VCELL 3122500 uV SOC raw 8192
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (16730) SELFTEST: VCELL 3108125 uV SOC raw 7936
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 18
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (16835) SELFTEST: Touch X=3800 Y=2600 Z1=3200 Z2=3500
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (16982) SELFTEST: VCELL 3093750 uV SOC raw 7680
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (17234) SELFTEST: VCELL 3079375 uV SOC raw 7424
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (17486) SELFTEST: VCELL 3065000 uV SOC raw 7168
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (17738) SELFTEST: VCELL 3050625 uV SOC raw 6912
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 19
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (17835) SELFTEST: Touch X=3900 Y=2700 Z1=3300 Z2=3600
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-bq25601] BQ watchdog kick
+I (17990) SELFTEST: VCELL 3036250 uV SOC raw 6656
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (18242) SELFTEST: VCELL 3021875 uV SOC raw 6400
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (18494) SELFTEST: VCELL 3007500 uV SOC raw 6144
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-bq25601] BQ BATFET_DIS asserted (register only)
+I (18746) SELFTEST: VCELL 2993125 uV SOC raw 5888
+I (18748) SELFTEST: PASS mock BATFET_DIS assertion
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 20
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (18835) SELFTEST: Touch X=4000 Y=2800 Z1=3400 Z2=3700
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 21
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (19835) SELFTEST: Touch X=4 Y=2900 Z1=3500 Z2=3800
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 22
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (20835) SELFTEST: Touch X=104 Y=3000 Z1=3600 Z2=3900
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 23
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (21835) SELFTEST: Touch X=204 Y=3100 Z1=3700 Z2=4000
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 24
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (22835) SELFTEST: Touch X=304 Y=3200 Z1=3800 Z2=4
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (23229) SELFTEST: MARGIN GNSS 115200 RX UBX=0 NMEA=0 bad=0
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 25
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (23835) SELFTEST: Touch X=404 Y=3300 Z1=3900 Z2=104
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 26
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (24835) SELFTEST: Touch X=504 Y=3400 Z1=4000 Z2=204
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 27
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (25835) SELFTEST: Touch X=604 Y=3500 Z1=4 Z2=304
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 28
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (26835) SELFTEST: Touch X=704 Y=3600 Z1=104 Z2=404
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 29
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (27835) SELFTEST: Touch X=804 Y=3700 Z1=204 Z2=504
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 30
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (28835) SELFTEST: Touch X=904 Y=3800 Z1=304 Z2=604
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 31
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (29835) SELFTEST: Touch X=1004 Y=3900 Z1=404 Z2=704
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 32
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (30835) SELFTEST: Touch X=1104 Y=4000 Z1=504 Z2=804
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 33
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (31835) SELFTEST: Touch X=1204 Y=4 Z1=604 Z2=904
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 34
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (32835) SELFTEST: Touch X=1304 Y=104 Z1=704 Z2=1004
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (33330) SELFTEST: MARGIN GNSS 460800 RX UBX=0 NMEA=0 bad=0
+I (33331) SELFTEST: PASS PPS 30 last 33000015 gap us 1000000
+I (33333) SELFTEST: PASS GNSS no backup TX (RX-only test)
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 35
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (33835) SELFTEST: Touch X=1404 Y=204 Z1=804 Z2=1104
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (33941) SELFTEST: MARGIN button GPIO5 press count 0
+I (33942) SELFTEST: MARGIN button GPIO3 press count 0
+I (33943) SELFTEST: MARGIN button GPIO0 press count 0
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 36
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (34835) SELFTEST: Touch X=1504 Y=304 Z1=904 Z2=1204
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 37
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (35835) SELFTEST: Touch X=1604 Y=404 Z1=1004 Z2=1304
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+I (36337) SELFTEST: PASS Touch two or more interrupts
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 38
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 39
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 40
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 41
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 42
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 43
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 44
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-xpt2046] TOUCH press 45
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+[chip-neo_m9n] FAIL GNSS TX buffer busy
+
+Timeout: simulation did not finish in 45000ms
+VCD file written to: runtime-output/logic.vcd

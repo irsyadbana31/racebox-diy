@@ -7,15 +7,15 @@ import { fileURLToPath } from 'node:url';
 const root=path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 class Chip {
  constructor(name, attrs={}) {
-  this.name=name;this.memory=new WebAssembly.Memory({initial:32});this.pins=[];this.watches=new Map();this.timers=[];this.i2c=null;this.spi=null;this.uart=null;this.stream=[];this.nanos=0;this.log='';
+  this.name=name;this.memory=new WebAssembly.Memory({initial:32});this.pins=[];this.watches=new Map();this.timers=[];this.i2c=null;this.spi=null;this.uart=null;this.stream=[];this.attrs=[];this.txUntil=0;this.nanos=0;this.log='';
   const u=(a)=>new DataView(this.memory.buffer).getUint32(a,true), b=(a)=>new Uint8Array(this.memory.buffer)[a];
   const callback=(i,...args)=>this.instance.exports.__indirect_function_table.get(i)(...args);
   this.cb=callback;this.u=u;this.b=b;
   const str=(a)=>{let chars=[];while(b(a))chars.push(b(a++));return Buffer.from(chars).toString()};
-  const env={memory:this.memory,pinInit:(a,mode)=>{let n=this.pins.length;this.pins.push({name:str(a),v:[2,17].includes(mode)?1:0});return n},attrInit:(p,def)=>attrs[str(p)]??def,pinRead:(i)=>this.pins[i].v,pinWrite:(i,v)=>{this.pins[i].v=v},pinWatch:(i,a)=>{this.watches.set(i,{user:u(a),edge:u(a+4),cb:u(a+8)});return 1},
+  const env={memory:this.memory,pinInit:(a,mode)=>{let n=this.pins.length;this.pins.push({name:str(a),v:[2,17].includes(mode)?1:0});return n},attrInit:(p,def)=>{let id=this.attrs.length;this.attrs.push(attrs[str(p)]??def);return id},attrRead:(id)=>{assert(id>=0&&id<this.attrs.length);return this.attrs[id]},pinRead:(i)=>this.pins[i].v,pinWrite:(i,v)=>{this.pins[i].v=v},pinWatch:(i,a)=>{this.watches.set(i,{user:u(a),edge:u(a+4),cb:u(a+8)});return 1},
    i2cInit:(a)=>{this.i2c={user:u(a),addr:u(a+4),connect:u(a+16),read:u(a+20),write:u(a+24)};return 1},
    spiInit:(a)=>{this.spi={user:u(a),cb:u(a+20),active:false};return 1},spiStart:(i,p,n)=>{assert.equal(n,1);this.spi.p=p;this.spi.active=true},spiStop:()=>{this.spi.active=false},
-   uartInit:(a)=>{this.uart={user:u(a),baud:u(a+12),rx:u(a+16)};return 1},uartWrite:(id,p,n)=>{this.stream.push(Buffer.from(new Uint8Array(this.memory.buffer,p,n)));return 1},
+   uartInit:(a)=>{this.uart={user:u(a),baud:u(a+12),rx:u(a+16)};return 1},uartWrite:(id,p,n)=>{if(this.nanos<this.txUntil)return 0;assert(this.uart.baud>0);this.txUntil=this.nanos+Math.ceil(n*10*1e9/this.uart.baud);this.stream.push(Buffer.from(new Uint8Array(this.memory.buffer,p,n)));return 1},
    timerInit:(a)=>{this.timers.push({user:u(a),cb:u(a+4)});return this.timers.length-1},timerStart:(i,us,repeat)=>{Object.assign(this.timers[i],{us,repeat:!!repeat,next:this.nanos+us*1000})},getSimNanos:()=>this.nanos};
   const wasi={fd_close:()=>0,fd_fdstat_get:(fd,p)=>{new Uint8Array(this.memory.buffer,p,24).fill(0);new Uint8Array(this.memory.buffer)[p]=2;return 0},fd_seek:()=>0,fd_write:(fd,iovs,count,out)=>{let n=0;for(let i=0;i<count;i++){let p=u(iovs+8*i),l=u(iovs+8*i+4);this.log+=Buffer.from(new Uint8Array(this.memory.buffer,p,l)).toString();n+=l}new DataView(this.memory.buffer).setUint32(out,n,true);return 0}};
   const mod=new WebAssembly.Module(fs.readFileSync(path.join(root,'chips',name+'.chip.wasm')));this.instance=new WebAssembly.Instance(mod,{env,wasi_snapshot_preview1:wasi});this.instance.exports.chipInit();

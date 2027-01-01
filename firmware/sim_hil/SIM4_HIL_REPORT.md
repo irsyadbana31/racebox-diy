@@ -46,3 +46,20 @@ Host WASM uses deterministic imported API callbacks, not an ESP32 emulator, phys
 The static wiring PNG is `evidence/Wokwi_Phase55_wiring.png`, generated from the linted diagram; not a Wokwi runtime screenshot. Reproduce using `python3 tests/render_wiring.py` with matplotlib. Published compiled files are under `artifacts/real/` and `artifacts/wokwi/` (app, ELF, bootloader, partition table and relative flasher args). To use prebuilt Wokwi profile with the existing toml, copy `artifacts/wokwi` to `build-wokwi`; do not flash that mock-charge profile onto hardware.
 
 The golden watchdog-expiry host fixture now explicitly exercises prior 2 A permitted IINDPM with CHG_CONFIG disabled and current 1.5 A: WD expiry retains REG00 IINDPM=0x13, restores REG02 ICHG=0x22 and re-enables REG01 CHG_CONFIG=1. This confirms the register/policy failure mechanism in the modeled data sheet behavior, NOT battery current. The SW2 QON off-state wake is a separate physical bench gate: TI BQ25601 timing table specifies 0.9–1.3 s low deglitch for exit from ship mode under stated conditions, separate from battery-only long-hold reset (8–12 s, specified conditions). Neither the GPIO debounce test nor Wokwi fixture validates cold wake. No edits to hardware or production firmware and no order.
+
+### Actual Wokwi runtime checkpoint (2027-01-01, CI run 53153861754)
+This supersedes the earlier "not run" statements. GitHub-hosted Wokwi CLI v0.29.1 connected to Simulation API 1.0.0-20261229-g1d337d51 and completed the 45-second virtual-time run in 1m48s wall time; exit 0 alone is not a full-system PASS. Initial evidence in `evidence/wokwi_runtime/initial_38400/` (VCD gzip-compressed, screenshot taken at 4s, before final LCD completion). Exact run: https://github.com/irsyadbana31/racebox-diy/actions/runs/53153861754, source 5808d9aff3d3031dad5216f7105f22e02f7a9980.
+
+| Actual emulator result | Status |
+|---|---|
+| 16 MB flash; octal 8 MB PSRAM boot, 1 MiB pattern | PASS allocation; MARGIN runtime MSPI timing tuning fallback warning |
+| LCD write-only init/pixel transfer at 10 MHz | PASS on ILI9341 stand-in; ILI9488 physical timing unverified |
+| IMU WHO_AM_I 0x70, OIS_PU_DIS, 1200 IRQ bursts; touch second IRQ | PASS virtual shared bus; physical signal integrity unverified |
+| BQ25601 0x6B and MAX17048 0x36; UVP mock BATFET_DIS at 2.993125 V | PASS virtual; I2C pull-up diagnostic warning and physical charging/UVP hold remain |
+| RMT five LED frames, PWM API, independent buzzer timer change | PASS virtual; waveform evidence requires separate review |
+| GNSS RX 0 UBX/NMEA for every rate; fixture TX busy | FAIL fixture, not demonstrated hardware defect |
+| PPS 30, 1,000,000 us gap; no backup TX test | PASS virtual |
+| GPIO0/3/5 no presses; native SDMMC not exercised | MARGIN |
+| USB, actual PSRAM timing, power rail, DMA/clock and boot straps physical | MARGIN |
+
+Root cause of GNSS fixture failure: `attr_init()` returns an opaque attribute ID, not baud value (official https://docs.wokwi.com/chips-api/attributes). Corrected to `attr_read(attr_init("baud", 38400))` and updated host shim to model opaque IDs and UART busy duration rather than silently passing the old bug. Recompiled WASM and passed host tests; retest pending. No PCB/production firmware changes.

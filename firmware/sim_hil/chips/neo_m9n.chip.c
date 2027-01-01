@@ -78,9 +78,11 @@ void chip_init(void) {
   chip_t *s = calloc(1, sizeof(*s));
   s->rst = pin_init("RST", INPUT_PULLUP);
   s->pps = pin_init("PPS", OUTPUT_LOW);
+  uint32_t baud = attr_read(attr_init("baud", 38400));
+  printf("GNSS fixture baud %u\n", (unsigned)baud);
   uart_config_t c = {.rx = pin_init("RX", INPUT),
                      .tx = pin_init("TX", INPUT_PULLUP),
-                     .baud_rate = attr_init("baud", 38400),
+                     .baud_rate = baud,
                      .rx_data = rx,
                      .user_data = s};
   s->uart = uart_init(&c);
