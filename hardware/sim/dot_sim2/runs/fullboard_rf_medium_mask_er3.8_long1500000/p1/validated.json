@@ -1,0 +1,19 @@
+{
+  "steps": 1321320,
+  "decay_db": -40.78,
+  "solver_mesh": [
+    354,
+    426,
+    75
+  ],
+  "solver_cells": 11310300,
+  "dt_fs": 21.1827,
+  "solver_runtime_s": 15621.5,
+  "unused_primitive_count": 0,
+  "max_port_ut": {
+    "port_ut_1": 0.00629714893148,
+    "port_ut_2": 0.00469929352403
+  },
+  "source_config": "/workspace/scratch/61412d7b33e4/sim2-dev/repos/racebox-diy/hardware/sim/dot_sim2/runs/fullboard_rf_medium_mask_er3.8_long1500000/p1/config.json",
+  "engine": "cpu"
+}

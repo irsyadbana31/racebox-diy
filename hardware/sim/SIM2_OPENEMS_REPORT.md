@@ -111,3 +111,7 @@ Complete both ports on medium and fine identical improved full-board RF model, w
 ### 2027-01-01 03:01 WIB interruption recovery
 
 The first extended P1 attempt stopped at 130,680 steps without a completed solver record. It is archived as interrupted and invalid, not merged with any other run; the same 1.5M-step model was restarted from scratch. No evidence of VM filesystem loss, and no precise interruption reason established.
+
+### 2027-01-01 07:30 WIB extended medium RF P1 result
+
+Native openEMS stopping criterion reached −40.78 dB at 1,321,320 steps on the full-board medium grid (11,310,300 cells, dt 21.1827 fs; simulated 27.99 ns; 15,621.5 s wall solver runtime, 956.662 MC/s). Zero unused primitives; both voltage probes nonzero; single-excitation validator passed. Energy had oscillatory decay; this result meets native termination but does not independently demonstrate sustained decay or mesh convergence. P2 is being run on the same tagged model, so no complete two-port Touchstone or final comparison is claimed. Fine and USB remain pending.
