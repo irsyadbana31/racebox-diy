@@ -117,3 +117,18 @@ The first extended P1 attempt stopped at 130,680 steps without a completed solve
 Native openEMS stopping criterion reached −40.78 dB at 1,321,320 steps on the full-board medium grid (11,310,300 cells, dt 21.1827 fs; simulated 27.99 ns; 15,621.5 s wall solver runtime, 956.662 MC/s). Zero unused primitives; both voltage probes nonzero; single-excitation validator passed. Energy had oscillatory decay; this result meets native termination but does not independently demonstrate sustained decay or mesh convergence. P2 is being run on the same tagged model, so no complete two-port Touchstone or final comparison is claimed. Fine and USB remain pending.
 
 07:46 WIB update: medium extended P2 interrupted after 52,635 steps without final stats. Invalid partial evidence archived; same model retried once, no change to the P1 result or acceptance criteria. No complete RF matrix yet.
+
+### 2027-01-01 08:31 WIB status: valid single RF excitation, full solve blocked
+
+The P2 retry also stopped without final results (194,205 steps, 39m32s, −25.02 dB). The command session disappeared; no host-level exit/signal evidence available. The cause remains unknown, not a proven OOM, quota or VM restart. Partial P2 evidence is archived separately and invalid. No third identical retry was launched.
+
+Independent offline quality checks on the extended P1 archive: 303 exact frequency points, all complex wave arrays finite, four expected probe traces each 729 finite time samples with nonzero peak, minimum incident amplitude 56.9% of maximum across 1–2.5 GHz, reconstruction error 1.24e−16; maximum summed outgoing power fraction 0.5624 (one driven port only). Native −40.78 dB stop passed. **Single-excitation simulation diagnostics; no full matrix, reciprocity or medium/fine comparison yet.**
+
+| Frequency GHz | S11 dB | S21 dB | Zin J2 Ω |
+|---:|---:|---:|---:|
+| 1.559 | −11.071 | −3.387 | 31.568 + j13.983 |
+| 1.57542 | −11.040 | −3.389 | 31.604 + j14.197 |
+| 1.610 | −10.991 | −3.397 | 31.706 + j14.621 |
+| 1.700 | −10.924 | −3.401 | 32.088 + j15.608 |
+
+At 1.57542 GHz, versus previous coarse 0.362M/0.673M runs: S11 is 2.47/1.23 dB more negative, S21 is 1.06/0.75 dB less attenuated, and Zin real and imaginary components are higher (+8.40/+5.10 Ω real and +8.30/+6.10 Ω imaginary respectively). This is a limited comparison of a valid medium-model column, not confirmation of full mesh convergence or a guaranteed production result. S12/S22 and Zin U4 unavailable; USB 3D incomplete. Manufacturing corner screens and production HOLD remain as above. No board edits.
