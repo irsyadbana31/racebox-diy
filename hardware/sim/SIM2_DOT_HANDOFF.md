@@ -121,3 +121,15 @@ P2 first attempt stopped at 52,635 timesteps, 10m13s, −3.06 dB; session ID no 
 Retry stopped at 194,205 steps, 39m32s, −25.02 dB at 01:25:46 UTC. Poll returned Unknown process id; no final stats, waves or validated record. The workspace and earlier P1 were intact. Available kernel log access was denied, memory event counters unavailable in command namespace; host signal/exit code not recoverable. Current memory and disk are available but cannot establish the cause at the interruption time. No third identical retry launched. Partial probes and original config/geometry/log are saved as `p2-interrupted-194205`. Do not merge either failed P2 with P1. The persistent interruptions make unattended long runs unreliable on this host; to continue, use a runner with verified durable process lifetime and same geometry, then complete both fine excitations and USB. Resume from GitHub, not from partial probes.
 
 Offline P1 QA added: `python hardware/sim/dot_sim2/check_single_excitation.py hardware/sim/dot_sim2/runs/fullboard_rf_medium_mask_er3.8_long1500000/p1 hardware/sim/dot_sim2/diagnostics/fullboard_rf_medium_mask_er3.8_long1500000-p1`. Reconstructed both normalized waves to 1.24e−16 absolute error, all four raw probe traces finite/nonzero (729 samples), correct 303-point frequency grid and excitation minimum 56.9% of maximum across the band. Maximum outgoing power fraction for this column 0.5624. Saved as single-excitation diagnostics, not a Touchstone two-port matrix. See report for four GNSS frequencies.
+
+### 2027-01-01 11:43 WIB owner-authorized runner qualification and continuation
+
+Owner authorized another attempt after the prior interruption report, starting with runner qualification. Fresh VM uptime ~28 minutes, workspace preserved. Toolchain sources match original openEMS-Project f837553, openEMS 016ae13, CSXCAD 4cddef4; original Gerber SHA-256 matches. Setup-only medium P2 compared to archived retry: all config fields identical after excluding run tag and runtime, and byte-identical geometry XML SHA-256 b58d363ff65971ac83d9c8933b5be8dad18602c4a983e2774f2e6311c005f5d4. AVX2 setup successful, same 11.31M cells and timestep. Setup-only log saved separately. Existing setup warning of touching dielectric boxes at a shared interface retained; model not changed.
+
+Use the following supervised production attempt itself as the initial stability test, avoiding a throwaway 45-minute solve. It must survive longer than the previous 39m32 interruption before calling the short qualification successful; this does not guarantee survival to convergence. The supervisor records real start/exit/signal evidence if available and does not generate heartbeat or bypass host lifecycle limits. Keep the prior P1 unchanged. Run from repo root with original SIM2_DEV_ROOT:
+
+```sh
+bash hardware/sim/dot_sim2/run_supervised.sh "$SIM2_DEV_ROOT/logs/extended-rf-medium-p2-supervisor-20270101.log" medium 2 1500000
+```
+
+If the process disappears again, archive genuine logs, do not blindly restart, and use a different stable compute runner.
