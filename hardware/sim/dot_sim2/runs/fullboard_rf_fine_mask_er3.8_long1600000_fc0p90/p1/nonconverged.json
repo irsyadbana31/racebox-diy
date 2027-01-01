@@ -1,0 +1,18 @@
+{
+  "status": "owner_stopped_nonconverged",
+  "valid": false,
+  "native_end_criterion_db": -40,
+  "owner_accepted_minimum_sampled_db": -39.95,
+  "lowest_logged_energy_db": -39.96,
+  "lowest_step": 1102347,
+  "last_logged_step": 1356557,
+  "last_logged_energy_db": -29.69,
+  "last_logged_runtime_seconds": 22023.9,
+  "session_exit_code": 130,
+  "reason": "Owner explicitly requested stop after observing at least -39.95 dB; Ctrl-C returned status 130. No native completion or final validation. Raw probes may be incomplete.",
+  "cell_count": 16983792,
+  "dt_s": 2.04028e-14,
+  "gauss_fc_hz": 900000000.0,
+  "gauss_f0_hz": 1750000000.0,
+  "remaining_runs": "Owner cancelled fine P2, RF air, USB, further RF reruns; transition to Simulation #4."
+}
