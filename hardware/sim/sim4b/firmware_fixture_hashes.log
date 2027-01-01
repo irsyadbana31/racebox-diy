@@ -1,0 +1,13 @@
+artifacts/real/hw_selftest.bin: OK
+artifacts/real/hw_selftest.elf: OK
+artifacts/wokwi/hw_selftest.bin: OK
+artifacts/wokwi/hw_selftest.elf: OK
+artifacts/real/bootloader/bootloader.bin: OK
+artifacts/wokwi/bootloader/bootloader.bin: OK
+artifacts/real/partition_table/partition-table.bin: OK
+artifacts/wokwi/partition_table/partition-table.bin: OK
+chips/bq25601.chip.wasm: OK
+chips/lsm6dsv32x.chip.wasm: OK
+chips/max17048.chip.wasm: OK
+chips/neo_m9n.chip.wasm: OK
+chips/xpt2046.chip.wasm: OK

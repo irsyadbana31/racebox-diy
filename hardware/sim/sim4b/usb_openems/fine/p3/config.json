@@ -1,0 +1,23 @@
+{
+  "mesh": "fine",
+  "port": 3,
+  "length_mm": 8.0,
+  "port_separation_mm": 7.5,
+  "mesh_lines": [
+    83,
+    205,
+    40
+  ],
+  "cells": 652392,
+  "min_spacing_mm": [
+    0.125,
+    0.021166666666667,
+    0.004500000000000004
+  ],
+  "max_steps": 600000,
+  "criterion_dB": -40,
+  "gauss_center_Hz": 2250000000.0,
+  "gauss_fc_Hz": 2000000000.0,
+  "material": "PEC conductor/ideal continuous G2; nominal 0.0994mm Dk4.1 prepreg, conformal mask step; GND patches connected by ideal end walls; unrelated LCD_CS/3V3 remain floating; crop uniform extrusion, no USB connector/ESD/launch or full route; no external ground via mesh",
+  "runtime_s": 94.43052406099741
+}

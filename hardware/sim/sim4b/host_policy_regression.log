@@ -1,0 +1,4 @@
+PASS charger masked limit, allowed-source vs restricted, exact UVP boundary, failed gauge read
+PASS UBX split, corrupt, recovery, forbidden command detection, NMEA checksum
+PASS actual 120-bit GRB encoder, zero frame, Rev B/0 >200us reset
+PASS debounce bounce rejection, press and release
