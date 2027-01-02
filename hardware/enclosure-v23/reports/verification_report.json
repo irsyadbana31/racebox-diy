@@ -1,0 +1,731 @@
+{
+  "checks": [
+    {
+      "check": "eval:front_shell",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "eval:rear_shell",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "eval:m8_saddle",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "eval:rear_shell_offset_boss",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "eval:battery_door",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "eval:br1220_door",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "eval:thermal_bridge",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "eval:led_diffuser",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "eval:button_caps",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "eval:test_fit_jig",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "eval:gnss_antenna",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "eval:pcb_3d",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "eval:assembly",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "eval:assembly_no_saddle",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "eval:assembly_offset_boss",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "eval:assembly_with_pcb",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "eval:assembly_offset_boss_with_pcb",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "eval:assembly_exploded",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "eval:assembly_cutaway",
+      "pass": true,
+      "expected": "exit=0, failed=0",
+      "measured": "exit=0, failed=0"
+    },
+    {
+      "check": "bodies:front_shell",
+      "pass": true,
+      "expected": "count=1, closed=True",
+      "measured": "count=1, closed=True"
+    },
+    {
+      "check": "bbox:front_shell",
+      "pass": true,
+      "expected": [
+        -5.0,
+        137.0,
+        -4.2,
+        98.8,
+        1.6,
+        20.44
+      ],
+      "measured": [
+        -5.0,
+        137.0,
+        -4.2,
+        98.8,
+        1.6,
+        20.44
+      ],
+      "detail": "size=(142.0, 103.0, 18.84), max_diff=0.0000mm"
+    },
+    {
+      "check": "bodies:rear_shell",
+      "pass": true,
+      "expected": "count=1, closed=True",
+      "measured": "count=1, closed=True"
+    },
+    {
+      "check": "bbox:rear_shell",
+      "pass": true,
+      "expected": [
+        -5.0,
+        137.0,
+        -4.2,
+        98.8,
+        -24.2,
+        10.04
+      ],
+      "measured": [
+        -5.0,
+        137.0,
+        -4.2,
+        98.8,
+        -24.2,
+        10.04
+      ],
+      "detail": "size=(142.0, 103.0, 34.24), max_diff=0.0000mm"
+    },
+    {
+      "check": "bodies:m8_saddle",
+      "pass": true,
+      "expected": "count=1, closed=True",
+      "measured": "count=1, closed=True"
+    },
+    {
+      "check": "bbox:m8_saddle",
+      "pass": true,
+      "expected": [
+        29.5,
+        102.5,
+        0.3,
+        54.2,
+        -30.2,
+        -6.85
+      ],
+      "measured": [
+        29.5,
+        102.5,
+        0.3,
+        54.2,
+        -30.2,
+        -6.85
+      ],
+      "detail": "size=(73.0, 53.9, 23.35), max_diff=0.0000mm"
+    },
+    {
+      "check": "bodies:rear_shell_offset_boss",
+      "pass": true,
+      "expected": "count=1, closed=True",
+      "measured": "count=1, closed=True"
+    },
+    {
+      "check": "bbox:rear_shell_offset_boss",
+      "pass": true,
+      "expected": [
+        -5.0,
+        137.0,
+        -4.2,
+        98.8,
+        -24.2,
+        10.04
+      ],
+      "measured": [
+        -5.0,
+        137.0,
+        -4.2,
+        98.8,
+        -24.2,
+        10.04
+      ],
+      "detail": "size=(142.0, 103.0, 34.24), max_diff=0.0000mm"
+    },
+    {
+      "check": "bodies:battery_door",
+      "pass": true,
+      "expected": "count=1, closed=True",
+      "measured": "count=1, closed=True"
+    },
+    {
+      "check": "bbox:battery_door",
+      "pass": true,
+      "expected": [
+        23.05,
+        112.95,
+        13.05,
+        39.55,
+        -24.2,
+        -22.4
+      ],
+      "measured": [
+        23.05,
+        112.95,
+        13.05,
+        39.55,
+        -24.2,
+        -22.4
+      ],
+      "detail": "size=(89.9, 26.5, 1.8), max_diff=0.0000mm"
+    },
+    {
+      "check": "bodies:br1220_door",
+      "pass": true,
+      "expected": "count=1, closed=True",
+      "measured": "count=1, closed=True"
+    },
+    {
+      "check": "bbox:br1220_door",
+      "pass": true,
+      "expected": [
+        56.45,
+        81.2,
+        43.55,
+        60.45,
+        -6.8,
+        -3.8
+      ],
+      "measured": [
+        56.45,
+        81.2,
+        43.55,
+        60.45,
+        -6.8,
+        -3.8
+      ],
+      "detail": "size=(24.75, 16.9, 3.0), max_diff=0.0000mm"
+    },
+    {
+      "check": "bodies:thermal_bridge",
+      "pass": true,
+      "expected": "count=1, closed=True",
+      "measured": "count=1, closed=True"
+    },
+    {
+      "check": "bbox:thermal_bridge",
+      "pass": true,
+      "expected": [
+        43.8,
+        69.0,
+        -2.2,
+        13.5,
+        -4.95,
+        5.9
+      ],
+      "measured": [
+        43.8,
+        69.0,
+        -2.2,
+        13.5,
+        -4.95,
+        5.9
+      ],
+      "detail": "size=(25.2, 15.7, 10.85), max_diff=0.0000mm"
+    },
+    {
+      "check": "bodies:led_diffuser",
+      "pass": true,
+      "expected": "count=1, closed=True",
+      "measured": "count=1, closed=True"
+    },
+    {
+      "check": "bbox:led_diffuser",
+      "pass": true,
+      "expected": [
+        59.2,
+        92.8,
+        61.17,
+        65.37,
+        19.64,
+        20.44
+      ],
+      "measured": [
+        59.2,
+        92.8,
+        61.17,
+        65.37,
+        19.64,
+        20.44
+      ],
+      "detail": "size=(33.6, 4.2, 0.8), max_diff=0.0000mm"
+    },
+    {
+      "check": "bodies:button_caps",
+      "pass": true,
+      "expected": "count=4, closed=True",
+      "measured": "count=4, closed=True"
+    },
+    {
+      "check": "bbox:button_caps",
+      "pass": true,
+      "expected": [
+        4.7,
+        127.3,
+        17.2,
+        50.8,
+        3.35,
+        21.64
+      ],
+      "measured": [
+        4.7,
+        127.3,
+        17.2,
+        50.8,
+        3.35,
+        21.64
+      ],
+      "detail": "size=(122.6, 33.6, 18.29), max_diff=0.0000mm"
+    },
+    {
+      "check": "bodies:test_fit_jig",
+      "pass": true,
+      "expected": "count=1, closed=True",
+      "measured": "count=1, closed=True"
+    },
+    {
+      "check": "bbox:test_fit_jig",
+      "pass": true,
+      "expected": [
+        -5.0,
+        137.0,
+        -4.2,
+        98.8,
+        0.0,
+        2.0
+      ],
+      "measured": [
+        -5.0,
+        137.0,
+        -4.2,
+        98.8,
+        0.0,
+        2.0
+      ],
+      "detail": "size=(142.0, 103.0, 2.0), max_diff=0.0000mm"
+    },
+    {
+      "check": "bodies:gnss_antenna",
+      "pass": true,
+      "expected": "count=6, closed=True",
+      "measured": "count=6, closed=True"
+    },
+    {
+      "check": "bbox:gnss_antenna",
+      "pass": true,
+      "expected": [
+        67.1,
+        116.5,
+        68.0,
+        96.0,
+        -3.819,
+        19.09
+      ],
+      "measured": [
+        67.1,
+        116.5,
+        68.0,
+        96.0,
+        -3.819,
+        19.09
+      ],
+      "detail": "size=(49.4, 28.0, 22.909), max_diff=0.0002mm"
+    },
+    {
+      "check": "bodies:pcb_3d",
+      "pass": true,
+      "expected": "count=32, closed=True",
+      "measured": "count=32, closed=True"
+    },
+    {
+      "check": "bbox:pcb_3d",
+      "pass": true,
+      "expected": [
+        0.0,
+        132.0,
+        0.0,
+        77.5,
+        -22.1,
+        18.44
+      ],
+      "measured": [
+        0.0,
+        132.0,
+        0.0,
+        77.5,
+        -22.1,
+        18.44
+      ],
+      "detail": "size=(132.0, 77.5, 40.54), max_diff=0.0000mm"
+    },
+    {
+      "check": "bodies:assembly_with_pcb",
+      "pass": true,
+      "expected": "count=53, closed=True",
+      "measured": "count=53, closed=True"
+    },
+    {
+      "check": "bbox:assembly_with_pcb",
+      "pass": true,
+      "expected": [
+        -5.0,
+        137.0,
+        -4.2,
+        98.8,
+        -30.2,
+        21.64
+      ],
+      "measured": [
+        -5.0,
+        137.0,
+        -4.2,
+        98.8,
+        -30.2,
+        21.64
+      ],
+      "detail": "size=(142.0, 103.0, 51.84), max_diff=0.0000mm"
+    },
+    {
+      "check": "bodies:assembly_offset_boss_with_pcb",
+      "pass": true,
+      "expected": "count=52, closed=True",
+      "measured": "count=52, closed=True"
+    },
+    {
+      "check": "bbox:assembly_offset_boss_with_pcb",
+      "pass": true,
+      "expected": [
+        -5.0,
+        137.0,
+        -4.2,
+        98.8,
+        -24.2,
+        21.64
+      ],
+      "measured": [
+        -5.0,
+        137.0,
+        -4.2,
+        98.8,
+        -24.2,
+        21.64
+      ],
+      "detail": "size=(142.0, 103.0, 45.84), max_diff=0.0000mm"
+    },
+    {
+      "check": "interference:assembly",
+      "pass": true,
+      "expected": "checked=11, count=0, unchecked=[]",
+      "measured": "checked=11, count=0, unchecked=0"
+    },
+    {
+      "check": "interference:assembly_no_saddle",
+      "pass": true,
+      "expected": "checked=10, count=0, unchecked=[]",
+      "measured": "checked=10, count=0, unchecked=0"
+    },
+    {
+      "check": "interference:assembly_offset_boss",
+      "pass": true,
+      "expected": "checked=10, count=0, unchecked=[]",
+      "measured": "checked=10, count=0, unchecked=0"
+    },
+    {
+      "check": "interference:assembly_with_pcb",
+      "pass": true,
+      "expected": "checked=53, count=0, unchecked=[]",
+      "measured": "checked=53, count=0, unchecked=0"
+    },
+    {
+      "check": "interference:assembly_offset_boss_with_pcb",
+      "pass": true,
+      "expected": "checked=52, count=0, unchecked=[]",
+      "measured": "checked=52, count=0, unchecked=0"
+    },
+    {
+      "check": "interference:assembly_with_pcb:J6_HEIGHT=5.5",
+      "pass": true,
+      "expected": "checked=53, count=0, unchecked=[]",
+      "measured": "checked=53, count=0, unchecked=0"
+    },
+    {
+      "check": "gegaz_deboss:front_shell",
+      "pass": true,
+      "expected": "strokes Z=20.04 (depth 0.40), bezel Z=20.44, ceiling Z=18.64 (1.40 wall)",
+      "measured": "deboss_Z=20.04, bezel_Z=20.44, ceil_Z=18.64",
+      "detail": "checked=8 stroke pts, pure plastic"
+    },
+    {
+      "check": "audit5_button_guide_sleeves_vs_tft",
+      "pass": true,
+      "expected": "depth 8-10mm, shaft \u00d83.5-4.0mm, rad_clr 0.25-0.30mm, TFT clr >=3.0mm",
+      "measured": "depth=8.00mm, shaft_\u00d8=3.800mm, bore_\u00d8=4.350mm, rad_clr=0.275mm, min_TFT_clr=4.20mm"
+    },
+    {
+      "check": "audit1_led_baffles_closed_and_flat_diffuser",
+      "pass": true,
+      "expected": "diag=5/5 OPEN, offdiag=20/20 BLOCKED, walls=20/20 SEALED, diffuser=0.80mm flat (9/9)",
+      "measured": "diag=5/5, offdiag=20/20, walls=20/20, diff_t=[0.800..0.800]mm",
+      "detail": "opaque closed chambers, thin flat diffuser"
+    },
+    {
+      "check": "audit2_m8_saddle_and_offset_boss",
+      "pass": true,
+      "expected": "wall>=3.0mm, saddle flat@-30.20 & gap>=1.0mm, offset_boss chamfer>=2.0 / M3_CB>=3.0",
+      "measured": "wall=3.38mm, saddle_flat=True, door_gap=1.00mm, ob_chamfer=2.10mm, ob_M3CB=3.40mm, ob_BT1=3.00mm"
+    },
+    {
+      "check": "audit3_battery_door_4x_m3_and_bz1",
+      "pass": true,
+      "expected": "4/4 door M3 open, 4/4 RS inserts open, no tabs/ribs, 3/3 BZ1 slots open",
+      "measured": "door_M3=4/4, RS_ins=4/4, Z_max=-22.40, X_max=112.95, BZ1=True"
+    },
+    {
+      "check": "audit4_gnss_radome_3x3",
+      "pass": true,
+      "expected": "9/9 pts ceil Z=19.14, wall=1.30mm (1.2-1.4mm, no ribs)",
+      "measured": "pts=9/9, min=1.300mm, max=1.300mm"
+    },
+    {
+      "check": "audit4_gnss_90deg_sma_and_coax",
+      "pass": true,
+      "expected": "patch>=10mm & coax>=8mm from U1 ko, 90deg SMA <=16mm past Y=68, R>=10mm, north of TFT/cell",
+      "measured": "base->U1=10.5mm, coax->U1=8.6mm, SMA_ext=16.0mm, min_R=10.50mm, cer_north_TFT=10.96mm"
+    },
+    {
+      "check": "j1_relief_and_j3_scoop",
+      "pass": true,
+      "expected": "J1 relief open 2-3mm deep; J3 slot open & scoop X<=133.5",
+      "measured": "J1_open=True, J1_depth=2.16mm; J3_open=True, scoop_hi_X=133.0, scoop_lo_X=133.0"
+    },
+    {
+      "check": "thermal_bridge_rt1_br1220",
+      "pass": true,
+      "expected": "U2_arm=3.95, U6_arm=4.10, foot=-4.95, ped=-1.60, RT1_open>16, BR1220=-6.80",
+      "measured": "U2_arm=3.95, U6_arm=4.10, foot=-4.95, ped=(-1.60,-1.60), RT1=(97.0,40.3), BR_open=True, BR_Z=-6.80"
+    },
+    {
+      "check": "antenna_metal_free:analytical",
+      "pass": true,
+      "expected": "all metal hardware > 0 mm clear of U1 keepout",
+      "measured": "min=2.88mm (M3_3_TL_foot)"
+    },
+    {
+      "check": "antenna_metal_free:ray_probe",
+      "pass": true,
+      "expected": "front ceil Z=18.64, rear floor Z=-5.00",
+      "measured": "front=[18.64, 18.64, 18.64], rear=[-5.0, -5.0, -5.0]"
+    },
+    {
+      "check": "wall_thickness_primary",
+      "pass": true,
+      "expected": "structural=1.80, radome=1.30, deboss_rem=1.40 (\u00b10.05)",
+      "measured": "struct=1.80mm, radome=1.300mm, deboss_rem=1.400mm",
+      "detail": "front_bezel=1.800; gnss_radome=1.300; gegaz_rem=1.400; wing_wall_pX=1.800; brow_wall_pY=1.800; rear_wing_flr=1.800; rear_pod_flr=1.800; battery_door=1.800; br1220_door=1.800"
+    },
+    {
+      "check": "param:front_shell:J6_HEIGHT=5.5",
+      "pass": true,
+      "expected": "delta=-3.00 \u00b10.05",
+      "measured": "delta=-3.0000 (18.84 -> 15.84)"
+    },
+    {
+      "check": "param:led_diffuser:J6_HEIGHT=5.5",
+      "pass": true,
+      "expected": "delta=-3.00 \u00b10.05",
+      "measured": "delta=-3.0000 (20.44 -> 17.44)"
+    },
+    {
+      "check": "param:button_caps:J6_HEIGHT=5.5",
+      "pass": true,
+      "expected": "delta=-3.00 \u00b10.05",
+      "measured": "delta=-3.0000 (18.29 -> 15.29)"
+    },
+    {
+      "check": "param:pcb_3d:J6_HEIGHT=5.5",
+      "pass": true,
+      "expected": "delta=-3.00 \u00b10.05",
+      "measured": "delta=-3.0000 (40.54 -> 37.54)"
+    },
+    {
+      "check": "param:gnss_antenna:J6_HEIGHT=5.5",
+      "pass": true,
+      "expected": "delta=-3.00 \u00b10.05",
+      "measured": "delta=-3.0000 (19.09 -> 16.09)"
+    },
+    {
+      "check": "param:rear_shell:CELL_BAY_DEPTH=25.0",
+      "pass": true,
+      "expected": "delta=+2.60 \u00b10.05",
+      "measured": "delta=+2.6000 (34.24 -> 36.84)"
+    },
+    {
+      "check": "param:m8_saddle:CELL_BAY_DEPTH=25.0",
+      "pass": true,
+      "expected": "delta=-2.60 \u00b10.05",
+      "measured": "delta=-2.6000 (-30.20 -> -32.80)"
+    },
+    {
+      "check": "param:battery_door:CELL_BAY_DEPTH=25.0",
+      "pass": true,
+      "expected": "delta=-2.60 \u00b10.05",
+      "measured": "delta=-2.6000 (-24.20 -> -26.80)"
+    },
+    {
+      "check": "param:front_shell:WALL_T=2.2",
+      "pass": true,
+      "expected": "delta=+0.80 \u00b10.05",
+      "measured": "delta=+0.8000 (142.00 -> 142.80)"
+    },
+    {
+      "check": "param:rear_shell:WALL_T=2.2",
+      "pass": true,
+      "expected": "delta=+0.80 \u00b10.05",
+      "measured": "delta=+0.8000 (142.00 -> 142.80)"
+    },
+    {
+      "check": "param:THERMAL_PAD_T=2.0",
+      "pass": true,
+      "expected": "ped=-2.00, arms=(4.35,4.50)",
+      "measured": "ped=(-1.9999999999999998,-1.9999999999999998), arms=(4.3500000000000005,4.5)"
+    },
+    {
+      "check": "param:front_shell:PATCH_WALL=1.4",
+      "pass": true,
+      "expected": "radome ceil Z=19.04 \u00b10.02",
+      "measured": "radome_ceil_Z=19.040000000000003"
+    },
+    {
+      "check": "artifacts_complete",
+      "pass": true,
+      "expected": "all .sc/.step/.stl/.png & J6=5.5 exports present",
+      "measured": "missing=0"
+    }
+  ],
+  "failures": [],
+  "gnss_separation_and_coax": {
+    "patch_base_to_U1_keepout": 10.5,
+    "patch_base_to_U1_element": 25.5,
+    "patch_ceramic_to_U1_keepout": 12.0,
+    "patch_ceramic_to_U1_element": 27.01,
+    "patch_ceramic_to_MSP3520_Y": 10.96,
+    "patch_ceramic_to_21700_Y": 32.53,
+    "coax_outer_to_U1_keepout": 8.6,
+    "sma_plug_to_U1_keepout": 45.75,
+    "sma_90deg_ext_past_Y68_mm": 16.0,
+    "coax_min_bend_R_mm": 10.5,
+    "coax_total_length_mm": 79.48
+  },
+  "z_stack_comparison": {
+    "v1_shell_mm": 54.54,
+    "v1_cog_bridge_mm": 59.54,
+    "v2_shell_mm": 45.69,
+    "v2_with_btns_mm": 47.09,
+    "v2_cog_bridge_mm": 54.69,
+    "v2_wings_mm": 29.69,
+    "v2_y_span_mm": 74.2,
+    "v22_shell_mm": 45.69,
+    "v22_with_btns_mm": 47.09,
+    "v22_cog_bridge_mm": 54.69,
+    "v22_wings_mm": 29.69,
+    "v22_brow_nose_mm": 29.69,
+    "v22_y_span_mm": 112.6,
+    "v23_shell_j6_8p5_mm": 44.64,
+    "v23_shell_j6_5p5_mm": 41.64,
+    "v23_btns_j6_8p5_mm": 45.84,
+    "v23_btns_j6_5p5_mm": 42.84,
+    "v23_saddle_j6_8p5_mm": 50.64,
+    "v23_saddle_j6_5p5_mm": 47.64,
+    "v23_wings_j6_8p5_mm": 27.24,
+    "v23_wings_j6_5p5_mm": 24.24,
+    "v23_brow_nose_j6_8p5_mm": 23.54,
+    "v23_brow_nose_j6_5p5_mm": 20.54,
+    "v23_y_span_mm": 103.0,
+    "v23_x_span_mm": 142.0
+  },
+  "summary": {
+    "total": 78,
+    "passed": 78,
+    "failed": 0
+  }
+}
