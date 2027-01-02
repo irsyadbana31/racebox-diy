@@ -1,0 +1,5531 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PCB_W",
+        "expression": "132.0 mm",
+        "comment": "Phase 5.6 PCB width (GKO verified)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PCB_H",
+        "expression": "68.0 mm",
+        "comment": "Phase 5.6 PCB height (GKO verified)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PCB_T",
+        "expression": "1.6 mm",
+        "comment": "4-layer PCB thickness (JLC04161H-3313)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PCB_R",
+        "expression": "8.0 mm",
+        "comment": "PCB corner radius"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "OUTER_X0",
+        "expression": "-5.0 mm",
+        "comment": "Enclosure outer min X (142.0 mm width)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "OUTER_X1",
+        "expression": "137.0 mm",
+        "comment": "Enclosure outer max X (142.0 mm width)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "OUTER_Y0",
+        "expression": "-3.4 mm",
+        "comment": "Enclosure outer min Y (91.0 mm height)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "OUTER_Y1",
+        "expression": "87.6 mm",
+        "comment": "Enclosure outer max Y (full-width clean bezel, no brow bulge)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "R_CORNER",
+        "expression": "11.0 mm",
+        "comment": "Enclosure outer plan corner radius"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "Z_SPLIT",
+        "expression": "-1.8 mm",
+        "comment": "IP54+ O-ring parting plane below PCB bottom (all I/O in FrontShell)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "WALL_INSET",
+        "expression": "2.6 mm",
+        "comment": "FrontShell inner wall inset from outer perimeter (clears PCB & tongue)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SHADOW_D",
+        "expression": "0.4 mm",
+        "comment": "External shadow groove depth along parting line"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PATCH_W",
+        "expression": "25.0 mm",
+        "comment": "QUESCAN QU1712B active GNSS patch width/length"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PATCH_H",
+        "expression": "6.3 mm",
+        "comment": "QUESCAN QU1712B total height (4.0mm ceramic + 2.3mm LNA base)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PATCH_WALL",
+        "expression": "1.3 mm",
+        "comment": "Plain non-CF GNSS radome thickness (zero ribs)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PATCH_FOAM_T",
+        "expression": "1.5 mm",
+        "comment": "Compressed EPDM foam cushion thickness on RearShell retention posts"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "FRONT_WALL",
+        "expression": "2.0 mm",
+        "comment": "Front bezel thickness (supports 0.60mm logo pocket & R3.0 fillet)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "REAR_WALL",
+        "expression": "2.0 mm",
+        "comment": "Rear wing outer floor thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "REAR_POD_WALL",
+        "expression": "3.0 mm",
+        "comment": "Rear 21700 pod floor & BatteryDoor total thickness (2.2mm flange + 1.0mm Poron)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "CELL_BAY_DEPTH",
+        "expression": "22.3 mm",
+        "comment": "Central 21700 pod inner depth below PCB bottom"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "REAR_WING_DEPTH",
+        "expression": "5.0 mm",
+        "comment": "Rear wing inner depth below PCB bottom"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "J6_HEIGHT",
+        "expression": "5.5 mm",
+        "comment": "J6 header height: 5.5 mm PRIMARY low-profile / 8.5 mm variant"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "MSP_HDR_PLASTIC",
+        "expression": "2.54 mm",
+        "comment": "MSP3520 male header plastic height"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "MSP_PCB_T",
+        "expression": "1.6 mm",
+        "comment": "MSP3520 PCB thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "MSP_TOP_T",
+        "expression": "5.8 mm",
+        "comment": "MSP3520 stack height above its PCB bottom (incl. RTP glass)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "DISPLAY_GAP",
+        "expression": "0.20 mm",
+        "comment": "Air gap above MSP3520 RTP glass"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "THERMAL_PAD_T",
+        "expression": "1.8 mm",
+        "comment": "Compliant silicone gap-pad thickness U2/U6 (1.5-2.0 mm)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SW_HEIGHT",
+        "expression": "1.5 mm",
+        "comment": "TS-1187A-S16 actuator height above PCB top"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BTN_PRETRAVEL",
+        "expression": "0.35 mm",
+        "comment": "Axial pre-travel gap between plunger tip and SW1-SW4"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BTN_CAP_DIA",
+        "expression": "9.2 mm",
+        "comment": "Glove-friendly button cap OD (9.0-9.5 mm)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BTN_HOLE_DIA",
+        "expression": "9.75 mm",
+        "comment": "FrontShell button cap bore (0.275mm radial clearance)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BTN_SHAFT_DIA",
+        "expression": "3.8 mm",
+        "comment": "Button plunger guided shaft OD"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BTN_GUIDE_CLEAR",
+        "expression": "0.275 mm",
+        "comment": "Button guide sleeve radial clearance"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BTN_GUIDE_DEPTH",
+        "expression": "6.8 mm",
+        "comment": "Button guide sleeve depth inside FrontShell (clears J1/J3 bulkhead ceiling)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BTN_GUIDE_OD",
+        "expression": "11.2 mm",
+        "comment": "Button guide sleeve OD (0.725mm solid flange past \u00d89.75 bore, 2.90mm clear of MSP3520)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BTN_PROTRUDE",
+        "expression": "1.6 mm",
+        "comment": "Proud button rim protrusion above front bezel for thick karting gloves"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "LOGO_DEPTH",
+        "expression": "0.60 mm",
+        "comment": "GEGAZ 2-color flush insert pocket depth (1.40mm solid wall remaining)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "LED_SLOT_W",
+        "expression": "34.0 mm",
+        "comment": "LED diffuser slot width over LED1-LED5"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "LED_SLOT_H",
+        "expression": "4.6 mm",
+        "comment": "LED diffuser slot height"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "LED_ROW_X",
+        "expression": "76.0 mm",
+        "comment": "LED1-LED5 row center X"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "LED_ROW_Y",
+        "expression": "63.27 mm",
+        "comment": "LED1-LED5 row center Y"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "LED_PITCH",
+        "expression": "7.0 mm",
+        "comment": "LED1-LED5 pitch"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "DIFF_CLEAR",
+        "expression": "0.2 mm",
+        "comment": "Per-side fit clearance for flat LED diffuser plate"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "DIFF_PLATE_T",
+        "expression": "0.80 mm",
+        "comment": "Flat clear diffuser plate thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "RT1_CH_W",
+        "expression": "3.0 mm",
+        "comment": "RT1 103AT-2 wire channel width"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_CLEAR_DIA",
+        "expression": "3.4 mm",
+        "comment": "M3 clearance hole diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_CB_DIA",
+        "expression": "6.2 mm",
+        "comment": "M3 socket-head counterbore diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_INSERT_DIA",
+        "expression": "4.2 mm",
+        "comment": "M3 heat-set brass insert bore diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_BOSS_OD",
+        "expression": "6.5 mm",
+        "comment": "M3 standoff/boss outer diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M3_FOOT_OD",
+        "expression": "8.4 mm",
+        "comment": "Reinforced M3 standoff foot OD on rear deck"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M8_SADDLE_X",
+        "expression": "66.0 mm",
+        "comment": "Primary bolt-on M8Saddle CoG X center"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M8_SADDLE_Y",
+        "expression": "27.5 mm",
+        "comment": "Primary bolt-on M8Saddle CoG Y center"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M8_BOSS_OD",
+        "expression": "24.0 mm",
+        "comment": "M8 hub OD (4.38mm radial wall past DIN 934 hex nut corners)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "M8_HOLE_DIA",
+        "expression": "8.4 mm",
+        "comment": "M8 clearance bore diameter"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SADDLE_GAP",
+        "expression": "1.6 mm",
+        "comment": "Air gap behind flush BatteryDoor under bolt-on M8Saddle"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "SADDLE_ARCH_T",
+        "expression": "5.0 mm",
+        "comment": "Flat-printable M8Saddle arch thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "DOOR_CLEAR",
+        "expression": "0.25 mm",
+        "comment": "Per-side fit clearance for BatteryDoor & Br1220Door"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "DOOR_RABBET_D",
+        "expression": "2.8 mm",
+        "comment": "BatteryDoor flange rabbet depth (2.20mm solid under 0.60mm M3 recess)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BR_RABBET_D",
+        "expression": "1.0 mm",
+        "comment": "Br1220Door flush rabbet depth"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "PORON_RECESS_D",
+        "expression": "1.0 mm",
+        "comment": "21700 Poron/silicone vibration-pad recess depth inside BatteryDoor"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "JIG_T",
+        "expression": "2.0 mm",
+        "comment": "Test-fit jig plate thickness"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "Z_MSP_BOT",
+        "expression": "PCB_T + J6_HEIGHT + MSP_HDR_PLASTIC",
+        "comment": "MSP3520 PCB bottom face Z"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "Z_MSP_PCB_TOP",
+        "expression": "Z_MSP_BOT + MSP_PCB_T",
+        "comment": "MSP3520 PCB top face Z"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "Z_FRONT_INNER",
+        "expression": "Z_MSP_BOT + MSP_TOP_T + DISPLAY_GAP",
+        "comment": "Front shell inner ceiling Z"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "Z_FRONT_OUTER",
+        "expression": "Z_FRONT_INNER + FRONT_WALL",
+        "comment": "Front shell outer face Z"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "Z_WING_INNER",
+        "expression": "-REAR_WING_DEPTH",
+        "comment": "Rear wing inner floor Z"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "Z_WING_OUTER",
+        "expression": "-(REAR_WING_DEPTH + REAR_WALL)",
+        "comment": "Rear wing outer face Z"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "Z_REAR_INNER",
+        "expression": "-CELL_BAY_DEPTH",
+        "comment": "Central 21700 pod inner floor Z"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "Z_REAR_OUTER",
+        "expression": "-(CELL_BAY_DEPTH + REAR_POD_WALL)",
+        "comment": "Central 21700 pod outer face Z"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "Z_PATCH_CEIL",
+        "expression": "Z_FRONT_OUTER - PATCH_WALL",
+        "comment": "QU1712B radome ceiling Z (1.30mm plain plastic)"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "Z_PATCH_BOT",
+        "expression": "Z_PATCH_CEIL - PATCH_H - 0.05 mm",
+        "comment": "QU1712B bottom seat Z"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "BTN_GUIDE_BORE_DIA",
+        "expression": "BTN_SHAFT_DIA + 2 * BTN_GUIDE_CLEAR",
+        "comment": "Button guide sleeve bore ID"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_SPLIT",
+        "name": "FS_Outer_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -5.0,
+          -3.4
+        ],
+        "p1": [
+          137.0,
+          87.6
+        ],
+        "radius": "R_CORNER",
+        "sketch": "FS_Outer_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "FS_Outer_Sk",
+        "distance": "Z_FRONT_OUTER - Z_SPLIT",
+        "operation": "new",
+        "name": "FS_Outer_Ex",
+        "body_name": "FrontShell"
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "faces": [
+          [
+            66.0,
+            42.0,
+            17.64
+          ]
+        ],
+        "radius": 3.0,
+        "name": "FS_TopFillet"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_SPLIT - 0.1 mm",
+        "name": "FS_Shadow_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -5.1,
+          -3.5
+        ],
+        "p1": [
+          137.1,
+          87.69999999999999
+        ],
+        "radius": 11.1,
+        "sketch": "FS_Shadow_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -4.6,
+          -3.0
+        ],
+        "p1": [
+          136.6,
+          87.19999999999999
+        ],
+        "radius": 10.6,
+        "sketch": "FS_Shadow_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "FS_Shadow_Sk",
+        "profiles": [
+          {
+            "point": [
+              66.0,
+              -3.25
+            ]
+          }
+        ],
+        "distance": 0.4,
+        "operation": "cut",
+        "name": "FS_Shadow_Ex",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_SPLIT - 0.6 mm",
+        "name": "FS_Tongue_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -3.7,
+          -2.0999999999999996
+        ],
+        "p1": [
+          135.7,
+          86.3
+        ],
+        "radius": 9.7,
+        "sketch": "FS_Tongue_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -2.45,
+          -0.8500000000000001
+        ],
+        "p1": [
+          134.45,
+          85.05
+        ],
+        "radius": 8.45,
+        "sketch": "FS_Tongue_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "FS_Tongue_Sk",
+        "profiles": [
+          {
+            "point": [
+              66.0,
+              -1.475
+            ]
+          }
+        ],
+        "distance": 0.65,
+        "operation": "join",
+        "name": "FS_Tongue_Ex",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_SPLIT - 0.02 mm",
+        "name": "FS_Cav_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          "OUTER_X0 + WALL_INSET",
+          "OUTER_Y0 + WALL_INSET"
+        ],
+        "p1": [
+          "OUTER_X1 - WALL_INSET",
+          "OUTER_Y1 - WALL_INSET"
+        ],
+        "radius": "R_CORNER - WALL_INSET",
+        "sketch": "FS_Cav_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "FS_Cav_Sk",
+        "distance": "Z_FRONT_INNER - (Z_SPLIT - 0.02 mm)",
+        "operation": "cut",
+        "name": "FS_Cav_Ex",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          20.0,
+          5.62,
+          "Z_MSP_PCB_TOP"
+        ],
+        "diameter": "M3_BOSS_OD",
+        "height": "Z_FRONT_INNER - Z_MSP_PCB_TOP + 0.15 mm",
+        "operation": "join",
+        "name": "FS_Boss_M3_1_BL",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          20.0,
+          5.62,
+          "Z_MSP_PCB_TOP - 0.1 mm"
+        ],
+        "diameter": "M3_INSERT_DIA",
+        "height": "Z_FRONT_OUTER - 1.4 mm - Z_MSP_PCB_TOP + 0.1 mm",
+        "operation": "cut",
+        "name": "FS_Ins_M3_1_BL",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          112.0,
+          5.62,
+          "Z_MSP_PCB_TOP"
+        ],
+        "diameter": "M3_BOSS_OD",
+        "height": "Z_FRONT_INNER - Z_MSP_PCB_TOP + 0.15 mm",
+        "operation": "join",
+        "name": "FS_Boss_M3_2_BR",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          112.0,
+          5.62,
+          "Z_MSP_PCB_TOP - 0.1 mm"
+        ],
+        "diameter": "M3_INSERT_DIA",
+        "height": "Z_FRONT_OUTER - 1.4 mm - Z_MSP_PCB_TOP + 0.1 mm",
+        "operation": "cut",
+        "name": "FS_Ins_M3_2_BR",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          20.0,
+          55.12,
+          "Z_MSP_PCB_TOP"
+        ],
+        "diameter": "M3_BOSS_OD",
+        "height": "Z_FRONT_INNER - Z_MSP_PCB_TOP + 0.15 mm",
+        "operation": "join",
+        "name": "FS_Boss_M3_3_TL",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          20.0,
+          55.12,
+          "Z_MSP_PCB_TOP - 0.1 mm"
+        ],
+        "diameter": "M3_INSERT_DIA",
+        "height": "Z_FRONT_OUTER - 1.4 mm - Z_MSP_PCB_TOP + 0.1 mm",
+        "operation": "cut",
+        "name": "FS_Ins_M3_3_TL",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          112.0,
+          55.12,
+          "Z_MSP_PCB_TOP"
+        ],
+        "diameter": "M3_BOSS_OD",
+        "height": "Z_FRONT_INNER - Z_MSP_PCB_TOP + 0.15 mm",
+        "operation": "join",
+        "name": "FS_Boss_M3_4_TR",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          112.0,
+          55.12,
+          "Z_MSP_PCB_TOP - 0.1 mm"
+        ],
+        "diameter": "M3_INSERT_DIA",
+        "height": "Z_FRONT_OUTER - 1.4 mm - Z_MSP_PCB_TOP + 0.1 mm",
+        "operation": "cut",
+        "name": "FS_Ins_M3_4_TR",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_INNER - 0.6 mm",
+        "name": "FS_LCD_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          30.11,
+          4.39
+        ],
+        "p1": [
+          106.55,
+          56.35
+        ],
+        "radius": 2.5,
+        "sketch": "FS_LCD_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "FS_LCD_Sk",
+        "distance": "FRONT_WALL + 1.2 mm",
+        "operation": "cut",
+        "name": "FS_LCD_Ex",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER - 0.9 mm",
+        "name": "FS_LCD_Bevel_Sk0"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          30.11,
+          4.39
+        ],
+        "p1": [
+          106.55,
+          56.35
+        ],
+        "radius": 2.5,
+        "sketch": "FS_LCD_Bevel_Sk0"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER + 0.25 mm",
+        "name": "FS_LCD_Bevel_Sk1"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          28.71,
+          2.99
+        ],
+        "p1": [
+          107.95,
+          57.75
+        ],
+        "radius": 3.2,
+        "sketch": "FS_LCD_Bevel_Sk1"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.loft",
+      "params": {
+        "sections": [
+          {
+            "sketch": "FS_LCD_Bevel_Sk0"
+          },
+          {
+            "sketch": "FS_LCD_Bevel_Sk1"
+          }
+        ],
+        "operation": "cut",
+        "name": "FS_LCD_Bevel_Loft",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          58.3,
+          60.45,
+          "PCB_T + 0.25 mm"
+        ],
+        "length": 35.4,
+        "width": 6.07,
+        "height": "Z_FRONT_INNER - (PCB_T + 0.25 mm) + 0.2 mm",
+        "operation": "join",
+        "name": "FS_LED_ShroudLo",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          58.3,
+          60.0,
+          2.5
+        ],
+        "length": 35.4,
+        "width": 0.55,
+        "height": "Z_FRONT_INNER - 2.50 mm + 0.2 mm",
+        "operation": "join",
+        "name": "FS_LED_ShroudHi",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          59.7,
+          "LED_ROW_Y - 2.05 mm",
+          "PCB_T + 0.10 mm"
+        ],
+        "length": 4.6,
+        "width": 4.1,
+        "height": "Z_FRONT_OUTER - DIFF_PLATE_T - (PCB_T + 0.10 mm)",
+        "operation": "cut",
+        "name": "FS_LED_Ch_1",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          66.7,
+          "LED_ROW_Y - 2.05 mm",
+          "PCB_T + 0.10 mm"
+        ],
+        "length": 4.6,
+        "width": 4.1,
+        "height": "Z_FRONT_OUTER - DIFF_PLATE_T - (PCB_T + 0.10 mm)",
+        "operation": "cut",
+        "name": "FS_LED_Ch_2",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          73.7,
+          "LED_ROW_Y - 2.05 mm",
+          "PCB_T + 0.10 mm"
+        ],
+        "length": 4.6,
+        "width": 4.1,
+        "height": "Z_FRONT_OUTER - DIFF_PLATE_T - (PCB_T + 0.10 mm)",
+        "operation": "cut",
+        "name": "FS_LED_Ch_3",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          80.7,
+          "LED_ROW_Y - 2.05 mm",
+          "PCB_T + 0.10 mm"
+        ],
+        "length": 4.6,
+        "width": 4.1,
+        "height": "Z_FRONT_OUTER - DIFF_PLATE_T - (PCB_T + 0.10 mm)",
+        "operation": "cut",
+        "name": "FS_LED_Ch_4",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          87.7,
+          "LED_ROW_Y - 2.05 mm",
+          "PCB_T + 0.10 mm"
+        ],
+        "length": 4.6,
+        "width": 4.1,
+        "height": "Z_FRONT_OUTER - DIFF_PLATE_T - (PCB_T + 0.10 mm)",
+        "operation": "cut",
+        "name": "FS_LED_Ch_5",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER - DIFF_PLATE_T - 0.05 mm",
+        "name": "FS_LED_Pocket_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "LED_ROW_X - LED_SLOT_W / 2",
+          "LED_ROW_Y - LED_SLOT_H / 2"
+        ],
+        "p1": [
+          "LED_ROW_X + LED_SLOT_W / 2",
+          "LED_ROW_Y + LED_SLOT_H / 2"
+        ],
+        "sketch": "FS_LED_Pocket_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "FS_LED_Pocket_Sk",
+        "distance": 1.5,
+        "operation": "cut",
+        "name": "FS_LED_Pocket_Ex",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER - 0.45 mm",
+        "name": "FS_LED_Bevel_Sk0"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          59.0,
+          60.97
+        ],
+        "p1": [
+          93.0,
+          65.57
+        ],
+        "radius": 0.9,
+        "sketch": "FS_LED_Bevel_Sk0"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER + 0.25 mm",
+        "name": "FS_LED_Bevel_Sk1"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          58.4,
+          60.37
+        ],
+        "p1": [
+          93.6,
+          66.17
+        ],
+        "radius": 1.2,
+        "sketch": "FS_LED_Bevel_Sk1"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.loft",
+      "params": {
+        "sections": [
+          {
+            "sketch": "FS_LED_Bevel_Sk0"
+          },
+          {
+            "sketch": "FS_LED_Bevel_Sk1"
+          }
+        ],
+        "operation": "cut",
+        "name": "FS_LED_Bevel_Loft",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER - LOGO_DEPTH",
+        "name": "FS_Logo_Pocket_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          19.0,
+          60.27
+        ],
+        "p1": [
+          55.0,
+          66.27
+        ],
+        "radius": 1.6,
+        "sketch": "FS_Logo_Pocket_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "FS_Logo_Pocket_Sk",
+        "distance": "LOGO_DEPTH + 0.3 mm",
+        "operation": "cut",
+        "name": "FS_Logo_Pocket_Ex",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          94.0,
+          59.4,
+          "Z_PATCH_BOT - 0.2 mm"
+        ],
+        "length": 0.7,
+        "width": 25.0,
+        "height": "Z_PATCH_CEIL - (Z_PATCH_BOT - 0.2 mm) + 0.2 mm",
+        "operation": "join",
+        "name": "FS_QU_W",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          120.3,
+          59.4,
+          "Z_PATCH_BOT - 0.2 mm"
+        ],
+        "length": 1.5,
+        "width": 25.0,
+        "height": "Z_PATCH_CEIL - (Z_PATCH_BOT - 0.2 mm) + 0.2 mm",
+        "operation": "join",
+        "name": "FS_QU_E",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          94.0,
+          84.6,
+          "Z_PATCH_BOT - 0.2 mm"
+        ],
+        "length": 27.8,
+        "width": 0.8,
+        "height": "Z_PATCH_CEIL - (Z_PATCH_BOT - 0.2 mm) + 0.2 mm",
+        "operation": "join",
+        "name": "FS_QU_N",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          115.6,
+          58.6,
+          "Z_PATCH_BOT - 0.2 mm"
+        ],
+        "length": 6.2,
+        "width": 0.55,
+        "height": "Z_PATCH_CEIL - (Z_PATCH_BOT - 0.2 mm) + 0.2 mm",
+        "operation": "join",
+        "name": "FS_QU_SE",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          94.7,
+          59.1,
+          "Z_PATCH_BOT - 0.5 mm"
+        ],
+        "length": 25.6,
+        "width": 25.60000000000001,
+        "height": "Z_PATCH_CEIL - (Z_PATCH_BOT - 0.5 mm)",
+        "operation": "cut",
+        "name": "FS_QU_RadomePocket",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          8.5,
+          47.0,
+          "Z_FRONT_INNER - BTN_GUIDE_DEPTH"
+        ],
+        "diameter": "BTN_GUIDE_OD",
+        "height": "BTN_GUIDE_DEPTH + 0.2 mm",
+        "operation": "join",
+        "name": "FS_BtnGuide_SW1",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          8.5,
+          47.0,
+          "Z_FRONT_INNER - BTN_GUIDE_DEPTH - 0.5 mm"
+        ],
+        "diameter": "BTN_GUIDE_BORE_DIA",
+        "height": "BTN_GUIDE_DEPTH + FRONT_WALL + 1.0 mm",
+        "operation": "cut",
+        "name": "FS_BtnBore_SW1",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          8.5,
+          47.0,
+          "Z_FRONT_INNER"
+        ],
+        "diameter": "BTN_HOLE_DIA",
+        "height": "FRONT_WALL + 0.5 mm",
+        "operation": "cut",
+        "name": "FS_Btn_SW1",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER - 0.5 mm",
+        "name": "FS_BtnBv_SW1_SkA"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          8.5,
+          47.0
+        ],
+        "radius": "(BTN_HOLE_DIA) / 2",
+        "sketch": "FS_BtnBv_SW1_SkA"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER + 0.25 mm",
+        "name": "FS_BtnBv_SW1_SkB"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          8.5,
+          47.0
+        ],
+        "radius": "(BTN_HOLE_DIA + 1.2 mm) / 2",
+        "sketch": "FS_BtnBv_SW1_SkB"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.loft",
+      "params": {
+        "sections": [
+          {
+            "sketch": "FS_BtnBv_SW1_SkA"
+          },
+          {
+            "sketch": "FS_BtnBv_SW1_SkB"
+          }
+        ],
+        "operation": "cut",
+        "name": "FS_BtnBv_SW1_Loft",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          8.5,
+          21.0,
+          "Z_FRONT_INNER - BTN_GUIDE_DEPTH"
+        ],
+        "diameter": "BTN_GUIDE_OD",
+        "height": "BTN_GUIDE_DEPTH + 0.2 mm",
+        "operation": "join",
+        "name": "FS_BtnGuide_SW2",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          8.5,
+          21.0,
+          "Z_FRONT_INNER - BTN_GUIDE_DEPTH - 0.5 mm"
+        ],
+        "diameter": "BTN_GUIDE_BORE_DIA",
+        "height": "BTN_GUIDE_DEPTH + FRONT_WALL + 1.0 mm",
+        "operation": "cut",
+        "name": "FS_BtnBore_SW2",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          8.5,
+          21.0,
+          "Z_FRONT_INNER"
+        ],
+        "diameter": "BTN_HOLE_DIA",
+        "height": "FRONT_WALL + 0.5 mm",
+        "operation": "cut",
+        "name": "FS_Btn_SW2",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER - 0.5 mm",
+        "name": "FS_BtnBv_SW2_SkA"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          8.5,
+          21.0
+        ],
+        "radius": "(BTN_HOLE_DIA) / 2",
+        "sketch": "FS_BtnBv_SW2_SkA"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER + 0.25 mm",
+        "name": "FS_BtnBv_SW2_SkB"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          8.5,
+          21.0
+        ],
+        "radius": "(BTN_HOLE_DIA + 1.2 mm) / 2",
+        "sketch": "FS_BtnBv_SW2_SkB"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.loft",
+      "params": {
+        "sections": [
+          {
+            "sketch": "FS_BtnBv_SW2_SkA"
+          },
+          {
+            "sketch": "FS_BtnBv_SW2_SkB"
+          }
+        ],
+        "operation": "cut",
+        "name": "FS_BtnBv_SW2_Loft",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          123.5,
+          47.0,
+          "Z_FRONT_INNER - BTN_GUIDE_DEPTH"
+        ],
+        "diameter": "BTN_GUIDE_OD",
+        "height": "BTN_GUIDE_DEPTH + 0.2 mm",
+        "operation": "join",
+        "name": "FS_BtnGuide_SW3",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          123.5,
+          47.0,
+          "Z_FRONT_INNER - BTN_GUIDE_DEPTH - 0.5 mm"
+        ],
+        "diameter": "BTN_GUIDE_BORE_DIA",
+        "height": "BTN_GUIDE_DEPTH + FRONT_WALL + 1.0 mm",
+        "operation": "cut",
+        "name": "FS_BtnBore_SW3",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          123.5,
+          47.0,
+          "Z_FRONT_INNER"
+        ],
+        "diameter": "BTN_HOLE_DIA",
+        "height": "FRONT_WALL + 0.5 mm",
+        "operation": "cut",
+        "name": "FS_Btn_SW3",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER - 0.5 mm",
+        "name": "FS_BtnBv_SW3_SkA"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          123.5,
+          47.0
+        ],
+        "radius": "(BTN_HOLE_DIA) / 2",
+        "sketch": "FS_BtnBv_SW3_SkA"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER + 0.25 mm",
+        "name": "FS_BtnBv_SW3_SkB"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          123.5,
+          47.0
+        ],
+        "radius": "(BTN_HOLE_DIA + 1.2 mm) / 2",
+        "sketch": "FS_BtnBv_SW3_SkB"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.loft",
+      "params": {
+        "sections": [
+          {
+            "sketch": "FS_BtnBv_SW3_SkA"
+          },
+          {
+            "sketch": "FS_BtnBv_SW3_SkB"
+          }
+        ],
+        "operation": "cut",
+        "name": "FS_BtnBv_SW3_Loft",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          123.5,
+          21.0,
+          "Z_FRONT_INNER - BTN_GUIDE_DEPTH"
+        ],
+        "diameter": "BTN_GUIDE_OD",
+        "height": "BTN_GUIDE_DEPTH + 0.2 mm",
+        "operation": "join",
+        "name": "FS_BtnGuide_SW4",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          123.5,
+          21.0,
+          "Z_FRONT_INNER - BTN_GUIDE_DEPTH - 0.5 mm"
+        ],
+        "diameter": "BTN_GUIDE_BORE_DIA",
+        "height": "BTN_GUIDE_DEPTH + FRONT_WALL + 1.0 mm",
+        "operation": "cut",
+        "name": "FS_BtnBore_SW4",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          123.5,
+          21.0,
+          "Z_FRONT_INNER"
+        ],
+        "diameter": "BTN_HOLE_DIA",
+        "height": "FRONT_WALL + 0.5 mm",
+        "operation": "cut",
+        "name": "FS_Btn_SW4",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER - 0.5 mm",
+        "name": "FS_BtnBv_SW4_SkA"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          123.5,
+          21.0
+        ],
+        "radius": "(BTN_HOLE_DIA) / 2",
+        "sketch": "FS_BtnBv_SW4_SkA"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER + 0.25 mm",
+        "name": "FS_BtnBv_SW4_SkB"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          123.5,
+          21.0
+        ],
+        "radius": "(BTN_HOLE_DIA + 1.2 mm) / 2",
+        "sketch": "FS_BtnBv_SW4_SkB"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.loft",
+      "params": {
+        "sections": [
+          {
+            "sketch": "FS_BtnBv_SW4_SkA"
+          },
+          {
+            "sketch": "FS_BtnBv_SW4_SkB"
+          }
+        ],
+        "operation": "cut",
+        "name": "FS_BtnBv_SW4_Loft",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          -3.0,
+          25.6,
+          1.9
+        ],
+        "length": 12.4,
+        "width": 1.3,
+        "height": 6.7,
+        "operation": "join",
+        "name": "FS_J1_WallS",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          -3.0,
+          41.1,
+          1.9
+        ],
+        "length": 12.4,
+        "width": 1.3,
+        "height": 6.7,
+        "operation": "join",
+        "name": "FS_J1_WallN",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          8.4,
+          25.6,
+          1.9
+        ],
+        "length": 1.0,
+        "width": 16.8,
+        "height": 6.7,
+        "operation": "join",
+        "name": "FS_J1_WallBack",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          -3.0,
+          25.6,
+          7.3
+        ],
+        "length": 12.4,
+        "width": 16.8,
+        "height": 1.3,
+        "operation": "join",
+        "name": "FS_J1_Roof",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          -6.5,
+          26.9,
+          -0.9
+        ],
+        "length": 4.8,
+        "width": 14.2,
+        "height": 8.2,
+        "operation": "cut",
+        "name": "FS_Cut_J1_Relief",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          -2.2,
+          29.0,
+          1.2
+        ],
+        "length": 3.0,
+        "width": 10.0,
+        "height": 4.0,
+        "operation": "cut",
+        "name": "FS_Cut_J1_Pass",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          -5.4,
+          25.7,
+          -1.1
+        ],
+        "length": 1.6,
+        "width": 16.6,
+        "height": 9.6,
+        "operation": "cut",
+        "name": "FS_Seat_J1_Flap",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          -4.0,
+          24.4,
+          3.4
+        ],
+        "diameter": 2.2,
+        "height": 2.2,
+        "operation": "cut",
+        "name": "FS_Tether_J1",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          118.4,
+          25.5,
+          1.9
+        ],
+        "length": 16.4,
+        "width": 1.3,
+        "height": 5.9,
+        "operation": "join",
+        "name": "FS_J3_WallS",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          118.4,
+          41.2,
+          1.9
+        ],
+        "length": 16.4,
+        "width": 1.3,
+        "height": 5.9,
+        "operation": "join",
+        "name": "FS_J3_WallN",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          118.4,
+          25.5,
+          6.6
+        ],
+        "length": 16.4,
+        "width": 17.0,
+        "height": 1.2,
+        "operation": "join",
+        "name": "FS_J3_Roof",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          118.4,
+          25.5,
+          3.7
+        ],
+        "length": 1.0,
+        "width": 17.0,
+        "height": 4.1,
+        "operation": "join",
+        "name": "FS_J3_WallBack",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          131.5,
+          26.8,
+          1.1
+        ],
+        "length": 7.0,
+        "width": 14.4,
+        "height": 3.2,
+        "operation": "cut",
+        "name": "FS_Cut_J3_Slot",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          140.5,
+          34.0,
+          -0.7
+        ],
+        "diameter": 15.0,
+        "height": 7.3,
+        "operation": "cut",
+        "name": "FS_Cut_J3_Scoop",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          135.8,
+          25.6,
+          -1.0
+        ],
+        "length": 1.8,
+        "width": 16.8,
+        "height": 8.6,
+        "operation": "cut",
+        "name": "FS_Seat_J3_Flap",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          135.2,
+          24.3,
+          3.2
+        ],
+        "diameter": 2.2,
+        "height": 2.2,
+        "operation": "cut",
+        "name": "FS_Tether_J3",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          95.8,
+          63.5,
+          1.9
+        ],
+        "length": 1.2,
+        "width": 22.0,
+        "height": 7.6,
+        "operation": "join",
+        "name": "FS_J4_WallW",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          106.0,
+          63.5,
+          1.9
+        ],
+        "length": 1.2,
+        "width": 22.0,
+        "height": 7.6,
+        "operation": "join",
+        "name": "FS_J4_WallE",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          95.8,
+          63.5,
+          8.5
+        ],
+        "length": 11.4,
+        "width": 22.0,
+        "height": 1.0,
+        "operation": "join",
+        "name": "FS_J4_Roof",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          97.5,
+          83.5,
+          1.4
+        ],
+        "length": 8.0,
+        "width": 5.5,
+        "height": 4.8,
+        "operation": "cut",
+        "name": "FS_Cut_J4_Open",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          96.3,
+          86.4,
+          0.5
+        ],
+        "length": 10.4,
+        "width": 1.8,
+        "height": 6.6,
+        "operation": "cut",
+        "name": "FS_Seat_J4_Plug",
+        "targets": [
+          "FrontShell"
+        ]
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "FrontShell"
+        ],
+        "color": "#20252c",
+        "opacity": 1.0
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "sketches",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "construction",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "origin",
+        "visible": false
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_WING_OUTER",
+        "name": "RS_Wing_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -5.0,
+          -3.4
+        ],
+        "p1": [
+          137.0,
+          87.6
+        ],
+        "radius": "R_CORNER",
+        "sketch": "RS_Wing_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "RS_Wing_Sk",
+        "distance": "Z_SPLIT - Z_WING_OUTER",
+        "operation": "new",
+        "name": "RS_Wing_Ex",
+        "body_name": "RearShell"
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "faces": [
+          [
+            66.0,
+            42.0,
+            -7.0
+          ]
+        ],
+        "radius": 3.5,
+        "name": "RS_WingFillet"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_WING_OUTER + 0.2 mm",
+        "name": "RS_PodOuter_Sk0"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          14.0,
+          9.4
+        ],
+        "p1": [
+          124.0,
+          42.8
+        ],
+        "radius": 7.5,
+        "sketch": "RS_PodOuter_Sk0"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": -12.0,
+        "name": "RS_PodOuter_Sk1"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          16.4,
+          9.9
+        ],
+        "p1": [
+          121.6,
+          42.4
+        ],
+        "radius": 6.5,
+        "sketch": "RS_PodOuter_Sk1"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_REAR_OUTER",
+        "name": "RS_PodOuter_Sk2"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          18.0,
+          10.4
+        ],
+        "p1": [
+          119.5,
+          42.0
+        ],
+        "radius": 5.5,
+        "sketch": "RS_PodOuter_Sk2"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.loft",
+      "params": {
+        "sections": [
+          {
+            "sketch": "RS_PodOuter_Sk0"
+          },
+          {
+            "sketch": "RS_PodOuter_Sk1"
+          },
+          {
+            "sketch": "RS_PodOuter_Sk2"
+          }
+        ],
+        "operation": "join",
+        "name": "RS_PodOuter_Loft",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "faces": [
+          [
+            68.0,
+            26.0,
+            -25.3
+          ]
+        ],
+        "radius": 2.2,
+        "name": "RS_PodEndFillet"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_SPLIT - 0.30 mm",
+        "name": "RS_Shadow_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -5.1,
+          -3.5
+        ],
+        "p1": [
+          137.1,
+          87.69999999999999
+        ],
+        "radius": 11.1,
+        "sketch": "RS_Shadow_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -4.6,
+          -3.0
+        ],
+        "p1": [
+          136.6,
+          87.19999999999999
+        ],
+        "radius": 10.6,
+        "sketch": "RS_Shadow_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "RS_Shadow_Sk",
+        "profiles": [
+          {
+            "point": [
+              66.0,
+              -3.25
+            ]
+          }
+        ],
+        "distance": 0.4,
+        "operation": "cut",
+        "name": "RS_Shadow_Ex",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_SPLIT - 1.80 mm",
+        "name": "RS_ORingGroove_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -3.85,
+          -2.25
+        ],
+        "p1": [
+          135.85,
+          86.44999999999999
+        ],
+        "radius": 9.85,
+        "sketch": "RS_ORingGroove_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -2.3,
+          -0.6999999999999997
+        ],
+        "p1": [
+          134.3,
+          84.89999999999999
+        ],
+        "radius": 8.3,
+        "sketch": "RS_ORingGroove_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "RS_ORingGroove_Sk",
+        "profiles": [
+          {
+            "point": [
+              66.0,
+              -1.4749999999999999
+            ]
+          }
+        ],
+        "distance": 1.9,
+        "operation": "cut",
+        "name": "RS_ORingGroove_Ex",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_WING_INNER",
+        "name": "RS_CavWingHi_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -1.4,
+          0.20000000000000018
+        ],
+        "p1": [
+          133.4,
+          84.0
+        ],
+        "radius": 7.4,
+        "sketch": "RS_CavWingHi_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "RS_CavWingHi_Sk",
+        "distance": "Z_SPLIT - Z_WING_INNER + 0.5 mm",
+        "operation": "cut",
+        "name": "RS_CavWingHi_Ex",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_WING_INNER + 1.0 mm",
+        "name": "RS_CavPod_Sk0"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          17.0,
+          11.6
+        ],
+        "p1": [
+          121.0,
+          40.6
+        ],
+        "radius": 5.5,
+        "sketch": "RS_CavPod_Sk0"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": -12.0,
+        "name": "RS_CavPod_Sk1"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          19.4,
+          11.8
+        ],
+        "p1": [
+          118.8,
+          40.2
+        ],
+        "radius": 5.0,
+        "sketch": "RS_CavPod_Sk1"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_REAR_INNER",
+        "name": "RS_CavPod_Sk2"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          21.4,
+          12.4
+        ],
+        "p1": [
+          117.0,
+          39.6
+        ],
+        "radius": 4.5,
+        "sketch": "RS_CavPod_Sk2"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.loft",
+      "params": {
+        "sections": [
+          {
+            "sketch": "RS_CavPod_Sk0"
+          },
+          {
+            "sketch": "RS_CavPod_Sk1"
+          },
+          {
+            "sketch": "RS_CavPod_Sk2"
+          }
+        ],
+        "operation": "cut",
+        "name": "RS_CavPod_Loft",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          20.0,
+          5.62,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "diameter": "M3_FOOT_OD",
+        "height": 2.2,
+        "operation": "join",
+        "name": "RS_Foot_M3_1_BL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          20.0,
+          5.62,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "diameter": "M3_BOSS_OD",
+        "height": "REAR_WING_DEPTH + 0.1 mm",
+        "operation": "join",
+        "name": "RS_Standoff_M3_1_BL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          112.0,
+          5.62,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "diameter": "M3_FOOT_OD",
+        "height": 2.2,
+        "operation": "join",
+        "name": "RS_Foot_M3_2_BR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          112.0,
+          5.62,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "diameter": "M3_BOSS_OD",
+        "height": "REAR_WING_DEPTH + 0.1 mm",
+        "operation": "join",
+        "name": "RS_Standoff_M3_2_BR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          20.0,
+          55.12,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "diameter": "M3_FOOT_OD",
+        "height": 2.2,
+        "operation": "join",
+        "name": "RS_Foot_M3_3_TL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          20.0,
+          55.12,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "diameter": "M3_BOSS_OD",
+        "height": "REAR_WING_DEPTH + 0.1 mm",
+        "operation": "join",
+        "name": "RS_Standoff_M3_3_TL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          112.0,
+          55.12,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "diameter": "M3_FOOT_OD",
+        "height": 2.2,
+        "operation": "join",
+        "name": "RS_Foot_M3_4_TR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          112.0,
+          55.12,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "diameter": "M3_BOSS_OD",
+        "height": "REAR_WING_DEPTH + 0.1 mm",
+        "operation": "join",
+        "name": "RS_Standoff_M3_4_TR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          2.5,
+          0.2,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "length": 7.0,
+        "width": 2.3,
+        "height": "REAR_WING_DEPTH + 0.1 mm",
+        "operation": "join",
+        "name": "RS_Ledge_BL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          122.5,
+          0.2,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "length": 7.0,
+        "width": 2.3,
+        "height": "REAR_WING_DEPTH + 0.1 mm",
+        "operation": "join",
+        "name": "RS_Ledge_BR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          2.5,
+          65.5,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "length": 6.5,
+        "width": 2.5,
+        "height": "REAR_WING_DEPTH + 0.1 mm",
+        "operation": "join",
+        "name": "RS_Ledge_TL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          126.2,
+          62.0,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "length": 5.3,
+        "width": 4.5,
+        "height": "REAR_WING_DEPTH + 0.1 mm",
+        "operation": "join",
+        "name": "RS_Ledge_TR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          42.1,
+          4.7,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "length": 8.8,
+        "width": 7.0,
+        "height": "REAR_WING_DEPTH - THERMAL_PAD_T + 0.1 mm",
+        "operation": "join",
+        "name": "RS_TpadPed_U2",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          42.1,
+          4.7,
+          "-THERMAL_PAD_T"
+        ],
+        "length": 8.8,
+        "width": 0.5,
+        "height": 0.5,
+        "operation": "join",
+        "name": "RS_TpadLipS_U2",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          42.1,
+          11.2,
+          "-THERMAL_PAD_T"
+        ],
+        "length": 8.8,
+        "width": 0.5,
+        "height": 0.5,
+        "operation": "join",
+        "name": "RS_TpadLipN_U2",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          42.1,
+          4.7,
+          "-THERMAL_PAD_T"
+        ],
+        "length": 0.6,
+        "width": 7.0,
+        "height": 0.5,
+        "operation": "join",
+        "name": "RS_TpadLipW_U2",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          50.3,
+          4.7,
+          "-THERMAL_PAD_T"
+        ],
+        "length": 0.6,
+        "width": 7.0,
+        "height": 0.5,
+        "operation": "join",
+        "name": "RS_TpadLipE_U2",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          62.1,
+          4.7,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "length": 8.8,
+        "width": 7.0,
+        "height": "REAR_WING_DEPTH - THERMAL_PAD_T + 0.1 mm",
+        "operation": "join",
+        "name": "RS_TpadPed_U6",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          62.1,
+          4.7,
+          "-THERMAL_PAD_T"
+        ],
+        "length": 8.8,
+        "width": 0.5,
+        "height": 0.5,
+        "operation": "join",
+        "name": "RS_TpadLipS_U6",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          62.1,
+          11.2,
+          "-THERMAL_PAD_T"
+        ],
+        "length": 8.8,
+        "width": 0.5,
+        "height": 0.5,
+        "operation": "join",
+        "name": "RS_TpadLipN_U6",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          62.1,
+          4.7,
+          "-THERMAL_PAD_T"
+        ],
+        "length": 0.6,
+        "width": 7.0,
+        "height": 0.5,
+        "operation": "join",
+        "name": "RS_TpadLipW_U6",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          70.3,
+          4.7,
+          "-THERMAL_PAD_T"
+        ],
+        "length": 0.6,
+        "width": 7.0,
+        "height": 0.5,
+        "operation": "join",
+        "name": "RS_TpadLipE_U6",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_WING_OUTER - 0.2 mm",
+        "name": "RS_HeatSlugPocket_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          41.5,
+          2.0
+        ],
+        "p1": [
+          71.5,
+          7.6
+        ],
+        "radius": 1.8,
+        "sketch": "RS_HeatSlugPocket_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "RS_HeatSlugPocket_Sk",
+        "distance": 1.4,
+        "operation": "cut",
+        "name": "RS_HeatSlugPocket_Ex",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          51.0,
+          9.0,
+          -9.0
+        ],
+        "length": 6.0,
+        "width": 3.0,
+        "height": "Z_WING_INNER + 0.5 mm - (-9.0 mm)",
+        "operation": "join",
+        "name": "RS_RT1_Boss",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "54.0 mm - RT1_CH_W / 2",
+          9.6,
+          -7.5
+        ],
+        "length": "RT1_CH_W",
+        "width": 4.5,
+        "height": 8.0,
+        "operation": "cut",
+        "name": "RS_RT1_Ch",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          107.8,
+          73.0,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "length": 2.2,
+        "width": 9.5,
+        "height": "Z_PATCH_BOT - PATCH_FOAM_T - (Z_WING_INNER - 0.1 mm)",
+        "operation": "join",
+        "name": "RS_QUPost_L",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          115.5,
+          70.5,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "length": 4.0,
+        "width": 12.0,
+        "height": "Z_PATCH_BOT - PATCH_FOAM_T - (Z_WING_INNER - 0.1 mm)",
+        "operation": "join",
+        "name": "RS_QUPost_R",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          110.0,
+          68.8,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "length": 5.0,
+        "width": 2.4,
+        "height": "4.2 mm - (Z_WING_INNER - 0.1 mm)",
+        "operation": "join",
+        "name": "RS_CoaxClip",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          111.1,
+          68.4,
+          1.65
+        ],
+        "length": 2.8,
+        "width": 3.2,
+        "height": 3.0,
+        "operation": "cut",
+        "name": "RS_CoaxSlot",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          26.5,
+          21.8,
+          "Z_REAR_INNER - 0.1 mm"
+        ],
+        "diameter": 6.4,
+        "height": 5.7,
+        "operation": "join",
+        "name": "RS_DoorBoss_BD_BL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          20.5,
+          19.2,
+          "Z_REAR_INNER - 0.1 mm"
+        ],
+        "length": 6.0,
+        "width": 5.2,
+        "height": 5.7,
+        "operation": "join",
+        "name": "RS_DoorWeb_BD_BL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          26.5,
+          35.8,
+          "Z_REAR_INNER - 0.1 mm"
+        ],
+        "diameter": 6.4,
+        "height": 5.7,
+        "operation": "join",
+        "name": "RS_DoorBoss_BD_TL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          20.5,
+          33.199999999999996,
+          "Z_REAR_INNER - 0.1 mm"
+        ],
+        "length": 6.0,
+        "width": 5.2,
+        "height": 5.7,
+        "operation": "join",
+        "name": "RS_DoorWeb_BD_TL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          109.5,
+          21.8,
+          "Z_REAR_INNER - 0.1 mm"
+        ],
+        "diameter": 6.4,
+        "height": 5.7,
+        "operation": "join",
+        "name": "RS_DoorBoss_BD_BR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          109.5,
+          19.2,
+          "Z_REAR_INNER - 0.1 mm"
+        ],
+        "length": 8.5,
+        "width": 5.2,
+        "height": 5.7,
+        "operation": "join",
+        "name": "RS_DoorWeb_BD_BR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          109.5,
+          35.8,
+          "Z_REAR_INNER - 0.1 mm"
+        ],
+        "diameter": 6.4,
+        "height": 5.7,
+        "operation": "join",
+        "name": "RS_DoorBoss_BD_TR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          109.5,
+          33.199999999999996,
+          "Z_REAR_INNER - 0.1 mm"
+        ],
+        "length": 8.5,
+        "width": 5.2,
+        "height": 5.7,
+        "operation": "join",
+        "name": "RS_DoorWeb_BD_TR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          58.2,
+          52.0,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "diameter": 6.2,
+        "height": 4.6,
+        "operation": "join",
+        "name": "RS_Br1220Boss",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          34.0,
+          4.5,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "diameter": 7.4,
+        "height": 4.7,
+        "operation": "join",
+        "name": "RS_SadBoss_SL_BL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          34.0,
+          4.5,
+          "Z_WING_OUTER - 0.1 mm"
+        ],
+        "diameter": "M3_INSERT_DIA",
+        "height": 4.5,
+        "operation": "cut",
+        "name": "RS_SadIns_SL_BL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          98.0,
+          4.5,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "diameter": 7.4,
+        "height": 4.7,
+        "operation": "join",
+        "name": "RS_SadBoss_SL_BR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          98.0,
+          4.5,
+          "Z_WING_OUTER - 0.1 mm"
+        ],
+        "diameter": "M3_INSERT_DIA",
+        "height": 4.5,
+        "operation": "cut",
+        "name": "RS_SadIns_SL_BR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          49.5,
+          52.0,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "diameter": 7.4,
+        "height": 4.7,
+        "operation": "join",
+        "name": "RS_SadBoss_SL_UL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          49.5,
+          52.0,
+          "Z_WING_OUTER - 0.1 mm"
+        ],
+        "diameter": "M3_INSERT_DIA",
+        "height": 4.5,
+        "operation": "cut",
+        "name": "RS_SadIns_SL_UL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          95.0,
+          52.0,
+          "Z_WING_INNER - 0.1 mm"
+        ],
+        "diameter": 7.4,
+        "height": 4.7,
+        "operation": "join",
+        "name": "RS_SadBoss_SL_UR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          95.0,
+          52.0,
+          "Z_WING_OUTER - 0.1 mm"
+        ],
+        "diameter": "M3_INSERT_DIA",
+        "height": 4.5,
+        "operation": "cut",
+        "name": "RS_SadIns_SL_UR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          20.0,
+          5.62,
+          "Z_WING_OUTER - 0.6 mm"
+        ],
+        "diameter": "M3_CLEAR_DIA",
+        "height": "REAR_WALL + REAR_WING_DEPTH + 1.2 mm",
+        "operation": "cut",
+        "name": "RS_M3Clr_M3_1_BL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          20.0,
+          5.62,
+          "Z_WING_OUTER - 0.4 mm"
+        ],
+        "diameter": "M3_CB_DIA",
+        "height": 3.2,
+        "operation": "cut",
+        "name": "RS_M3CB_M3_1_BL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          112.0,
+          5.62,
+          "Z_WING_OUTER - 0.6 mm"
+        ],
+        "diameter": "M3_CLEAR_DIA",
+        "height": "REAR_WALL + REAR_WING_DEPTH + 1.2 mm",
+        "operation": "cut",
+        "name": "RS_M3Clr_M3_2_BR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          112.0,
+          5.62,
+          "Z_WING_OUTER - 0.4 mm"
+        ],
+        "diameter": "M3_CB_DIA",
+        "height": 3.2,
+        "operation": "cut",
+        "name": "RS_M3CB_M3_2_BR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          20.0,
+          55.12,
+          "Z_WING_OUTER - 0.6 mm"
+        ],
+        "diameter": "M3_CLEAR_DIA",
+        "height": "REAR_WALL + REAR_WING_DEPTH + 1.2 mm",
+        "operation": "cut",
+        "name": "RS_M3Clr_M3_3_TL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          20.0,
+          55.12,
+          "Z_WING_OUTER - 0.4 mm"
+        ],
+        "diameter": "M3_CB_DIA",
+        "height": 3.2,
+        "operation": "cut",
+        "name": "RS_M3CB_M3_3_TL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          112.0,
+          55.12,
+          "Z_WING_OUTER - 0.6 mm"
+        ],
+        "diameter": "M3_CLEAR_DIA",
+        "height": "REAR_WALL + REAR_WING_DEPTH + 1.2 mm",
+        "operation": "cut",
+        "name": "RS_M3Clr_M3_4_TR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          112.0,
+          55.12,
+          "Z_WING_OUTER - 0.4 mm"
+        ],
+        "diameter": "M3_CB_DIA",
+        "height": 3.2,
+        "operation": "cut",
+        "name": "RS_M3CB_M3_4_TR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_REAR_OUTER - 0.6 mm",
+        "name": "RS_DoorOpen_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          31.5,
+          14.4
+        ],
+        "p1": [
+          105.6,
+          38.4
+        ],
+        "sketch": "RS_DoorOpen_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "RS_DoorOpen_Sk",
+        "distance": "REAR_POD_WALL + 1.2 mm",
+        "operation": "cut",
+        "name": "RS_DoorOpen_Ex",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_REAR_OUTER - 0.4 mm",
+        "name": "RS_DoorRabbet_Sk"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            22.8,
+            12.8
+          ],
+          [
+            107.2,
+            12.8
+          ],
+          [
+            107.2,
+            17.3
+          ],
+          [
+            113.2,
+            17.3
+          ],
+          [
+            113.2,
+            39.8
+          ],
+          [
+            22.8,
+            39.8
+          ]
+        ],
+        "closed": true,
+        "sketch": "RS_DoorRabbet_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "RS_DoorRabbet_Sk",
+        "distance": "DOOR_RABBET_D + 0.4 mm",
+        "operation": "cut",
+        "name": "RS_DoorRabbet_Ex",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          26.5,
+          21.8,
+          "Z_REAR_OUTER + DOOR_RABBET_D - 0.1 mm"
+        ],
+        "diameter": "M3_INSERT_DIA",
+        "height": 4.5,
+        "operation": "cut",
+        "name": "RS_DoorIns_BD_BL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          26.5,
+          35.8,
+          "Z_REAR_OUTER + DOOR_RABBET_D - 0.1 mm"
+        ],
+        "diameter": "M3_INSERT_DIA",
+        "height": 4.5,
+        "operation": "cut",
+        "name": "RS_DoorIns_BD_TL",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          109.5,
+          21.8,
+          "Z_REAR_OUTER + DOOR_RABBET_D - 0.1 mm"
+        ],
+        "diameter": "M3_INSERT_DIA",
+        "height": 4.5,
+        "operation": "cut",
+        "name": "RS_DoorIns_BD_BR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          109.5,
+          35.8,
+          "Z_REAR_OUTER + DOOR_RABBET_D - 0.1 mm"
+        ],
+        "diameter": "M3_INSERT_DIA",
+        "height": 4.5,
+        "operation": "cut",
+        "name": "RS_DoorIns_BD_TR",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_WING_OUTER - 0.6 mm",
+        "name": "RS_Br1220Open_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          61.0,
+          45.0
+        ],
+        "p1": [
+          79.0,
+          59.5
+        ],
+        "sketch": "RS_Br1220Open_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "RS_Br1220Open_Sk",
+        "distance": "REAR_WALL + 1.2 mm",
+        "operation": "cut",
+        "name": "RS_Br1220Open_Ex",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_WING_OUTER - 0.4 mm",
+        "name": "RS_Br1220Rabbet_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          56.2,
+          43.8
+        ],
+        "p1": [
+          80.5,
+          60.7
+        ],
+        "sketch": "RS_Br1220Rabbet_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "RS_Br1220Rabbet_Sk",
+        "distance": "BR_RABBET_D + 0.4 mm",
+        "operation": "cut",
+        "name": "RS_Br1220Rabbet_Ex",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          58.2,
+          52.0,
+          "Z_WING_OUTER + BR_RABBET_D - 0.1 mm"
+        ],
+        "diameter": "M3_INSERT_DIA",
+        "height": 4.3,
+        "operation": "cut",
+        "name": "RS_Br1220Ins",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          109.0,
+          12.6,
+          "Z_REAR_OUTER - 0.6 mm"
+        ],
+        "length": 1.2,
+        "width": 3.8,
+        "height": "REAR_POD_WALL + 1.2 mm",
+        "operation": "cut",
+        "name": "RS_BZSlot_1",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          111.4,
+          12.6,
+          "Z_REAR_OUTER - 0.6 mm"
+        ],
+        "length": 1.2,
+        "width": 3.8,
+        "height": "REAR_POD_WALL + 1.2 mm",
+        "operation": "cut",
+        "name": "RS_BZSlot_2",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          113.80000000000001,
+          12.6,
+          "Z_REAR_OUTER - 0.6 mm"
+        ],
+        "length": 1.2,
+        "width": 3.8,
+        "height": "REAR_POD_WALL + 1.2 mm",
+        "operation": "cut",
+        "name": "RS_BZSlot_3",
+        "targets": [
+          "RearShell"
+        ]
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "RearShell"
+        ],
+        "color": "#293039",
+        "opacity": 1.0
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "sketches",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "construction",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "origin",
+        "visible": false
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_REAR_OUTER",
+        "name": "BD_Plate_Sk"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "22.8 mm + DOOR_CLEAR",
+            "12.8 mm + DOOR_CLEAR"
+          ],
+          [
+            "107.2 mm - DOOR_CLEAR",
+            "12.8 mm + DOOR_CLEAR"
+          ],
+          [
+            "107.2 mm - DOOR_CLEAR",
+            "17.3 mm + DOOR_CLEAR"
+          ],
+          [
+            "113.2 mm - DOOR_CLEAR",
+            "17.3 mm + DOOR_CLEAR"
+          ],
+          [
+            "113.2 mm - DOOR_CLEAR",
+            "39.8 mm - DOOR_CLEAR"
+          ],
+          [
+            "22.8 mm + DOOR_CLEAR",
+            "39.8 mm - DOOR_CLEAR"
+          ]
+        ],
+        "closed": true,
+        "sketch": "BD_Plate_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "BD_Plate_Sk",
+        "distance": "DOOR_RABBET_D",
+        "operation": "new",
+        "name": "BD_Plate_Ex",
+        "body_name": "BatteryDoor"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "31.5 mm + DOOR_CLEAR",
+          "14.4 mm + DOOR_CLEAR",
+          "Z_REAR_OUTER + DOOR_RABBET_D"
+        ],
+        "length": "74.1 mm - 2 * DOOR_CLEAR",
+        "width": "24.0 mm - 2 * DOOR_CLEAR",
+        "height": "REAR_POD_WALL - DOOR_RABBET_D",
+        "operation": "join",
+        "name": "BD_Plug",
+        "targets": [
+          "BatteryDoor"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          36.0,
+          16.9,
+          "Z_REAR_INNER - PORON_RECESS_D"
+        ],
+        "length": 68.0,
+        "width": 19.0,
+        "height": "PORON_RECESS_D + 0.3 mm",
+        "operation": "cut",
+        "name": "BD_PoronRecess",
+        "targets": [
+          "BatteryDoor"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          26.5,
+          21.8,
+          "Z_REAR_OUTER - 0.4 mm"
+        ],
+        "diameter": "M3_CLEAR_DIA",
+        "height": "DOOR_RABBET_D + 0.8 mm",
+        "operation": "cut",
+        "name": "BD_M3Clr_BD_BL",
+        "targets": [
+          "BatteryDoor"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          26.5,
+          21.8,
+          "Z_REAR_OUTER - 0.05 mm"
+        ],
+        "diameter": 6.0,
+        "height": 0.65,
+        "operation": "cut",
+        "name": "BD_M3CB_BD_BL",
+        "targets": [
+          "BatteryDoor"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          26.5,
+          35.8,
+          "Z_REAR_OUTER - 0.4 mm"
+        ],
+        "diameter": "M3_CLEAR_DIA",
+        "height": "DOOR_RABBET_D + 0.8 mm",
+        "operation": "cut",
+        "name": "BD_M3Clr_BD_TL",
+        "targets": [
+          "BatteryDoor"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          26.5,
+          35.8,
+          "Z_REAR_OUTER - 0.05 mm"
+        ],
+        "diameter": 6.0,
+        "height": 0.65,
+        "operation": "cut",
+        "name": "BD_M3CB_BD_TL",
+        "targets": [
+          "BatteryDoor"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          109.5,
+          21.8,
+          "Z_REAR_OUTER - 0.4 mm"
+        ],
+        "diameter": "M3_CLEAR_DIA",
+        "height": "DOOR_RABBET_D + 0.8 mm",
+        "operation": "cut",
+        "name": "BD_M3Clr_BD_BR",
+        "targets": [
+          "BatteryDoor"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          109.5,
+          21.8,
+          "Z_REAR_OUTER - 0.05 mm"
+        ],
+        "diameter": 6.0,
+        "height": 0.65,
+        "operation": "cut",
+        "name": "BD_M3CB_BD_BR",
+        "targets": [
+          "BatteryDoor"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          109.5,
+          35.8,
+          "Z_REAR_OUTER - 0.4 mm"
+        ],
+        "diameter": "M3_CLEAR_DIA",
+        "height": "DOOR_RABBET_D + 0.8 mm",
+        "operation": "cut",
+        "name": "BD_M3Clr_BD_TR",
+        "targets": [
+          "BatteryDoor"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          109.5,
+          35.8,
+          "Z_REAR_OUTER - 0.05 mm"
+        ],
+        "diameter": 6.0,
+        "height": 0.65,
+        "operation": "cut",
+        "name": "BD_M3CB_BD_TR",
+        "targets": [
+          "BatteryDoor"
+        ]
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "BatteryDoor"
+        ],
+        "color": "#d95b26",
+        "opacity": 1.0
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "sketches",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "construction",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "origin",
+        "visible": false
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_WING_OUTER",
+        "name": "BR_Plate_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "56.2 mm + DOOR_CLEAR",
+          "43.8 mm + DOOR_CLEAR"
+        ],
+        "p1": [
+          "80.5 mm - DOOR_CLEAR",
+          "60.7 mm - DOOR_CLEAR"
+        ],
+        "sketch": "BR_Plate_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "BR_Plate_Sk",
+        "distance": "BR_RABBET_D",
+        "operation": "new",
+        "name": "BR_Plate_Ex",
+        "body_name": "Br1220Door"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          "61.0 mm + DOOR_CLEAR",
+          "45.0 mm + DOOR_CLEAR",
+          "Z_WING_OUTER + BR_RABBET_D"
+        ],
+        "length": "18.0 mm - 2 * DOOR_CLEAR",
+        "width": "14.5 mm - 2 * DOOR_CLEAR",
+        "height": "REAR_WALL - BR_RABBET_D",
+        "operation": "join",
+        "name": "BR_Plug",
+        "targets": [
+          "Br1220Door"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          78.5,
+          47.0,
+          "Z_WING_INNER - 0.2 mm"
+        ],
+        "length": 0.5,
+        "width": 3.200000000000003,
+        "height": 1.4,
+        "operation": "join",
+        "name": "BR_TabRiser_1",
+        "targets": [
+          "Br1220Door"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          78.75,
+          47.0,
+          "Z_WING_INNER"
+        ],
+        "length": 2.45,
+        "width": 3.200000000000003,
+        "height": 1.2,
+        "operation": "join",
+        "name": "BR_Tab_1",
+        "targets": [
+          "Br1220Door"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          78.5,
+          54.2,
+          "Z_WING_INNER - 0.2 mm"
+        ],
+        "length": 0.5,
+        "width": 3.1999999999999957,
+        "height": 1.4,
+        "operation": "join",
+        "name": "BR_TabRiser_2",
+        "targets": [
+          "Br1220Door"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          78.75,
+          54.2,
+          "Z_WING_INNER"
+        ],
+        "length": 2.45,
+        "width": 3.1999999999999957,
+        "height": 1.2,
+        "operation": "join",
+        "name": "BR_Tab_2",
+        "targets": [
+          "Br1220Door"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          58.2,
+          52.0,
+          "Z_WING_OUTER - 0.4 mm"
+        ],
+        "diameter": "M3_CLEAR_DIA",
+        "height": "BR_RABBET_D + 0.8 mm",
+        "operation": "cut",
+        "name": "BR_M3Clr",
+        "targets": [
+          "Br1220Door"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          58.2,
+          52.0,
+          "Z_WING_OUTER - 0.05 mm"
+        ],
+        "diameter": 6.0,
+        "height": 0.65,
+        "operation": "cut",
+        "name": "BR_M3CB",
+        "targets": [
+          "Br1220Door"
+        ]
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "Br1220Door"
+        ],
+        "color": "#d95b26",
+        "opacity": 1.0
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "sketches",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "construction",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "origin",
+        "visible": false
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_WING_OUTER + 0.02 mm",
+        "name": "HS_Body_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          41.7,
+          2.2
+        ],
+        "p1": [
+          71.3,
+          7.4
+        ],
+        "radius": 1.6,
+        "sketch": "HS_Body_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "HS_Body_Sk",
+        "distance": 1.16,
+        "operation": "new",
+        "name": "HS_Body_Ex",
+        "body_name": "HeatSlug_Al"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "HeatSlug_Al"
+        ],
+        "color": "#b8c2cc",
+        "opacity": 1.0
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "sketches",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "construction",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "origin",
+        "visible": false
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER - DIFF_PLATE_T",
+        "name": "LD_Plate_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.two_point",
+      "params": {
+        "p0": [
+          "LED_ROW_X - LED_SLOT_W / 2 + DIFF_CLEAR",
+          "LED_ROW_Y - LED_SLOT_H / 2 + DIFF_CLEAR"
+        ],
+        "p1": [
+          "LED_ROW_X + LED_SLOT_W / 2 - DIFF_CLEAR",
+          "LED_ROW_Y + LED_SLOT_H / 2 - DIFF_CLEAR"
+        ],
+        "sketch": "LD_Plate_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "LD_Plate_Sk",
+        "distance": "DIFF_PLATE_T",
+        "operation": "new",
+        "name": "LD_Plate_Ex",
+        "body_name": "LedDiffuser"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "LedDiffuser"
+        ],
+        "color": "#e4f4fc",
+        "opacity": 1.0
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "sketches",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "construction",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "origin",
+        "visible": false
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER - LOGO_DEPTH + 0.02 mm",
+        "name": "GL_Carrier_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          19.2,
+          60.47
+        ],
+        "p1": [
+          54.8,
+          66.07
+        ],
+        "radius": 1.4,
+        "sketch": "GL_Carrier_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "GL_Carrier_Sk",
+        "distance": 0.28,
+        "operation": "new",
+        "name": "GL_Carrier_Ex",
+        "body_name": "GegazLogo_Base"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "GegazLogo_Base"
+        ],
+        "color": "#11151b",
+        "opacity": 1.0
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER - LOGO_DEPTH + 0.30 mm",
+        "name": "GL_Text_Sk"
+      }
+    },
+    {
+      "command": "sketch.text",
+      "params": {
+        "text": "GEGAZ",
+        "at": [
+          37.0,
+          63.27
+        ],
+        "height": "4.2 mm",
+        "bold": true,
+        "align": "center",
+        "vertical_align": "middle",
+        "letter_spacing": "0.9 mm",
+        "sketch": "GL_Text_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "GL_Text_Sk",
+        "distance": "LOGO_DEPTH - 0.30 mm",
+        "operation": "new",
+        "body_name": "GegazLogo_Text",
+        "name": "GL_Text_Ex"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "GegazLogo_Text"
+        ],
+        "color": "#f4f6f9",
+        "opacity": 1.0
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "sketches",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "construction",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "origin",
+        "visible": false
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          8.5,
+          47.0,
+          "Z_FRONT_INNER + 0.70 mm"
+        ],
+        "diameter": "BTN_CAP_DIA",
+        "height": "FRONT_WALL + BTN_PROTRUDE - 1.30 mm",
+        "operation": "new",
+        "name": "BC_Cap_SW1",
+        "body_name": "ButtonCap_SW1"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER + BTN_PROTRUDE - 0.60 mm",
+        "name": "BC_CapRim_SW1_SkA"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          8.5,
+          47.0
+        ],
+        "radius": "(BTN_CAP_DIA) / 2",
+        "sketch": "BC_CapRim_SW1_SkA"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER + BTN_PROTRUDE",
+        "name": "BC_CapRim_SW1_SkB"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          8.5,
+          47.0
+        ],
+        "radius": "(BTN_CAP_DIA - 1.2 mm) / 2",
+        "sketch": "BC_CapRim_SW1_SkB"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.loft",
+      "params": {
+        "sections": [
+          {
+            "sketch": "BC_CapRim_SW1_SkA"
+          },
+          {
+            "sketch": "BC_CapRim_SW1_SkB"
+          }
+        ],
+        "operation": "join",
+        "name": "BC_CapRim_SW1_Loft",
+        "targets": [
+          "ButtonCap_SW1"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          8.5,
+          47.0,
+          "Z_FRONT_OUTER + BTN_PROTRUDE - 0.35 mm"
+        ],
+        "diameter": 6.2,
+        "height": 0.5,
+        "operation": "cut",
+        "name": "BC_CapDish_SW1",
+        "targets": [
+          "ButtonCap_SW1"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          8.5,
+          47.0,
+          "Z_FRONT_INNER - BTN_GUIDE_DEPTH - 0.5 mm"
+        ],
+        "diameter": "BTN_SHAFT_DIA",
+        "height": "BTN_GUIDE_DEPTH + 1.3 mm",
+        "operation": "join",
+        "name": "BC_Shaft_SW1",
+        "targets": [
+          "ButtonCap_SW1"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          8.5,
+          47.0,
+          "Z_FRONT_INNER - BTN_GUIDE_DEPTH - 1.6 mm"
+        ],
+        "diameter": 3.0,
+        "height": 1.15,
+        "operation": "join",
+        "name": "BC_Neck_SW1",
+        "targets": [
+          "ButtonCap_SW1"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          8.5,
+          47.0,
+          "PCB_T + SW_HEIGHT + BTN_PRETRAVEL"
+        ],
+        "diameter": "BTN_SHAFT_DIA",
+        "height": "Z_FRONT_INNER - BTN_GUIDE_DEPTH - 1.55 mm - (PCB_T + SW_HEIGHT + BTN_PRETRAVEL)",
+        "operation": "join",
+        "name": "BC_Stem_SW1",
+        "targets": [
+          "ButtonCap_SW1"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          8.5,
+          21.0,
+          "Z_FRONT_INNER + 0.70 mm"
+        ],
+        "diameter": "BTN_CAP_DIA",
+        "height": "FRONT_WALL + BTN_PROTRUDE - 1.30 mm",
+        "operation": "new",
+        "name": "BC_Cap_SW2",
+        "body_name": "ButtonCap_SW2"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER + BTN_PROTRUDE - 0.60 mm",
+        "name": "BC_CapRim_SW2_SkA"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          8.5,
+          21.0
+        ],
+        "radius": "(BTN_CAP_DIA) / 2",
+        "sketch": "BC_CapRim_SW2_SkA"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER + BTN_PROTRUDE",
+        "name": "BC_CapRim_SW2_SkB"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          8.5,
+          21.0
+        ],
+        "radius": "(BTN_CAP_DIA - 1.2 mm) / 2",
+        "sketch": "BC_CapRim_SW2_SkB"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.loft",
+      "params": {
+        "sections": [
+          {
+            "sketch": "BC_CapRim_SW2_SkA"
+          },
+          {
+            "sketch": "BC_CapRim_SW2_SkB"
+          }
+        ],
+        "operation": "join",
+        "name": "BC_CapRim_SW2_Loft",
+        "targets": [
+          "ButtonCap_SW2"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          8.5,
+          21.0,
+          "Z_FRONT_OUTER + BTN_PROTRUDE - 0.35 mm"
+        ],
+        "diameter": 6.2,
+        "height": 0.5,
+        "operation": "cut",
+        "name": "BC_CapDish_SW2",
+        "targets": [
+          "ButtonCap_SW2"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          8.5,
+          21.0,
+          "Z_FRONT_INNER - BTN_GUIDE_DEPTH - 0.5 mm"
+        ],
+        "diameter": "BTN_SHAFT_DIA",
+        "height": "BTN_GUIDE_DEPTH + 1.3 mm",
+        "operation": "join",
+        "name": "BC_Shaft_SW2",
+        "targets": [
+          "ButtonCap_SW2"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          8.5,
+          21.0,
+          "Z_FRONT_INNER - BTN_GUIDE_DEPTH - 1.6 mm"
+        ],
+        "diameter": 3.0,
+        "height": 1.15,
+        "operation": "join",
+        "name": "BC_Neck_SW2",
+        "targets": [
+          "ButtonCap_SW2"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          8.5,
+          21.0,
+          "PCB_T + SW_HEIGHT + BTN_PRETRAVEL"
+        ],
+        "diameter": "BTN_SHAFT_DIA",
+        "height": "Z_FRONT_INNER - BTN_GUIDE_DEPTH - 1.55 mm - (PCB_T + SW_HEIGHT + BTN_PRETRAVEL)",
+        "operation": "join",
+        "name": "BC_Stem_SW2",
+        "targets": [
+          "ButtonCap_SW2"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          123.5,
+          47.0,
+          "Z_FRONT_INNER + 0.70 mm"
+        ],
+        "diameter": "BTN_CAP_DIA",
+        "height": "FRONT_WALL + BTN_PROTRUDE - 1.30 mm",
+        "operation": "new",
+        "name": "BC_Cap_SW3",
+        "body_name": "ButtonCap_SW3"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER + BTN_PROTRUDE - 0.60 mm",
+        "name": "BC_CapRim_SW3_SkA"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          123.5,
+          47.0
+        ],
+        "radius": "(BTN_CAP_DIA) / 2",
+        "sketch": "BC_CapRim_SW3_SkA"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER + BTN_PROTRUDE",
+        "name": "BC_CapRim_SW3_SkB"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          123.5,
+          47.0
+        ],
+        "radius": "(BTN_CAP_DIA - 1.2 mm) / 2",
+        "sketch": "BC_CapRim_SW3_SkB"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.loft",
+      "params": {
+        "sections": [
+          {
+            "sketch": "BC_CapRim_SW3_SkA"
+          },
+          {
+            "sketch": "BC_CapRim_SW3_SkB"
+          }
+        ],
+        "operation": "join",
+        "name": "BC_CapRim_SW3_Loft",
+        "targets": [
+          "ButtonCap_SW3"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          123.5,
+          47.0,
+          "Z_FRONT_OUTER + BTN_PROTRUDE - 0.35 mm"
+        ],
+        "diameter": 6.2,
+        "height": 0.5,
+        "operation": "cut",
+        "name": "BC_CapDish_SW3",
+        "targets": [
+          "ButtonCap_SW3"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          123.5,
+          47.0,
+          "Z_FRONT_INNER - BTN_GUIDE_DEPTH - 0.5 mm"
+        ],
+        "diameter": "BTN_SHAFT_DIA",
+        "height": "BTN_GUIDE_DEPTH + 1.3 mm",
+        "operation": "join",
+        "name": "BC_Shaft_SW3",
+        "targets": [
+          "ButtonCap_SW3"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          123.5,
+          47.0,
+          "Z_FRONT_INNER - BTN_GUIDE_DEPTH - 1.6 mm"
+        ],
+        "diameter": 3.0,
+        "height": 1.15,
+        "operation": "join",
+        "name": "BC_Neck_SW3",
+        "targets": [
+          "ButtonCap_SW3"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          123.5,
+          47.0,
+          "PCB_T + SW_HEIGHT + BTN_PRETRAVEL"
+        ],
+        "diameter": "BTN_SHAFT_DIA",
+        "height": "Z_FRONT_INNER - BTN_GUIDE_DEPTH - 1.55 mm - (PCB_T + SW_HEIGHT + BTN_PRETRAVEL)",
+        "operation": "join",
+        "name": "BC_Stem_SW3",
+        "targets": [
+          "ButtonCap_SW3"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          123.5,
+          21.0,
+          "Z_FRONT_INNER + 0.70 mm"
+        ],
+        "diameter": "BTN_CAP_DIA",
+        "height": "FRONT_WALL + BTN_PROTRUDE - 1.30 mm",
+        "operation": "new",
+        "name": "BC_Cap_SW4",
+        "body_name": "ButtonCap_SW4"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER + BTN_PROTRUDE - 0.60 mm",
+        "name": "BC_CapRim_SW4_SkA"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          123.5,
+          21.0
+        ],
+        "radius": "(BTN_CAP_DIA) / 2",
+        "sketch": "BC_CapRim_SW4_SkA"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_FRONT_OUTER + BTN_PROTRUDE",
+        "name": "BC_CapRim_SW4_SkB"
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          123.5,
+          21.0
+        ],
+        "radius": "(BTN_CAP_DIA - 1.2 mm) / 2",
+        "sketch": "BC_CapRim_SW4_SkB"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.loft",
+      "params": {
+        "sections": [
+          {
+            "sketch": "BC_CapRim_SW4_SkA"
+          },
+          {
+            "sketch": "BC_CapRim_SW4_SkB"
+          }
+        ],
+        "operation": "join",
+        "name": "BC_CapRim_SW4_Loft",
+        "targets": [
+          "ButtonCap_SW4"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          123.5,
+          21.0,
+          "Z_FRONT_OUTER + BTN_PROTRUDE - 0.35 mm"
+        ],
+        "diameter": 6.2,
+        "height": 0.5,
+        "operation": "cut",
+        "name": "BC_CapDish_SW4",
+        "targets": [
+          "ButtonCap_SW4"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          123.5,
+          21.0,
+          "Z_FRONT_INNER - BTN_GUIDE_DEPTH - 0.5 mm"
+        ],
+        "diameter": "BTN_SHAFT_DIA",
+        "height": "BTN_GUIDE_DEPTH + 1.3 mm",
+        "operation": "join",
+        "name": "BC_Shaft_SW4",
+        "targets": [
+          "ButtonCap_SW4"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          123.5,
+          21.0,
+          "Z_FRONT_INNER - BTN_GUIDE_DEPTH - 1.6 mm"
+        ],
+        "diameter": 3.0,
+        "height": 1.15,
+        "operation": "join",
+        "name": "BC_Neck_SW4",
+        "targets": [
+          "ButtonCap_SW4"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          123.5,
+          21.0,
+          "PCB_T + SW_HEIGHT + BTN_PRETRAVEL"
+        ],
+        "diameter": "BTN_SHAFT_DIA",
+        "height": "Z_FRONT_INNER - BTN_GUIDE_DEPTH - 1.55 mm - (PCB_T + SW_HEIGHT + BTN_PRETRAVEL)",
+        "operation": "join",
+        "name": "BC_Stem_SW4",
+        "targets": [
+          "ButtonCap_SW4"
+        ]
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "ButtonCap_SW1",
+          "ButtonCap_SW2",
+          "ButtonCap_SW3",
+          "ButtonCap_SW4"
+        ],
+        "color": "#d93829",
+        "opacity": 1.0
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "sketches",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "construction",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "origin",
+        "visible": false
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          -4.95,
+          25.95,
+          -0.85
+        ],
+        "length": 1.1,
+        "width": 16.1,
+        "height": 9.1,
+        "operation": "new",
+        "name": "TP_Flap_J1",
+        "body_name": "TpuFlap_J1"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "TpuFlap_J1"
+        ],
+        "color": "#e06d1f",
+        "opacity": 1.0
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          135.85,
+          25.85,
+          -0.75
+        ],
+        "length": 1.1,
+        "width": 16.3,
+        "height": 8.1,
+        "operation": "new",
+        "name": "TP_Flap_J3",
+        "body_name": "TpuFlap_J3"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "TpuFlap_J3"
+        ],
+        "color": "#e06d1f",
+        "opacity": 1.0
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [
+          96.55,
+          86.45,
+          0.75
+        ],
+        "length": 9.9,
+        "width": 1.1,
+        "height": 6.1,
+        "operation": "new",
+        "name": "TP_Plug_J4",
+        "body_name": "TpuPlug_J4"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "TpuPlug_J4"
+        ],
+        "color": "#e06d1f",
+        "opacity": 1.0
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "Z_SPLIT - 1.76 mm",
+        "name": "TP_ORing_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -3.8,
+          -2.2
+        ],
+        "p1": [
+          135.8,
+          86.39999999999999
+        ],
+        "radius": 9.8,
+        "sketch": "TP_ORing_Sk"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -2.35,
+          -0.75
+        ],
+        "p1": [
+          134.35,
+          84.94999999999999
+        ],
+        "radius": 8.35,
+        "sketch": "TP_ORing_Sk"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "TP_ORing_Sk",
+        "profiles": [
+          {
+            "point": [
+              66.0,
+              -1.475
+            ]
+          }
+        ],
+        "distance": 1.12,
+        "operation": "new",
+        "name": "TP_ORing_Ex",
+        "body_name": "O_Ring_TPU"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "O_Ring_TPU"
+        ],
+        "color": "#15b5a8",
+        "opacity": 1.0
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "sketches",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "construction",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "origin",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "sketches",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "construction",
+        "visible": false
+      }
+    },
+    {
+      "command": "browser.visibility",
+      "params": {
+        "folder": "origin",
+        "visible": false
+      }
+    }
+  ]
+}
