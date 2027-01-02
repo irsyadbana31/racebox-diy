@@ -1,0 +1,78 @@
+{
+  "boolean_ms": 1690.001,
+  "budget_exceeded": false,
+  "budget_s": 240.0,
+  "checked": 4,
+  "count": 0,
+  "interferences": [],
+  "ms": 3102.512,
+  "pairs_below_threshold": 0,
+  "pairs_candidate": 20,
+  "pairs_cleared": 8,
+  "pairs_excluded": 0,
+  "pairs_intersected": 12,
+  "pairs_not_checked": 0,
+  "skipped_pairs": 0,
+  "slowest": [
+    {
+      "a": "FrontShell",
+      "b": "ButtonCap_SW1",
+      "boolean_ms": 478.193,
+      "ms": 478.224,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "FrontShell",
+      "b": "ButtonCap_SW2",
+      "boolean_ms": 309.878,
+      "ms": 309.898,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "FrontShell",
+      "b": "ButtonCap_SW3",
+      "boolean_ms": 307.056,
+      "ms": 307.063,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "FrontShell",
+      "b": "ButtonCap_SW4",
+      "boolean_ms": 219.337,
+      "ms": 219.359,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "ButtonCap_SW3",
+      "b": "PCB_SW3",
+      "boolean_ms": 91.077,
+      "ms": 91.09,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "ButtonCap_SW1",
+      "b": "WiperSW1",
+      "boolean_ms": 82.824,
+      "ms": 82.839,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "ButtonCap_SW4",
+      "b": "PCB_SW4",
+      "boolean_ms": 82.685,
+      "ms": 82.69,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "ButtonCap_SW4",
+      "b": "WiperSW4",
+      "boolean_ms": 82.014,
+      "ms": 82.024,
+      "tessellate_ms": 0.0
+    }
+  ],
+  "tessellate_ms": 0.0,
+  "threads": 4,
+  "truncated": false,
+  "unchecked": []
+}

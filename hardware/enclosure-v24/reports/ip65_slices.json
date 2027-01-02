@@ -1,0 +1,140 @@
+{
+  "tpu_01_perimeter_and_flaps 85A": {
+    "filament_type": "TPU",
+    "filament_settings_id": "\"Bambu TPU 85A @BBL X1C\"",
+    "layer_height": "0.1",
+    "wall_generator": "arachne",
+    "nozzle_diameter": "0.4",
+    "enable_support": "0",
+    "layers": 23,
+    "features": [
+      "Bottom surface",
+      "Custom",
+      "Inner wall",
+      "Internal solid infill",
+      "Outer wall",
+      "Skirt",
+      "Top surface"
+    ]
+  },
+  "tpu_02_doors_and_cell_cushion 85A": {
+    "filament_type": "TPU",
+    "filament_settings_id": "\"Bambu TPU 85A @BBL X1C\"",
+    "layer_height": "0.1",
+    "wall_generator": "arachne",
+    "nozzle_diameter": "0.4",
+    "enable_support": "0",
+    "layers": 19,
+    "features": [
+      "Bottom surface",
+      "Custom",
+      "Inner wall",
+      "Internal solid infill",
+      "Outer wall",
+      "Skirt",
+      "Top surface"
+    ]
+  },
+  "tpu_03_screen_deadborder_seal 85A": {
+    "filament_type": "TPU",
+    "filament_settings_id": "\"Bambu TPU 85A @BBL X1C\"",
+    "layer_height": "0.1",
+    "wall_generator": "arachne",
+    "nozzle_diameter": "0.4",
+    "enable_support": "0",
+    "layers": 14,
+    "features": [
+      "Custom",
+      "Inner wall",
+      "Outer wall",
+      "Skirt"
+    ]
+  },
+  "tpu_04_button_wiper_seals_x4 85A": {
+    "filament_type": "TPU",
+    "filament_settings_id": "\"Bambu TPU 85A @BBL X1C\"",
+    "layer_height": "0.1",
+    "wall_generator": "arachne",
+    "nozzle_diameter": "0.4",
+    "enable_support": "0",
+    "layers": 13,
+    "features": [
+      "Bottom surface",
+      "Custom",
+      "Inner wall",
+      "Internal solid infill",
+      "Outer wall",
+      "Skirt",
+      "Top surface"
+    ]
+  },
+  "tpu_01_perimeter_and_flaps 95A": {
+    "filament_type": "TPU",
+    "filament_settings_id": "\"Bambu TPU 95A @BBL X1C\"",
+    "layer_height": "0.1",
+    "wall_generator": "arachne",
+    "nozzle_diameter": "0.4",
+    "enable_support": "0",
+    "layers": 23,
+    "features": [
+      "Bottom surface",
+      "Custom",
+      "Inner wall",
+      "Internal solid infill",
+      "Outer wall",
+      "Skirt",
+      "Top surface"
+    ]
+  },
+  "tpu_02_doors_and_cell_cushion 95A": {
+    "filament_type": "TPU",
+    "filament_settings_id": "\"Bambu TPU 95A @BBL X1C\"",
+    "layer_height": "0.1",
+    "wall_generator": "arachne",
+    "nozzle_diameter": "0.4",
+    "enable_support": "0",
+    "layers": 19,
+    "features": [
+      "Bottom surface",
+      "Custom",
+      "Inner wall",
+      "Internal solid infill",
+      "Outer wall",
+      "Skirt",
+      "Top surface"
+    ]
+  },
+  "tpu_03_screen_deadborder_seal 95A": {
+    "filament_type": "TPU",
+    "filament_settings_id": "\"Bambu TPU 95A @BBL X1C\"",
+    "layer_height": "0.1",
+    "wall_generator": "arachne",
+    "nozzle_diameter": "0.4",
+    "enable_support": "0",
+    "layers": 14,
+    "features": [
+      "Custom",
+      "Inner wall",
+      "Outer wall",
+      "Skirt"
+    ]
+  },
+  "tpu_04_button_wiper_seals_x4 95A": {
+    "filament_type": "TPU",
+    "filament_settings_id": "\"Bambu TPU 95A @BBL X1C\"",
+    "layer_height": "0.1",
+    "wall_generator": "arachne",
+    "nozzle_diameter": "0.4",
+    "enable_support": "0",
+    "layers": 13,
+    "features": [
+      "Bottom surface",
+      "Custom",
+      "Inner wall",
+      "Internal solid infill",
+      "Outer wall",
+      "Skirt",
+      "Top surface"
+    ]
+  }
+}

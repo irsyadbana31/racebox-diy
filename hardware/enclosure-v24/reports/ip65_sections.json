@@ -1,0 +1,32 @@
+{
+  "tpu_01_perimeter_and_flaps": {
+    "y_mm": 14,
+    "free_areas_mm2": [
+      2.033,
+      2.033
+    ]
+  },
+  "tpu_02_doors_and_cell_cushion": {
+    "y_mm": 23,
+    "free_areas_mm2": [
+      2.033,
+      2.033
+    ]
+  },
+  "tpu_03_screen_deadborder_seal": {
+    "y_mm": 30,
+    "free_areas_mm2": [
+      1.531,
+      1.531
+    ]
+  },
+  "tpu_04_button_wiper_seals_x4": {
+    "y_mm": 47,
+    "free_areas_mm2": [
+      2.002,
+      2.002,
+      2.002,
+      2.002
+    ]
+  }
+}

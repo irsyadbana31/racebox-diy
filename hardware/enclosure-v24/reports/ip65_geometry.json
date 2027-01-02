@@ -1,0 +1,128 @@
+{
+  "tpu_01_perimeter_and_flaps": {
+    "triangles": 123122,
+    "watertight": true,
+    "components": 1,
+    "limits": [
+      [
+        -0.0,
+        2.4
+      ]
+    ],
+    "expected_max_z": 2.4,
+    "step_closed": 1
+  },
+  "tpu_02_doors_and_cell_cushion": {
+    "triangles": 51360,
+    "watertight": true,
+    "components": 4,
+    "limits": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.35
+      ],
+      [
+        0.0,
+        2.0
+      ]
+    ],
+    "expected_max_z": 2.0,
+    "step_closed": 4
+  },
+  "tpu_03_screen_deadborder_seal": {
+    "triangles": 6952,
+    "watertight": true,
+    "components": 1,
+    "limits": [
+      [
+        0.0,
+        1.46
+      ]
+    ],
+    "expected_max_z": 1.46,
+    "step_closed": 1
+  },
+  "tpu_04_button_wiper_seals_x4": {
+    "triangles": 59992,
+    "watertight": true,
+    "components": 4,
+    "limits": [
+      [
+        0.0,
+        1.4
+      ],
+      [
+        0.0,
+        1.4
+      ],
+      [
+        0.0,
+        1.4
+      ],
+      [
+        0.0,
+        1.4
+      ]
+    ],
+    "expected_max_z": 1.4,
+    "step_closed": 4
+  },
+  "with_pcb 5.5": {
+    "checked": 68,
+    "count": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false,
+    "pairs_not_checked": 0,
+    "pairs_excluded": 0,
+    "skipped_pairs": 0
+  },
+  "with_pcb 8.5": {
+    "checked": 68,
+    "count": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false,
+    "pairs_not_checked": 0,
+    "pairs_excluded": 0,
+    "skipped_pairs": 0
+  },
+  "assembled 5.5": {
+    "checked": 28,
+    "count": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false,
+    "pairs_not_checked": 0,
+    "pairs_excluded": 0,
+    "skipped_pairs": 0
+  },
+  "no_saddle 5.5": {
+    "checked": 27,
+    "count": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false,
+    "pairs_not_checked": 0,
+    "pairs_excluded": 0,
+    "skipped_pairs": 0
+  },
+  "exploded 5.5": {
+    "checked": 14,
+    "count": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false,
+    "pairs_not_checked": 0,
+    "pairs_excluded": 0,
+    "skipped_pairs": 0
+  }
+}

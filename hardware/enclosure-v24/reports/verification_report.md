@@ -1,103 +1,69 @@
-# RaceBox Enclosure v2.4 — Deterministic Verification Report
+# RaceBox v2.4 | TPU gasket kit
 
-**Summary:** **72 / 72 PASS** (`failed = 0`)
+**Prototype for an IP65 target · 2 January 2027 · SolidCraft 0.80.0**
 
-## Headline Geometry (v2.3 Brow vs v2.4 Clean Full-Width Silhouette)
+Use the four flat [TPU print groups](../exports/tpu_kit/) with **all four [matching rigid parts](../exports/tpu_kit/mates/)**. The original v2.4 groove, port cutouts and door lands are incompatible. The [native assemblies](../sc/ip65/) use seated geometry. Printing the seated geometry would remove the designed interference. Keep the original rigid caps, saddle, diffuser, logo and antenna hardware. Omit the previous TPU kit and Poron insert.
 
-| Metric | v2.3 (`J6=8.5` / `5.5`) | v2.4 (`J6=5.5` primary / `8.5` variant) | Delta |
+[Exploded assembly](../renders/tpu_gasket_kit_exploded.png) · [Section sheet](../renders/cross_section_ip65_seals.png) · [Display drawing](../../datasheets/pdf/MSP3520_Size.pdf)
+
+## Dimensions and closure
+
+All dimensions in mm. Values below are nominal CAD dimensions. Axial compression is free height minus installed space, divided by free height. For radial fits the percentage basis is stated separately. Wall means minimum load-bearing TPU web or lip width. Raised bands and steps on a continuous substrate are surface features.
+
+| Interface | Groove depth or seat | Free height or size | Target crush | Compression | Min wall |
+|---|---|---|---|---|---|
+| Parting line | 2.25 rear less 0.60 tongue, width 1.50 | 2.00 | 0.35 | 17.50% | 0.65 |
+| J1 USB-C | 14.20 × 8.20 relief, 1.55 insertion | 14.50 × 8.50 bands | 0.15 radial | 16.48% of 0.91 band wall | 0.73 |
+| J3 microSD | 15.00 × 3.20 slot, 1.55 insertion | 15.30 × 3.50 bands | 0.15 radial | 16.48% of 0.91 band wall | 0.73 |
+| J4 SH1.0 | 8.00 × 4.80 port, 1.55 insertion | 8.30 × 5.10 bands | 0.15 radial | 16.48% of 0.91 band wall | 0.73 |
+| 21700 L seal | 1.65 in door, width 1.50 | 2.00 × 1.40 | 0.35 | 17.50% | 0.65 |
+| BR1220 ring | 0.65 door + 0.50 rear | 1.35 | 0.20 | 14.81% | 0.70 |
+| 21700 cushions ×2 | 0.75 pocket + 0.20 nominal radial gap | 1.00 | up to 0.05 at tangent | up to 5.00% | 0.70 |
+| Touch bezel | 1.00 recess + 0.20 glass gap | 1.46 | 0.26 | 17.81% | 0.66 |
+| SW1–SW4 outer feet | Ø8.00 × 1.40 | Ø8.08 × 1.40 | 0.04 radial | 0.99% of free radius | 0.70 |
+| SW1–SW4 shaft lips | Ø3.80 shaft | Ø3.76 bore | 0.02 radial stretch | 1.06% of bore radius | 0.70 |
+
+The 1.40 crown carries two 0.65 ribs separated by 0.10. The stepped heel leaves room for lateral displacement. Measured free straight sections are 2.033 mm². The seated design preserves this area in 2.475 mm² of closed groove. The model distributes material into the heel relief. This is a geometric approximation. The four M3 shell fasteners and four battery door fasteners should bring the hard stops together uniformly. No torque, material modulus, reaction force or wall deflection has been qualified.
+
+## Assembly notes
+
+1. Print the four TPU files as supplied at 1:1, broad face down, Z minimum zero. Start with dry 85A, direct drive, a 0.4 nozzle, variable-width walls, 0.20 first layer and 0.10 subsequent layers, supports off. Check the two distinct rib paths and the 0.10 valley in a short coupon. Inspect for stringing and fused ribs. The 1.46 screen seal slices to 1.50 in the test profile, at the 0.30 upper crush limit. Measure the actual print and glass stack. Reject extra preload, including film under the lip. Repeat the fit and force tests for 95A.
+2. Place the seam heel down, ribs toward the tongue. Route the 4.00-wide tethers out through the three rear breakouts before closing the shell. Fold the lids up, skirts inward, with the pull slots above the openings. The flexible necks and front bridges capture the straps. The two pressure bands start at 0.20 and 0.95 into each port. J1 and J3 lie at Y 34, J4 at X 101.5. J3 has an internal finger relief behind a continuous sealing land. Pull the J4 lid down clear of the RPM Pod harness before insertion. The open port and a connected unsealed harness have no claimed ingress rating.
+3. Seat the battery ring in the door with crowns toward the rear shell. The extended L notch clears the BZ1 vent. Pads measure 45 × 10.4 × 1.00 each so both fit the available 21.2-wide door key, with a centre gap and edge clearance. Place their ribs toward the cell. The 21.2 diameter cell is a reference envelope. Check actual cell diameter and J5 load. Fit the smaller ring over BT1 at (70, 52), engage the two hooks, then fit the screw. The coin panel projects 0.60 farther aft than the original. Check fastener length and use sealed fastener interfaces on wet-side penetrations.
+4. Seat the screen backing in the front recess with its 0.80 lip toward the glass. The drawing puts VA at X 28.11–105.95 and Y 5.09–55.65 after rotation. The through opening and seal aperture are X 27.31–106.75, Y 4.34–56.40, **79.44 × 52.06**. Minimum nominal margin is 0.80 in X and 0.75 in Y. The outer seal is X 25.96–108.10, Y 3.08–57.66, **82.14 × 54.58**, inside the modeled glass X 24.00–108.36, Y 2.87–57.87. The spread lip stays within the backing. Centre the glass carefully and keep matte hydrogel inside the aperture. No cover plate. The section sheet shows the far edge of the open bezel in solid pink behind the hatched cut.
+5. Press each wiper foot into its counterbore with the small lip toward the cap. The shaft slides through the lip. The guide remains clear below it. SW1–SW4 use (8.5, 47), (8.5, 21), (123.5, 47), (123.5, 21). Confirm return and feel on each switch after cycling.
+6. Bond the LED diffuser permanently with a continuous neutral-cure silicone or compatible epoxy bead. At BZ1 (112, 14.5), use the internal **Ø8.00 × 0.30** flat seat with an adhesive IP65/IP67 acoustic ePTFE membrane. The model uses a Ø7.90 × 0.25 reference disc. Verify the supplier's adhesive annulus clears all three 0.90 × 3.00 slots. Keep TPU and sealant out of the sound path. Check sound level with the populated PCB in place.
+
+## Reopened models and exports
+
+| SolidCraft check | Bodies | Intersections | Unchecked |
 |---|---:|---:|---:|
-| Outer footprint (`X × Y`) | `142.0 × 103.0 mm` (center brow) | **`142.0 × 91.0 mm`** (full-width straight, `Y_max=87.6`) | **`-12.0 mm` Y** |
-| Main pod total Z | `44.64 / 41.64 mm` | **`42.94 / 45.94 mm`** (+`1.0 mm` pod floor for `2.2 mm` M3 flange + `1.0 mm` Poron!) | clean DFM |
-| Slim outer wing Z | `27.24 / 24.24 mm` | **`24.64 / 27.64 mm`** | full compound fillets |
-| Button caps OD / pre-travel | `Ø7.6 mm` / `0.25 mm` | **`Ø9.2 mm` glove rim / `0.35 mm`** | tactile karting spec |
-| `QU1712B` → `U1` keepout | `10.50 mm` | **`36.50 mm`** | **`+26.0 mm`** |
-| `J2` 90° SMA protrusion | `16.00 mm` past `Y=68` | **`0.00 mm`** (DNP direct-coax + RTV + clip) | eliminated |
-| Parting line seal | Flat butt joint | **Tongue-and-groove + `1.55 mm` O-ring + `0.40 mm` shadow groove** | IP54+ |
+| Seated, PCB and saddle, J6 5.5 | 68 | 0 | 0 |
+| Seated, PCB and saddle, J6 8.5 | 68 | 0 | 0 |
+| Enclosure with saddle | 28 | 0 | 0 |
+| Enclosure without saddle | 27 | 0 | 0 |
+| Exploded kit view | 14 | 0 | 0 |
+| Plungers displaced 0.35 toward switches, each against assembly | 4 | 0 | 0 |
 
-## QU1712B Direct-Coax Separation & Clearances
+No excluded pairs, timeouts or truncation. [Free sections](ip65_sections.json) · [Native checks and TPU mesh results](ip65_geometry.json) · [Rigid meshes](ip65_mates.json) · [Pre-travel endpoint](ip65_pretravel.json) · [Support-free slices](ip65_slices.json).
 
-- `qu1712b_to_U1_keepout_mm`: `36.5` mm
-- `qu1712b_to_LED5_pkg_mm`: `3.25` mm
-- `qu1712b_to_LED_shroud_mm`: `1.3` mm
-- `qu1712b_north_of_MSP3520_mm`: `0.86` mm
-- `qu1712b_above_U4_mm`: `6.02` mm
-- `qu1712b_above_J4_mm`: `5.47` mm
-- `coax_to_U1_keepout_mm`: `52.7` mm
-- `coax_min_bend_R_mm`: `10.5` mm
+STEP readback and directed-edge STL checks returned 1, 4, 1 and 4 closed connected solids in print groups 01–04. Each rigid mate also returned one closed solid. All meshes were exported at fine quality. Bambu Studio sliced all four groups at both 85A and 95A with a 0.4 nozzle, TPU material in the resulting toolpaths, supports disabled, zero support features. This is a digital test only.
 
-## All Checks
+## Scope and remaining gates
 
-| Status | Check | Measured | Expected |
-|---|---|---|---|
-| PASS | `eval:front_shell` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `eval:rear_shell` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `eval:m8_saddle` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `eval:battery_door` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `eval:br1220_door` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `eval:heat_slug` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `eval:led_diffuser` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `eval:gegaz_logo` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `eval:button_caps` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `eval:tpu_seals` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `eval:test_fit_jig` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `eval:gnss_antenna` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `eval:pcb_3d` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `eval:assembly` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `eval:assembly_no_saddle` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `eval:assembly_with_pcb` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `eval:assembly_exploded` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `eval:assembly_cutaway` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `eval:assembly_cutaway_coax` | `exit=0, failed=0` | `exit=0, failed=0` |
-| PASS | `bodies:front_shell` | `count=1, closed=True` | `count=1, closed=True` |
-| PASS | `bbox:front_shell` | `[-5.0, 137.0, -3.4, 87.6, -2.4, 17.64]` | `[-5.0, 137.0, -3.4, 87.6, -2.4, 17.64]` |
-| PASS | `bodies:rear_shell` | `count=1, closed=True` | `count=1, closed=True` |
-| PASS | `bbox:rear_shell` | `[-5.0, 137.0, -3.4, 87.6, -25.3, 8.49]` | `[-5.0, 137.0, -3.4, 87.6, -25.3, 8.49]` |
-| PASS | `bodies:m8_saddle` | `count=1, closed=True` | `count=1, closed=True` |
-| PASS | `bbox:m8_saddle` | `[28.5, 103.5, -1.0, 57.5, -31.9, -7.05]` | `[28.5, 103.5, -1.0, 57.5, -31.9, -7.05]` |
-| PASS | `bodies:battery_door` | `count=1, closed=True` | `count=1, closed=True` |
-| PASS | `bbox:battery_door` | `[23.05, 112.95, 13.05, 39.55, -25.3, -22.3]` | `[23.05, 112.95, 13.05, 39.55, -25.3, -22.3]` |
-| PASS | `bodies:br1220_door` | `count=1, closed=True` | `count=1, closed=True` |
-| PASS | `bbox:br1220_door` | `[56.45, 81.2, 44.05, 60.45, -7.0, -3.8]` | `[56.45, 81.2, 44.05, 60.45, -7.0, -3.8]` |
-| PASS | `bodies:heat_slug` | `count=1, closed=True` | `count=1, closed=True` |
-| PASS | `bbox:heat_slug` | `[41.7, 71.3, 2.2, 7.4, -6.98, -5.82]` | `[41.7, 71.3, 2.2, 7.4, -6.98, -5.82]` |
-| PASS | `bodies:led_diffuser` | `count=1, closed=True` | `count=1, closed=True` |
-| PASS | `bbox:led_diffuser` | `[59.2, 92.8, 61.17, 65.37, 16.84, 17.64]` | `[59.2, 92.8, 61.17, 65.37, 16.84, 17.64]` |
-| PASS | `bodies:gegaz_logo` | `count=6, closed=True` | `count=6, closed=True` |
-| PASS | `bbox:gegaz_logo` | `[19.2, 54.8, 60.47, 66.07, 17.06, 17.64]` | `[19.2, 54.8, 60.47, 66.07, 17.06, 17.64]` |
-| PASS | `bodies:button_caps` | `count=4, closed=True` | `count=4, closed=True` |
-| PASS | `bbox:button_caps` | `[3.9, 128.1, 16.4, 51.6, 3.45, 19.24]` | `[3.9, 128.1, 16.4, 51.6, 3.45, 19.24]` |
-| PASS | `bodies:tpu_seals` | `count=4, closed=True` | `count=4, closed=True` |
-| PASS | `bbox:tpu_seals` | `[-4.95, 136.95, -2.2, 87.55, -3.56, 8.25]` | `[-4.95, 136.95, -2.2, 87.55, -3.56, 8.25]` |
-| PASS | `bodies:test_fit_jig` | `count=1, closed=True` | `count=1, closed=True` |
-| PASS | `bbox:test_fit_jig` | `[-5.0, 137.0, -3.4, 87.6, 0.0, 2.0]` | `[-5.0, 137.0, -3.4, 87.6, 0.0, 2.0]` |
-| PASS | `bodies:gnss_antenna` | `count=6, closed=True` | `count=6, closed=True` |
-| PASS | `bbox:gnss_antenna` | `[95.0, 120.0, 59.4, 84.4, 1.68, 16.29]` | `[95.0, 120.0, 59.4, 84.4, 1.68, 16.29]` |
-| PASS | `bodies:pcb_3d` | `count=32, closed=True` | `count=32, closed=True` |
-| PASS | `bbox:pcb_3d` | `[0.0, 132.0, 0.0, 68.885, -22.1, 15.44]` | `[0.0, 132.0, 0.0, 68.885, -22.1, 15.44]` |
-| PASS | `bodies:assembly_with_pcb` | `count=62, closed=True` | `count=62, closed=True` |
-| PASS | `bbox:assembly_with_pcb` | `[-5.0, 137.0, -3.4, 87.6, -31.9, 19.24]` | `[-5.0, 137.0, -3.4, 87.6, -31.9, 19.24]` |
-| PASS | `interference:assembly` | `checked=21, count=0, unchecked=0` | `checked=21, count=0, unchecked=[]` |
-| PASS | `interference:assembly_no_saddle` | `checked=20, count=0, unchecked=0` | `checked=20, count=0, unchecked=[]` |
-| PASS | `interference:assembly_with_pcb` | `checked=62, count=0, unchecked=0` | `checked=62, count=0, unchecked=[]` |
-| PASS | `interference:assembly_with_pcb:J6_HEIGHT=8.5` | `checked=62, count=0, unchecked=0` | `checked=62, count=0, unchecked=[]` |
-| PASS | `qu1712b_radome_3x3` | `pts=9/9, min=1.300mm, max=1.300mm` | `9/9 pts ceil Z=16.34, wall=1.30mm ±0.02 (zero ribs)` |
-| PASS | `qu1712b_clearances_and_direct_coax` | `U1=36.50, LED5=3.25, MSP=0.86, U4=6.02, J4=5.47, coax->U1=52.70` | `U1>=35mm, LED5>0, north MSP>0.5, above U4>5 / J4>4, coax R=10.5mm` |
-| PASS | `u1_keepout_metal_free:analytical` | `min=2.88mm (M3_3_TL)` | `all metal hardware > 0 mm clear of U1 keepout` |
-| PASS | `u1_keepout_metal_free:ray_probe` | `front=[15.64, 15.64, 15.64], rear=[-5.0, -5.0, -5.0]` | `front ceil Z=15.64, rear floor Z=-5.00` |
-| PASS | `led_5x5_sealed_and_0p25mm_bottom_gap` | `diag=5/5, offdiag=20/20, walls=20/20, pcb_gap=0.250mm, diff=0.800mm` | `diag=5/5, offdiag=20/20, walls=20/20, pcb_gap=0.25±0.02, diff=0.80mm` |
-| PASS | `buttons_pretravel_glove_cap_sleeves` | `pretravel=0.350mm, capØ=9.20mm, rad_clr=0.275mm, protrude=1.60mm` | `pretravel=0.35±0.02, capØ=9.0-9.5, rad_clr=0.25-0.30, protrude=1.60` |
-| PASS | `isolated_io_bulkheads_and_single_shell_ports` | `J1=(41.1,26.9,8.4), J3=(41.2,26.8), J4=(97.0,106.0)` | `J1/J3/J4 bulkheads sealed & rim solid @ Z=-1.4 above Z_SPLIT=-1.8` |
-| PASS | `battery_door_poron_br1220_m8saddle` | `flange=2.20mm, poron=1.00mm, Br1220_clear=True, M8_wall=4.38mm, gusset_R=3.5mm` | `M3 flange>=2.0, Poron=1.00, Br1220 unobstructed, M8 wall>=3.0` |
-| PASS | `compliant_u2_u6_thermal_and_heatslug` | `U2=-1.80, U6=-1.80, slug_depth=1.20mm, slug->U1=54.6mm` | `U2/U6 ped Z=-1.80 (1.8mm pad), HeatSlug pocket 1.20mm watertight` |
-| PASS | `ip54_oring_tongue_and_shadow_groove` | `floors=[-3.6, -3.6, -3.6, -3.6], shadow_X=-4.60` | `4/4 O-ring floor Z=-3.60, shadow groove 0.40mm` |
-| PASS | `gegaz_contrast_insert_pocket` | `depth=0.600mm, remaining=1.400mm` | `depth=0.60mm, remaining=1.40mm` |
-| PASS | `param:front_shell:J6_HEIGHT=8.5` | `delta=+3.0000 (20.04 -> 23.04)` | `delta=+3.00 ±0.05` |
-| PASS | `param:led_diffuser:J6_HEIGHT=8.5` | `delta=+3.0000 (17.64 -> 20.64)` | `delta=+3.00 ±0.05` |
-| PASS | `param:button_caps:J6_HEIGHT=8.5` | `delta=+3.0000 (15.79 -> 18.79)` | `delta=+3.00 ±0.05` |
-| PASS | `param:gnss_antenna:J6_HEIGHT=8.5` | `delta=+3.0000 (16.29 -> 19.29)` | `delta=+3.00 ±0.05` |
-| PASS | `param:rear_shell:CELL_BAY_DEPTH=25.0` | `delta=+2.7000 (33.79 -> 36.49)` | `delta=+2.70 ±0.05` |
-| PASS | `param:m8_saddle:CELL_BAY_DEPTH=25.0` | `delta=-2.7000 (-31.90 -> -34.60)` | `delta=-2.70 ±0.05` |
-| PASS | `param:battery_door:CELL_BAY_DEPTH=25.0` | `delta=-2.7000 (-25.30 -> -28.00)` | `delta=-2.70 ±0.05` |
-| PASS | `param:rear_shell:THERMAL_PAD_T=2.0` | `ped Z=-2.000` | `ped Z=-2.00` |
-| PASS | `param:front_shell:PATCH_WALL=1.4` | `radome ceil Z=16.240` | `radome ceil Z=16.24` |
-| PASS | `artifacts_complete` | `missing=0` | `all .sc/.step/.stl (incl. j6_8p5) & 17 renders >=35KB` |
+PCB reference `55dad18` and the interface contract are unchanged. Mechanical inputs came from the v2.4 builder, the Phase 5.6 perimeter CPL/GKO and the MSP3520 drawing. The PCB model uses the existing selected component envelopes. The 8.5 variant is a parameter rebuild of the native assembly. Rigid exports use J6 5.5.
+
+`make check` passed. The separate `make check-enclosure` gate remains open because the contract still lists both component height limits as TBD and the mount as PARKED. No chassis release or mounting change is implied.
+
+IP65 remains a target. Check print porosity, door hooks, screw seals, wall bow, cable and flap motion, lip wear, button force, vibration and cell loading on real parts. Test full-area touch response and absence of idle touches under clamp load, temperature and wet conditions. Verify dust and water-jet ingress with all closures installed before exposing electronics. No pressure, fatigue, material simulation or physical qualification was performed.
+
+## Reproduction
+
+Run from `hardware/enclosure-v24` with SolidCraft CLI 0.80.0 on PATH. The render sheet uses Pillow for typography and page layout. Slicer checks use the local Bambu Studio profiles at the path in `slice_ip65.py`.
+
+```sh
+python3 -B build_ip65.py
+python3 -B verify_ip65.py
+python3 -B slice_ip65.py
+python3 -B render_ip65.py
+```

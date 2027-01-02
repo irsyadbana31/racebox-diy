@@ -1,0 +1,50 @@
+{
+  "front_shell": {
+    "triangles": 234334,
+    "watertight": true,
+    "components": 1,
+    "limits": [
+      [
+        -3.25,
+        17.64
+      ]
+    ],
+    "step_closed": 1
+  },
+  "rear_shell": {
+    "triangles": 272066,
+    "watertight": true,
+    "components": 1,
+    "limits": [
+      [
+        -25.3,
+        8.49
+      ]
+    ],
+    "step_closed": 1
+  },
+  "battery_door": {
+    "triangles": 36644,
+    "watertight": true,
+    "components": 1,
+    "limits": [
+      [
+        -25.3,
+        -22.3
+      ]
+    ],
+    "step_closed": 1
+  },
+  "br1220_door": {
+    "triangles": 7834,
+    "watertight": true,
+    "components": 1,
+    "limits": [
+      [
+        -7.6,
+        -3.8
+      ]
+    ],
+    "step_closed": 1
+  }
+}

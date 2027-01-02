@@ -2,6 +2,12 @@
 
 Parametric motorsport enclosure built with **SolidCraft 0.80.0** (`solidcraft-cli`) for the **RaceBox DIY Phase 5.6** PCB (`55dad18`, read-only reference from `hardware/output/pcb1-phase5.6-perimeter-20270102/`; **zero PCB edits**).
 
+## IP65 gasket prototype
+
+Use the [TPU kit and matching shells and doors](exports/tpu_kit/), the [SolidCraft models](sc/ip65/) and the [fit and print report](reports/verification_report.md) together. The original IP54+ files below remain the baseline. The kit replaces both shells, both doors, the earlier TPU seals and the Poron insert. Use the flat TPU exports for slicing and the seated assemblies for checking fit. Physical ingress, touchscreen and load tests are pending.
+
+[Exploded kit](renders/tpu_gasket_kit_exploded.png) · [Seal sections](renders/cross_section_ip65_seals.png)
+
 ---
 
 ## 1. Key Changes vs v2.3

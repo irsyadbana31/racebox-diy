@@ -44,7 +44,8 @@ STEP_DIR = ROOT / "exports" / "step"
 STL_DIR = ROOT / "exports" / "stl"
 RENDERS_DIR = ROOT / "renders"
 REPORT_JSON = ROOT / "reports" / "verification_report.json"
-REPORT_MD = ROOT / "reports" / "verification_report.md"
+# Keep the separate TPU variant report intact during baseline rebuilds.
+REPORT_MD = ROOT / "reports" / "baseline_verification_report.md"
 ROOT_REPORT_MD = ROOT / "verification_report.md"
 
 PRINTABLE_PARTS = [
