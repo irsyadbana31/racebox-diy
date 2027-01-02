@@ -2,25 +2,26 @@
 
 Standalone GPS lap timer, drag meter and telemetry logger for motorsport. The hardware targets a 25 Hz GNSS update rate, inertial sensing, a 3.5-inch touch display, shift lights and onboard microSD logging.
 
-**Current hardware baseline: Phase 5.6 (frozen), 2 January 2027.** The board is a 132 × 68 mm, R8 rounded, four-layer design using the JLC04161H-3313 stackup and single-sided Top SMT assembly. The Phase 5.6 design was saved via GUI `Ctrl+S`, cold-reopened and exported; all deterministic checks passed (`make check` exit `0`). **Fabrication and shipping remain on hold** pending owner visual sign-off, POFV confirmation (`U2`/`U6`), F1 stencil aperture review, and bench qualification. **No JLCPCB order has been placed.**
+**Current hardware baseline: Phase 5.6 (audited revision), 2 January 2027.** The board is a 132 × 68 mm, R8 rounded, four-layer design using the JLC04161H-3313 stackup and single-sided Top SMT assembly. The Phase 5.6 design was saved via GUI `Ctrl+S`, cold-reopened and exported; all deterministic checks passed (`make check` exit `0`). **Fabrication and shipping remain on hold** pending owner visual sign-off, POFV confirmation (`U2`/`U6`), F1 stencil aperture review, and bench qualification. **No JLCPCB order has been placed.**
 
-[Phase 5.6 review](hardware/output/pcb1-phase5.6-20270102/REVIEW.md) · [Interface contract](hardware/interface-contract.json) · [Phase 5.6 export](hardware/output/pcb1-phase5.6-20270102/) · [Phase 5.5 status](hardware/phase55/STATUS.md) · [Design specification](docs/2026-12-31-phase55-spec.md)
+[Phase 5.6 review](hardware/output/pcb1-phase5.6-audit-20270102/REVIEW.md) · [Interface contract](hardware/interface-contract.json) · [Phase 5.6 export](hardware/output/pcb1-phase5.6-audit-20270102/) · [Phase 5.5 status](hardware/phase55/STATUS.md) · [Design specification](docs/2026-12-31-phase55-spec.md)
 
 ## PCB preview
 
-[![Phase 5.6 PCB, top](hardware/output/pcb1-phase5.6-20270102/top.png)](hardware/output/pcb1-phase5.6-20270102/top.png)
+[![Phase 5.6 PCB, top](hardware/output/pcb1-phase5.6-audit-20270102/top.png)](hardware/output/pcb1-phase5.6-audit-20270102/top.png)
 
-[Bottom render](hardware/output/pcb1-phase5.6-20270102/bottom.png) · [EasyEDA canvas](hardware/output/pcb1-phase5.6-20270102/canvas.png) · [U1 notch & LED row](hardware/output/pcb1-phase5.6-20270102/U1-LED.png) · [LED1 clearance](hardware/output/pcb1-phase5.6-20270102/LED1-margin.png) · [C8/C50 mask web](hardware/output/pcb1-phase5.6-20270102/C8-C50.png) · [C16 silkscreen](hardware/output/pcb1-phase5.6-20270102/C16-silk.png)
+[Bottom render](hardware/output/pcb1-phase5.6-audit-20270102/bottom.png) · [EasyEDA canvas](hardware/output/pcb1-phase5.6-audit-20270102/canvas.png) · [U1 notch & LED row](hardware/output/pcb1-phase5.6-audit-20270102/U1-LED.png) · [LED1 clearance](hardware/output/pcb1-phase5.6-audit-20270102/LED1-margin.png) · [C8/C50 mask web](hardware/output/pcb1-phase5.6-audit-20270102/C8-C50.png) · [C16 silkscreen](hardware/output/pcb1-phase5.6-audit-20270102/C16-silk.png)
 
-## Phase 5.6 changes (this round)
+## Phase 5.6 audit and changes
 
-- **C8/C50 solder mask web:** `0.15238 mm` verified (`C8-C50.png`).
-- **U1 antenna keepout & FR-4 cutout:** Routed top-edge notch `X 24.5–44.5 mm`, `Y 62.3–68.0 mm`, `R1.35 mm` inside corners; `0.000000 mm²` FR-4 and `0.000000 mm²` copper under antenna across all four layers; lateral open-side copper clearance `15.07 mm` (`15.072540 mm` measured; feed-side `15.502540 mm`).
-- **Shift LED row (`LED1`–`LED5`):** Shifted `+2.000 mm` in X to `62.0 / 69.0 / 76.0 / 83.0 / 90.0 mm` (`Y = 63.27 mm`, `7.00 mm` pitch, `270°` orientation) with matching `C33`–`C37` / local GND via shift, `EXT_IO2_MCU` L16 knee shift, and 45° `LED_5V_DIN` reroute. `LED1` clears the U1 antenna by `17.17497 mm` (GTL pad) and `16.75 mm` nominal / `16.70 mm` max-width body (`>= 15.0 mm`).
-- **C16 silkscreen label:** Nudged from `(115.968, 33.777)` to `(112.95, 34.45) mm` (`-90°`), eliminating overlap with `C25` pads (`0` pad overlaps on C16 label in GTO).
-- **R9/R10 I²C pull-ups mirrored onto PCB1:** `2.2 kΩ` `0402WGF2201TCE` (`C25879`), merged with `R46` (`"R9, R10, R46"`, qty `3`), reducing unique SMT parts to **`57`** (`146` Top SMT placements) and clearing the prior `Import Changes` DRC error to `0/0`.
-- **Polygon power routing & pours:** All four GND pours rebuilt (`4/4` present); power polygons (`PCB_PrimitiveFill`) `30` → `31` (wide `5V_LCD` LED-supply copper polygon `LED_5V_LCD_BUS` added along shifted LED bus; zero copper in antenna keepout/cutout).
-- **45-degree routing audit:** Degree-2 `90°` bends reduced from `175` to `104` (`71` chamfered to 45°); protected GNSS RF CPWG, USB `0.160/0.220 mm` pair (`11`), F1/U6 (`5`), pad/via-anchored corners (`65`), and pad stubs `< 0.5 mm` (`15`) preserved intact.
+Measurements come from the reopened design and fabrication exports. See the [claim-by-claim audit](hardware/output/pcb1-phase5.6-audit-20270102/REVIEW.md) and [bend inventory](hardware/output/pcb1-phase5.6-audit-20270102/after-bends.csv).
+
+- LED1–LED5 sit at X 62/69/76/83/90 mm, Y 63.27 mm and 270°. The GTL pad gap is 17.17497 mm. Estimated body gaps are 16.75 mm nominal and 16.70 mm at maximum width before placement tolerance.
+- U1, the routed notch and all 385 vias are unchanged from 3e71089. The antenna clears lateral copper by at least 15.07254 mm in its Y projection. Its projection contains zero copper and zero carrier FR-4. The C8/C50 mask web measures 0.15238 mm.
+- C16 moved left from X 112.95 to 112.76 mm at Y 34.45 mm to clear the footprint outline. C25, TP1 and D14–D19 were refitted. All nine labels clear adjacent text, openings and outlines.
+- R9 and R10 now share R46’s 2.2 kΩ device, UNI-ROYAL 0402WGF2201TCE, C25879. The schematic, PCB device records, native CPL and assembly files agree. The previous native CPL still named the 4.7 kΩ device.
+- The L1 5V_LCD LED fill now measures 0.70 mm across the bus. All 31 solid fills connect to their intended nets. All four GND pours were rebuilt and verified after reopening.
+- The original pass chamfered 71 bends. The audit cleared 85 more, including all eight described as congested and 60 of 65 anchored corners. The remaining 19 protect USB (11), the GNSS launch and bias network (6) and U6 exposed-pad returns (2). One GNSS_RF_ANT segment exceeds 0.5° bearing tolerance. The [full inventory](hardware/output/pcb1-phase5.6-audit-20270102/after-segments.csv) includes small deviations and the audit lists 172 orthogonal branch pairs separately.
 
 ## Hardware architecture
 
@@ -48,8 +49,8 @@ Standalone GPS lap timer, drag meter and telemetry logger for motorsport. The ha
 | LED1 clearance to U1 antenna | Pad `17.17497 mm`, nominal body `16.75 mm`, max-width body `16.70 mm` (`>= 15.0 mm`) |
 | SMT assembly BOM | `146` Top SMT placements; **`57`** unique SMT parts (`R9, R10, R46` merged on `2.2 kΩ` `C25879` qty `3`) |
 | Power polygons (`Fill`) | `30` → `31` fills; `0.0 mm²` in antenna keepout/cutout |
-| 45-degree bend audit | Deg-2 `90°` bends `175` → `104` (`71` chamfered) |
-| Deterministic repo gate (`make check`) | `exit 0` (`manifest_sha_ok=55`, `errors=0`) |
+| 45-degree bend audit | Degree-two bends `175` → `104` → `19` protected, using 85–95° |
+| Deterministic repo gate (`make check`) | `exit 0` (`manifest_sha_ok=93`, `errors=0`) |
 
 ## Simulation and signal integrity
 
@@ -62,17 +63,17 @@ Simulation results are estimates under stated material, component, port and mesh
 
 ## Current PCB package
 
-Folder: [Phase 5.6 frozen export](hardware/output/pcb1-phase5.6-20270102/)
+Folder: [Phase 5.6 audited export](hardware/output/pcb1-phase5.6-audit-20270102/)
 
-- [Gerber ZIP](hardware/output/pcb1-phase5.6-20270102/Gerber_PCB1.zip) — four-layer PCB and drills.
-- [Top SMT BOM](hardware/output/pcb1-phase5.6-20270102/bom_jlc_smt_only.csv) · [Full JLC BOM](hardware/output/pcb1-phase5.6-20270102/bom_jlc.csv) · [Manual BOM](hardware/output/pcb1-phase5.6-20270102/manual-bom.csv).
-- [SMT CPL](hardware/output/pcb1-phase5.6-20270102/smt-cpl.csv) · [Full CPL](hardware/output/pcb1-phase5.6-20270102/cpl.csv).
-- [Schematic netlist](hardware/output/pcb1-phase5.6-20270102/schematic.asc) · [PCB netlist](hardware/output/pcb1-phase5.6-20270102/pcb.asc) · [SHA-256 manifest](hardware/output/pcb1-phase5.6-20270102/manifest.json).
+- [Gerber ZIP](hardware/output/pcb1-phase5.6-audit-20270102/Gerber_PCB1.zip) — four-layer PCB and drills.
+- [Top SMT BOM](hardware/output/pcb1-phase5.6-audit-20270102/bom_jlc_smt_only.csv) · [Full JLC BOM](hardware/output/pcb1-phase5.6-audit-20270102/bom_jlc.csv) · [Manual BOM](hardware/output/pcb1-phase5.6-audit-20270102/manual-bom.csv).
+- [SMT CPL](hardware/output/pcb1-phase5.6-audit-20270102/smt-cpl.csv) · [Full CPL](hardware/output/pcb1-phase5.6-audit-20270102/cpl.csv).
+- [Schematic netlist](hardware/output/pcb1-phase5.6-audit-20270102/schematic.asc) · [PCB netlist](hardware/output/pcb1-phase5.6-audit-20270102/pcb.asc) · [SHA-256 manifest](hardware/output/pcb1-phase5.6-audit-20270102/manifest.json).
 
 To run the deterministic gate:
 
 ```sh
-make check EXPORT_DIR=hardware/output/pcb1-phase5.6-20270102
+make check EXPORT_DIR=hardware/output/pcb1-phase5.6-audit-20270102
 ```
 
 ## Release gates and roadmap
@@ -85,5 +86,5 @@ make check EXPORT_DIR=hardware/output/pcb1-phase5.6-20270102
 
 ## Documentation and history
 
-- [Phase 5.6 review](hardware/output/pcb1-phase5.6-20270102/REVIEW.md) · [Execution state](STATE.md) · [Interface contract](hardware/interface-contract.json)
+- [Phase 5.6 review](hardware/output/pcb1-phase5.6-audit-20270102/REVIEW.md) · [Execution state](STATE.md) · [Interface contract](hardware/interface-contract.json)
 - [Phase 5.5 specification](docs/2026-12-31-phase55-spec.md) · [Phase 5.5 status](hardware/phase55/STATUS.md) · [Component datasheets](hardware/datasheets/) · [Repository operating rules](AGENTS.md)

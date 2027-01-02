@@ -1,5 +1,12 @@
 # RaceBox DIY Phase 5.6 Execution State
 
+## Independent audit · 2 January 2027
+
+[Current export and audit](hardware/output/pcb1-phase5.6-audit-20270102/REVIEW.md) supersede the following historical records. The native Device mismatch in 3e71089 was corrected on P3 and PCB1. The revised silkscreen clears C16 and neighboring outlines and openings. The LED supply polygon is 0.70 mm wide. Of 104 series bends, 85 were cleared and 19 are protected. Native DRC 0/0, ERC 0/1 (F1 only), 489 matching pins on 93 nets, zero ratlines, 4/4 pours and 93 verified hashes. Owner visual sign-off and fabrication qualification remain open.
+
+## Historical records from 3e71089
+
+
 ## Phase B — R9/R10 Metadata Mirror (PASS) (2027-01-01 23:06:49 UTC)
 - Mirrored R46 metadata (`2.2kΩ`, `UNI-ROYAL(厚声)`, `0402WGF2201TCE`, `C25879`) onto PCB1 `R9` and `R10`, synced via `easyeda_pcb_import_from_schematic`, saved via `Ctrl+S` on `DISPLAY=:99`, cold-reopened.
 - DRC: `0/0` (`passed: True`); ERC: `0 errors / 1 warning` (`ATTRMATCHCODE` F1); Parity: `489/489` pins, `93` nets; Ratlines: `0`; Pours: `4/4 present`.

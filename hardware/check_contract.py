@@ -100,7 +100,7 @@ def parse_excellon_mm(txt: str):
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--contract", default="hardware/interface-contract.json")
-    ap.add_argument("--export-dir", default="hardware/output/pcb1-phase5.5-tuned-20261231")
+    ap.add_argument("--export-dir", help="Defaults to the selected contract source")
     ap.add_argument("--tol-mm", type=float, default=0.15)
     ap.add_argument("--strict-enclosure", action="store_true",
                     help="Also fail if enclosure_envelope contains TBD/PARKED fields.")
@@ -112,6 +112,7 @@ def main() -> int:
 
     board = contract["board"]
     dnp = set(board["dnp_refs"])
+    args.export_dir = args.export_dir or contract["source"]
     root = Path(args.export_dir)
     if "sense_nets" in contract:
         pins52 = pads(root / "pcb.asc")
@@ -129,6 +130,68 @@ def main() -> int:
             required.update({"bottom.png", "stock.csv", "pair.json", "smt-cpl.csv", "drc.json"})
             if any(n.startswith(("B_NEG", "DW01_", "FS_MID", "CELL_SNS_")) for n in pins52.values()):
                 errors.append("RETIRED_PROTECTION_NET")
+        if contract.get("phase") == "5.6":
+            required.update({"cpl-native.csv", "Component.json", "bom-native.csv",
+                             "erc-detail.json", "ratlines.json", "pour-links.json",
+                             "interface-contract.json", "Line.json", "Fill.json"})
+            def read_json(name):
+                return json.loads((root / (name + ".json")).read_text())
+
+            if read_json("interface-contract") != contract:
+                errors.append("BUNDLED_CONTRACT_MISMATCH")
+            if (len(pins52), len(set(pins52.values()))) != (489, 93):
+                errors.append("PIN_OR_NET_COUNT_MISMATCH")
+            drc, erc = read_json("drc"), read_json("erc")
+            if (drc["error_count"], drc["warning_count"], drc["passed"]) != (0, 0, True):
+                errors.append("NATIVE_DRC_FAILURE")
+            details = read_json("erc-detail")
+            if ((erc["error_count"], erc["warning_count"]) != (0, 1)
+                    or len(details) != 1 or details[0]["rule"] != "ATTRMATCHCODE"
+                    or [p["name"].split("(")[0] for p in details[0]["primitives"]] != ["F1"]):
+                errors.append("UNEXPECTED_NATIVE_ERC")
+            if read_json("ratlines")["result"]["total"]:
+                errors.append("OPEN_RATLINES")
+            pours = read_json("pour-links")["pours"]
+            if (len(pours) != 4 or {p["layer"] for p in pours if p["net"] == "GND"
+                                    and p["copperLinkStatus"] == "present"} != {1, 2, 15, 16}):
+                errors.append("INCOMPLETE_GND_POURS")
+            if len(read_json("Fill")) != contract["phase56"]["polygons_before_after"][-1]:
+                errors.append("FILL_COUNT_MISMATCH")
+            row_spec = contract["phase56"]
+            if (row_spec["led_row_x_mm"] != [62, 69, 76, 83, 90]
+                    or row_spec["led_pitch_mm"] != 7 or row_spec["led_row_y_mm"] != 63.27
+                    or row_spec["led_rotation_deg"] != 270):
+                errors.append("LED_ROW_CONTRACT_MISMATCH")
+            pull = contract["phase55"]["I2C_pullups"]
+            components = {r["Designator"]: r for r in read_json("Component")}
+            for ref in ("R9", "R10", "R46"):
+                comp = components[ref]
+                if (comp["Component"]["uuid"] != components["R46"]["Component"]["uuid"]
+                        or comp["Component"]["uuid"]["name"] != pull["mpn"]
+                        or comp["ManufacturerId"] != pull["mpn"]
+                        or comp["SupplierId"] != pull["lcsc"]):
+                    errors.append(f"PCB_DEVICE_MISMATCH {ref}")
+            for name in ("cpl-native.csv", "cpl.csv", "smt-cpl.csv"):
+                with (root / name).open(encoding="utf-8-sig", newline="") as stream:
+                    placements = {r["Designator"]: r for r in csv.DictReader(stream)}
+                for index, target in enumerate(row_spec["led_row_x_mm"], 1):
+                    ref = f"LED{index}"
+                    led = placements.get(ref)
+                    if (not led or parse_mm(led["Mid X"]) != target
+                            or parse_mm(led["Mid Y"]) != row_spec["led_row_y_mm"]
+                            or float(led["Rotation"]) % 360 != row_spec["led_rotation_deg"]):
+                        errors.append(f"LED_PLACEMENT_MISMATCH {name} {ref}")
+                for ref in ("R9", "R10", "R46"):
+                    row = placements.get(ref, {})
+                    if (row.get("Device") != pull["mpn"] or row.get("Value") != "2.2kΩ"
+                            or row.get("Comment") != "2.2kΩ"):
+                        errors.append(f"CPL_DEVICE_MISMATCH {name} {ref}")
+            with (root / "bom-native.csv").open(encoding="utf-8-sig", newline="") as stream:
+                group = [r for r in csv.DictReader(stream)
+                         if set(r["reference"].split(", ")) == {"R9", "R10", "R46"}]
+            if (len(group) != 1 or group[0]["quantity"] != "3" or group[0]["value"] != "2.2kΩ"
+                    or group[0]["mpn"] != pull["mpn"] or group[0]["lcsc"] != pull["lcsc"]):
+                errors.append("NATIVE_PULLUP_BOM_MISMATCH")
         manifest_files = json.loads((root / "manifest.json").read_text())["files"]
         if not required.issubset(manifest_files):
             errors.append("INCOMPLETE_MANIFEST")

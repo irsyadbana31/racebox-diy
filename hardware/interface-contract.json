@@ -3,7 +3,7 @@
   "project": "RaceBox DIY MyChron6",
   "phase": "5.6",
   "frozen_date": "2027-01-02",
-  "source": "hardware/output/pcb1-phase5.6-20270102",
+  "source": "hardware/output/pcb1-phase5.6-audit-20270102",
   "board": {
     "width_mm": 132.0,
     "height_mm": 68.0,
@@ -367,7 +367,7 @@
     "mounting_style": "PARKED",
     "max_component_height_top_mm": "TBD"
   },
-  "status": "Phase 5.6 frozen (LED row 62/69/76/83/90 mm, C16 label fixed, power polygons & 45-degree chamfer pass, R9/R10 PCB1 metadata synced). Fabrication on hold pending owner sign-off, POFV, stencil and bench qualification. No order placed.",
+  "status": "Phase 5.6 audited revision pending owner visual sign-off. Fabrication remains on hold for POFV, stencil and bench qualification.",
   "bench_tests": [
     "Antenna bias startup/load-release peaks",
     "BT1 selected cell cold loaded voltage, retention, reverse current and high-temperature qualification",
@@ -463,7 +463,7 @@
   },
   "battery_requirement": "J5 BH-21700-B1BJ001, standard 70 mm unprotected flat-top 21700 only. No DW01A.",
   "phase55": {
-    "provenance": "Phase 5.5 limits from owner, 2027-01-01. Geometry and BOM measured from cold-reopened export in source. The raw PCB CPL retains the prior R9/R10 metadata. Assembly CPL uses the reopened schematic values. tuned_tuning_results retains the 2026-12-31 baseline, including resistance estimates.",
+    "provenance": "Limits from owner. Both native device bindings and assembly files use C25879 for R9 and R10. Geometry measured from the Phase 5.6 audit export. tuned_tuning_results retains the 2026-12-31 estimates.",
     "pilot_units": 5,
     "spec": "docs/2026-12-31-phase55-spec.md",
     "F1": {
@@ -655,7 +655,7 @@
     "led_pitch_mm": 7.0,
     "led_rotation_deg": 270,
     "c16_designator_mm": [
-      112.95,
+      112.76,
       34.45
     ],
     "c16_gto_gts_overlaps": 0,
@@ -664,17 +664,6 @@
       31
     ],
     "pours_present": "4/4",
-    "bends_90_deg2_before": 175,
-    "bends_90_deg2_after": 104,
-    "bends_90_chamfered": 71,
-    "bends_90_protected_net": 11,
-    "bends_90_protected_f1_u6": 5,
-    "bends_90_pad_stub_lt05": 15,
-    "bends_90_on_pad_via": 65,
-    "t_junctions_90_before_after": [
-      169,
-      165
-    ],
     "native_drc": [
       0,
       0
@@ -684,6 +673,43 @@
       1
     ],
     "unique_smt_parts": 57,
-    "smt_placements": 146
+    "smt_placements": 146,
+    "c16_gto_gts_min_mm": 0.43094,
+    "c16_outline_min_mm": 0.17693,
+    "led_bus_fill_width_mm": 0.7,
+    "bend_audit": {
+      "basis": "Measured. Series compare Phase 5.5 I2C, 3e71089, and current export. Same-net same-layer endpoints on 0.005 mm grid. 85 to 95 degrees inclusive. Branch pairs separate. Segment tolerance 0.5 degrees.",
+      "segments": [
+        1775,
+        1843,
+        1955
+      ],
+      "off_axis": [
+        39,
+        39,
+        1
+      ],
+      "degree_two": [
+        175,
+        104,
+        19
+      ],
+      "junction_pairs": [
+        169,
+        165,
+        172
+      ],
+      "short_axis_pad_entries": [
+        69,
+        74,
+        76
+      ],
+      "protected_remaining": {
+        "usb": 11,
+        "gnss_launch_and_bias": 6,
+        "u6_ep": 2
+      },
+      "inventory": "after-bends.csv"
+    }
   }
 }

@@ -1,0 +1,12 @@
+Files with different normalized content ['Gerber_TopLayer.GTL', 'Gerber_BottomLayer.GBL', 'Gerber_TopSilkscreenLayer.GTO', 'Gerber_TopSolderMaskLayer.GTS', 'Gerber_TopPasteMaskLayer.GTP', 'Gerber_InnerLayer2.G2']
+USB_DM 13 unchanged
+USB_DP 17 unchanged
+GNSS_RF_ANT 7 unchanged
+GNSS_RF_AC 3 unchanged
+GNSS_RF_IN 4 unchanged
+All pads and vias match. Only R9/R10 device bindings and one 5V_LCD fill changed among components and fills.
+Matching schematic and PCB Device R9 0402WGF2201TCE
+Matching schematic and PCB Device R10 0402WGF2201TCE
+Matching schematic and PCB Device R46 0402WGF2201TCE
+Mask/paste XOR area GTS 0.0
+Mask/paste XOR area GTP 0.0
