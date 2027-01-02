@@ -3,7 +3,7 @@
   "project": "RaceBox DIY MyChron6",
   "phase": "5.6",
   "frozen_date": "2027-01-02",
-  "source": "hardware/output/pcb1-phase5.6-audit-20270102",
+  "source": "hardware/output/pcb1-phase5.6-stitch-20270102",
   "board": {
     "width_mm": 132.0,
     "height_mm": 68.0,
@@ -367,7 +367,7 @@
     "mounting_style": "PARKED",
     "max_component_height_top_mm": "TBD"
   },
-  "status": "Phase 5.6 audited revision pending owner visual sign-off. Fabrication remains on hold for POFV, stencil and bench qualification.",
+  "status": "Phase 5.6 with GND stitching pending owner visual sign-off. Fabrication remains on hold for POFV, stencil and bench qualification.",
   "bench_tests": [
     "Antenna bias startup/load-release peaks",
     "BT1 selected cell cold loaded voltage, retention, reverse current and high-temperature qualification",
@@ -463,7 +463,7 @@
   },
   "battery_requirement": "J5 BH-21700-B1BJ001, standard 70 mm unprotected flat-top 21700 only. No DW01A.",
   "phase55": {
-    "provenance": "Limits from owner. Both native device bindings and assembly files use C25879 for R9 and R10. Geometry measured from the Phase 5.6 audit export. tuned_tuning_results retains the 2026-12-31 estimates.",
+    "provenance": "Limits from owner. Both native device bindings and assembly files use C25879 for R9 and R10. Geometry rechecked against the Phase 5.6 stitching export. tuned_tuning_results retains the 2026-12-31 estimates.",
     "pilot_units": 5,
     "spec": "docs/2026-12-31-phase55-spec.md",
     "F1": {
@@ -643,6 +643,25 @@
     }
   },
   "phase56": {
+    "ground_stitching": {
+      "basis": "Rectangular GND grid and dimensions from owner. Centered on the envelope. Counts measured after cold reopen against cf80cc2. Clearance excludes the connecting GND pours.",
+      "net": "GND",
+      "pattern": "rectangular",
+      "pitch_mm": 2.54,
+      "copper_mm": 0.6,
+      "drill_mm": 0.3,
+      "clearance_mm": 0.2,
+      "origin_mm": [1.23, 0.98],
+      "columns": 52,
+      "rows": 27,
+      "placed": 532,
+      "skipped": 872,
+      "total_vias": 917,
+      "gnd_vias": 663,
+      "minimum_measured_clearance_mm": 0.204219,
+      "minimum_edge_clearance_mm": 0.467994,
+      "contact_layers": ["GTL", "G1", "G2", "GBL"]
+    },
     "date": "2027-01-02",
     "led_row_x_mm": [
       62.0,

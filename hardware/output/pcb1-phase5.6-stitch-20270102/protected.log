@@ -1,0 +1,18 @@
+Changed normalized export members ['Gerber_TopLayer.GTL', 'Gerber_BottomLayer.GBL', 'Gerber_InnerLayer1.G1', 'Gerber_InnerLayer2.G2', 'Gerber_DrillDrawingLayer.GDD', 'Drill_PTH_Through.DRL', 'Drill_PTH_Through_Via.DRL']
+Unchanged Component
+Unchanged Pad
+Unchanged Line
+Unchanged Fill
+Unchanged Region
+Unchanged Pour
+Unchanged Polyline
+Unchanged Attribute
+Unchanged String
+Unchanged rules
+Unchanged netrules
+Unchanged pair
+Original vias 385 new GND 532 total GND 663
+GTL artwork unchanged for tracks, pads, fills and existing vias
+G1 artwork unchanged for tracks, pads, fills and existing vias
+G2 artwork unchanged for tracks, pads, fills and existing vias
+GBL artwork unchanged for tracks, pads, fills and existing vias

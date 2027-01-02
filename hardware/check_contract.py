@@ -97,6 +97,61 @@ def parse_excellon_mm(txt: str):
     return holes
 
 
+def check_stitching(root, spec, drills, archive, layer_map, errors):
+    """Match the plan to native GND vias, Excellon holes and EasyEDA 4.5 flashes."""
+    def xy(row):
+        return float(row["x_mm"]), float(row["y_mm"])
+
+    with (root / "grid.csv").open(newline="") as stream:
+        grid = list(csv.DictReader(stream))
+    x0, y0 = spec["origin_mm"]
+    pitch = spec["pitch_mm"]
+    lattice = {(round(x0 + i*pitch, 5), round(y0 + j*pitch, 5))
+               for i in range(spec["columns"]) for j in range(spec["rows"])}
+    placed = {xy(r) for r in grid if r["result"] == "placed"}
+    if ({xy(r) for r in grid} != lattice or len(grid) != len(lattice)
+            or len(placed) != spec["placed"] or len(grid)-len(placed) != spec["skipped"]):
+        errors.append("STITCH_GRID_MISMATCH")
+    gaps = ("edge_mm", "mechanical/region", "antenna", "GNSS", "F1", "USB",
+            "track", "solid fill", "existing via", "pad")
+    if any(r["conflicts"] or r["no_pour"]
+           or any(not float(r[k]) >= spec["clearance_mm"] for k in gaps)
+           for r in grid if xy(r) in placed):
+        errors.append("STITCH_CLEARANCE")
+    native = json.loads((root / "Via.json").read_text())
+    ground = [v for v in native if v["Net"] == spec["net"]]
+    through = {(round(v["X"] * .0254, 5), round(v["Y"] * .0254, 5))
+               for v in ground if v["ViaType"] == 0}
+    if (len(native) != spec["total_vias"] or len(ground) != spec["gnd_vias"]
+            or not placed <= through):
+        errors.append("STITCH_NATIVE_MISMATCH")
+    if (len(drills) != spec["total_vias"]
+            or not placed <= {(x, y) for d, x, y in drills if d == spec["drill_mm"]}):
+        errors.append("STITCH_DRILL_MISMATCH")
+    with (root / "contacts.csv").open(newline="") as stream:
+        contacts = list(csv.DictReader(stream))
+    if (len(contacts) != len(placed) or {xy(r) for r in contacts} != placed
+            or set(spec["contact_layers"]) != set(layer_map)
+            or any(not float(r[layer + "_mm2"]) > 0 for r in contacts for layer in layer_map)):
+        errors.append("STITCH_POUR_CONTACT")
+    for layer, member in layer_map.items():
+        data = archive.read(member).decode()
+        circles = dict(re.findall(r"%ADD(\d+)C,([0-9.]+)\*%", data))
+        flashes = set()
+        aperture = None
+        section = data.partition("G04 Via Start*")[2].partition("G04 Via End*")[0]
+        for line in section.splitlines():
+            select = re.fullmatch(r"(?:G54)?D(\d+)\*", line)
+            if select:
+                aperture = float(circles.get(select[1], 0))
+            hit = re.search(r"X(\d+)Y(\d+)D03\*", line)
+            if hit and aperture == spec["copper_mm"]:
+                flashes.add((int(hit[1])/100000, int(hit[2])/100000))
+        if not placed <= flashes:
+            errors.append(f"STITCH_COPPER_MISMATCH {layer}")
+    print(f"[stitching] grid={len(grid)} placed={len(placed)} drills={len(drills)}")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--contract", default="hardware/interface-contract.json")
@@ -134,6 +189,10 @@ def main() -> int:
             required.update({"cpl-native.csv", "Component.json", "bom-native.csv",
                              "erc-detail.json", "ratlines.json", "pour-links.json",
                              "interface-contract.json", "Line.json", "Fill.json"})
+            if "ground_stitching" in contract["phase56"]:
+                required.update({"Via.json", "grid.csv", "contacts.csv", "top-grid.png",
+                                 "bottom-grid.png", "antenna-after.csv", "refill.json"})
+
             def read_json(name):
                 return json.loads((root / (name + ".json")).read_text())
 
@@ -482,6 +541,9 @@ def main() -> int:
                         errors.append("PROBE_NET_PARTITION_MISMATCH")
                     print(f"[netlist] pins={len(pins52)} nets={len(groups)}")
                 vias = parse_excellon_mm(z.read("Drill_PTH_Through_Via.DRL").decode("utf-8", errors="replace"))
+                stitch = contract.get("phase56", {}).get("ground_stitching")
+                if stitch:
+                    check_stitching(root, stitch, vias, z, layer_map, errors)
                 mil = 0.0254
                 ep_allow = {"U2_25", "U6_15"}
                 vip_bad = []

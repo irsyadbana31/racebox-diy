@@ -1,8 +1,12 @@
 # RaceBox DIY Phase 5.6 Execution State
 
+## GND stitching · 2 January 2027
+
+[Current review and exports](hardware/output/pcb1-phase5.6-stitch-20270102/REVIEW.md) supersede the audit at `cf80cc2`. Measured after Ctrl+S and cold reopen, 532 new 0.60/0.30 mm GND vias on a 2.54 mm rectangular grid bring the total to 917. All four pours contact every new via. Components, original vias, traces, keepouts and the 31 power fills are unchanged. DRC 0/0, ERC 0/1 (F1 only), 489 matching pins on 93 nets, zero ratlines, 4/4 pours and 89 verified hashes. Owner visual sign-off and fabrication qualification remain open.
+
 ## Independent audit · 2 January 2027
 
-[Current export and audit](hardware/output/pcb1-phase5.6-audit-20270102/REVIEW.md) supersede the following historical records. The native Device mismatch in 3e71089 was corrected on P3 and PCB1. The revised silkscreen clears C16 and neighboring outlines and openings. The LED supply polygon is 0.70 mm wide. Of 104 series bends, 85 were cleared and 19 are protected. Native DRC 0/0, ERC 0/1 (F1 only), 489 matching pins on 93 nets, zero ratlines, 4/4 pours and 93 verified hashes. Owner visual sign-off and fabrication qualification remain open.
+[Earlier export and audit](hardware/output/pcb1-phase5.6-audit-20270102/REVIEW.md) supersede the following historical records. The native Device mismatch in 3e71089 was corrected on P3 and PCB1. The revised silkscreen clears C16 and neighboring outlines and openings. The LED supply polygon is 0.70 mm wide. Of 104 series bends, 85 were cleared and 19 are protected. Native DRC 0/0, ERC 0/1 (F1 only), 489 matching pins on 93 nets, zero ratlines, 4/4 pours and 93 verified hashes. Owner visual sign-off and fabrication qualification remain open.
 
 ## Historical records from 3e71089
 
