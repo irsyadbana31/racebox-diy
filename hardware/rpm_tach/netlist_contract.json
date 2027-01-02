@@ -1,11 +1,11 @@
 {
-  "schema_version": "1.0",
-  "project": "RaceBox DIY External RPM Tachometer Pod",
-  "revision": "1.0-draft",
-  "reference": "TheAngryRaven/DovesDataLogger/TACHOMETER/good_schematic.PDF (Wang v1.0)",
+  "schema_version": "2.0",
+  "project": "RaceBox DIY External RPM Tachometer Pod (Full Galvanic Isolation)",
+  "revision": "2.0-customer-spec",
+  "reference": "TheAngryRaven/DovesDataLogger/TACHOMETER/good_schematic.PDF (Wang v1.0) + 1.5kV isolation upgrade",
   "target_host": {
     "repo": "irsyadbana31/racebox-diy",
-    "phase": "5.6 (c3cac6f)",
+    "phase": "5.6 (55dad18)",
     "connector": "J4",
     "mpn": "SM04B-SRSS-TB(LF)(SN)",
     "lcsc": "C160404",
@@ -18,21 +18,24 @@
   },
   "board_guidelines": {
     "layers": 2,
-    "target_size_mm": [36.0, 14.0],
+    "target_size_mm": [42.0, 18.0],
     "thickness_mm": 1.6,
     "finish": "HASL",
     "assembly": "Economic PCBA, Top SMT",
-    "ground_split": {
-      "domains": ["GND", "GND_MCU"],
-      "single_bridge": "FB2 (BLM18KG221SH1D)",
-      "min_gap_mm": 1.0
+    "isolation_barrier": {
+      "rating_kV": 1.5,
+      "min_gap_mm": 2.5,
+      "isolated_domains": [["GND_ISO", "VDD_ISO"], ["GND_MCU", "VDD_3V3_MCU"]],
+      "crossing_components": ["U2", "U3"],
+      "copper_crossing_allowed": false
     },
     "ant_pad_keepout": {
       "pad_size_mm": [10.0, 10.0],
       "bottom_layer_copper_allowed": false,
       "keepout_margin_mm": 2.0
     },
-    "hv_input_clearance_mm": 1.0
+    "hv_input_clearance_mm": 1.0,
+    "potting": "Epoxy / PU electronic potting inside mini housing (IP67)"
   },
   "timing": {
     "rc_tau_ms": 0.51,
@@ -44,52 +47,72 @@
   "components": [
     {"ref": "J1", "value": "ANT_PAD", "package": "CUSTOM_10x10mm", "pins": {"1": "SENSE_IN"}},
     {"ref": "R4", "value": "100k", "package": "0805", "pins": {"1": "SENSE_IN", "2": "Q1_BASE"}},
-    {"ref": "R5", "value": "1.6M", "package": "0805", "pins": {"1": "Q1_BASE", "2": "GND"}},
+    {"ref": "R5", "value": "1.6M", "package": "0805", "pins": {"1": "Q1_BASE", "2": "GND_ISO"}},
     {
       "ref": "D1",
       "value": "BAV99",
       "package": "SOT-23-3",
       "note": "Standard SOT-23 BAV99: pin1=A1, pin2=K2, pin3=common(K1+A2). Verify symbol before layout!",
-      "pins": {"1": "GND", "2": "NC", "3": "Q1_BASE"}
+      "pins": {"1": "GND_ISO", "2": "NC", "3": "Q1_BASE"}
     },
-    {"ref": "Q1", "value": "MMBT3904", "package": "SOT-23-3", "pins": {"1": "Q1_BASE", "2": "GND", "3": "PULSE_IN"}},
-    {"ref": "R1", "value": "10R", "package": "0603", "pins": {"1": "VDD_3V3", "2": "FILT_3V3"}},
-    {"ref": "C1", "value": "0.1uF", "package": "0603", "pins": {"1": "FILT_3V3", "2": "GND"}},
-    {"ref": "R2", "value": "510k", "package": "0603", "pins": {"1": "FILT_3V3", "2": "PULSE_IN"}},
-    {"ref": "C2", "value": "1nF", "package": "0603", "pins": {"1": "PULSE_IN", "2": "GND"}},
+    {"ref": "Q1", "value": "MMBT3904", "package": "SOT-23-3", "pins": {"1": "Q1_BASE", "2": "GND_ISO", "3": "PULSE_IN"}},
+    {"ref": "R1", "value": "10R", "package": "0603", "pins": {"1": "VDD_ISO", "2": "FILT_ISO"}},
+    {"ref": "C1", "value": "0.1uF", "package": "0603", "pins": {"1": "FILT_ISO", "2": "GND_ISO"}},
+    {"ref": "R2", "value": "510k", "package": "0603", "pins": {"1": "FILT_ISO", "2": "PULSE_IN"}},
+    {"ref": "C2", "value": "1nF", "package": "0603", "pins": {"1": "PULSE_IN", "2": "GND_ISO"}},
     {
       "ref": "U1",
       "value": "SN74LVC1G14DBVR",
       "package": "SOT-23-5",
-      "pins": {"1": "NC", "2": "PULSE_IN", "3": "GND", "4": "PULSE_RPM_O", "5": "VDD_3V3"}
+      "pins": {"1": "NC", "2": "PULSE_IN", "3": "GND_ISO", "4": "PULSE_RPM_ISO", "5": "VDD_ISO"}
     },
-    {"ref": "C4", "value": "0.1uF", "package": "0603", "pins": {"1": "VDD_3V3", "2": "GND"}},
-    {"ref": "R3", "value": "10R", "package": "0603", "pins": {"1": "PULSE_RPM_O", "2": "PULSE_RPM"}},
-    {"ref": "C3", "value": "0.1uF", "package": "0603", "pins": {"1": "PULSE_RPM", "2": "GND"}},
-    {"ref": "FB1", "value": "BLM18KG221SH1D", "package": "0603", "pins": {"1": "VDD_3V3", "2": "VDD_3V3_MCU"}},
-    {"ref": "FB2", "value": "BLM18KG221SH1D", "package": "0603", "pins": {"1": "GND", "2": "GND_MCU"}},
-    {"ref": "C5", "value": "10uF", "package": "0805", "pins": {"1": "VDD_3V3", "2": "GND"}},
-    {"ref": "C6", "value": "0.1uF", "package": "0603", "pins": {"1": "VDD_3V3", "2": "GND"}},
-    {"ref": "C7", "value": "0.1uF", "package": "0603", "pins": {"1": "VDD_3V3_MCU", "2": "GND_MCU"}},
+    {"ref": "C4", "value": "0.1uF", "package": "0603", "pins": {"1": "VDD_ISO", "2": "GND_ISO"}},
+    {"ref": "R6", "value": "220R", "package": "0805", "note": "~15mA preload for B0303XT-1WR3 regulation", "pins": {"1": "VDD_ISO", "2": "GND_ISO"}},
+    {"ref": "C5", "value": "10uF", "package": "0805", "pins": {"1": "VDD_ISO", "2": "GND_ISO"}},
+    {"ref": "C6", "value": "0.1uF", "package": "0603", "pins": {"1": "VDD_ISO", "2": "GND_ISO"}},
+    {
+      "ref": "U2",
+      "value": "B0303XT-1WR3",
+      "package": "SMD-4_B0303XT",
+      "note": "MORNSUN B0303XT-1WR3: 1=GND_IN, 2=VIN, 4=0V_OUT, 5=+VO_OUT. Verify footprint vs datasheet!",
+      "pins": {"1": "GND_MCU", "2": "VDD_DCDC_IN", "4": "GND_ISO", "5": "VDD_ISO"}
+    },
+    {"ref": "FB1", "value": "BLM18KG221SH1D", "package": "0603", "pins": {"1": "VDD_3V3_MCU", "2": "VDD_DCDC_IN"}},
+    {"ref": "C7", "value": "4.7uF", "package": "0805", "pins": {"1": "VDD_DCDC_IN", "2": "GND_MCU"}},
+    {"ref": "C8", "value": "0.1uF", "package": "0603", "pins": {"1": "VDD_DCDC_IN", "2": "GND_MCU"}},
+    {
+      "ref": "U3",
+      "value": "CA-IS3720LS",
+      "package": "SOIC-8_NARROW",
+      "note": "Alt drop-in: NSI8220 / ISO7720 (unidirectional 2/0, default output low/high check datasheet)",
+      "pins": {"1": "VDD_ISO", "2": "PULSE_RPM_ISO", "3": "GND_ISO", "4": "GND_ISO", "5": "GND_MCU", "6": "NC", "7": "PULSE_RPM_RAW", "8": "VDD_3V3_MCU"}
+    },
+    {"ref": "C9", "value": "0.1uF", "package": "0603", "pins": {"1": "VDD_3V3_MCU", "2": "GND_MCU"}},
+    {"ref": "R3", "value": "33R", "package": "0603", "pins": {"1": "PULSE_RPM_RAW", "2": "PULSE_RPM"}},
+    {"ref": "C3", "value": "1nF", "package": "0603", "pins": {"1": "PULSE_RPM", "2": "GND_MCU"}},
+    {"ref": "D2", "value": "PESD3V3S1BA", "package": "SOD-323", "pins": {"1": "GND_MCU", "2": "PULSE_RPM"}},
     {"ref": "J2", "value": "SM04B-SRSS-TB", "package": "SH1.0-4P", "pins": {"1": "VDD_3V3_MCU", "2": "GND_MCU", "3": "PULSE_RPM", "4": "NC"}},
     {"ref": "J3", "value": "TH_PAD_3P", "package": "HDR-2.54-3P", "dnp": true, "pins": {"1": "GND_MCU", "2": "PULSE_RPM", "3": "VDD_3V3_MCU"}}
   ],
   "test_points": [
-    {"id": "TP_VDD3V3", "net": "VDD_3V3"},
+    {"id": "TP_VDD_ISO", "net": "VDD_ISO"},
     {"id": "TP_PULSE_IN", "net": "PULSE_IN"},
     {"id": "TP_PULSE_RPM", "net": "PULSE_RPM"},
-    {"id": "TP_GND", "net": "GND"}
+    {"id": "TP_GND_ISO", "net": "GND_ISO"},
+    {"id": "TP_GND_MCU", "net": "GND_MCU"}
   ],
   "nets": {
     "SENSE_IN": ["J1.1", "R4.1"],
     "Q1_BASE": ["R4.2", "R5.1", "D1.3", "Q1.1"],
-    "FILT_3V3": ["R1.2", "C1.1", "R2.1"],
+    "FILT_ISO": ["R1.2", "C1.1", "R2.1"],
     "PULSE_IN": ["Q1.3", "R2.2", "C2.1", "U1.2"],
-    "PULSE_RPM_O": ["U1.4", "R3.1"],
-    "PULSE_RPM": ["R3.2", "C3.1", "J2.3", "J3.2"],
-    "VDD_3V3": ["R1.1", "U1.5", "C4.1", "C5.1", "C6.1", "FB1.1"],
-    "VDD_3V3_MCU": ["FB1.2", "C7.1", "J2.1", "J3.3"],
-    "GND": ["R5.2", "D1.1", "Q1.2", "C1.2", "C2.2", "U1.3", "C4.2", "C3.2", "C5.2", "C6.2", "FB2.1"],
-    "GND_MCU": ["FB2.2", "C7.2", "J2.2", "J3.1"]
+    "PULSE_RPM_ISO": ["U1.4", "U3.2"],
+    "PULSE_RPM_RAW": ["U3.7", "R3.1"],
+    "PULSE_RPM": ["R3.2", "C3.1", "D2.2", "J2.3", "J3.2"],
+    "VDD_ISO": ["R1.1", "U1.5", "C4.1", "R6.1", "C5.1", "C6.1", "U2.5", "U3.1"],
+    "GND_ISO": ["R5.2", "D1.1", "Q1.2", "C1.2", "C2.2", "U1.3", "C4.2", "R6.2", "C5.2", "C6.2", "U2.4", "U3.3", "U3.4"],
+    "VDD_DCDC_IN": ["FB1.2", "C7.1", "C8.1", "U2.2"],
+    "VDD_3V3_MCU": ["FB1.1", "U3.8", "C9.1", "J2.1", "J3.3"],
+    "GND_MCU": ["U2.1", "C7.2", "C8.2", "U3.5", "C9.2", "C3.2", "D2.1", "J2.2", "J3.1"]
   }
 }

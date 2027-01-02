@@ -1,51 +1,55 @@
-* RaceBox External Capacitive Ignition Tachometer Pod v1.0
-* Reference: DovesDataLogger good_schematic.PDF (Wang v1.0)
-* Behavioral ngspice verification at 15,000 RPM (4.0 ms period) with damped coil ringing
+* RaceBox External Capacitive Ignition Tachometer Pod v2.0 (Full 1.5kV Isolation)
+* Reference front-end: DovesDataLogger good_schematic.PDF (Wang v1.0)
+* Behavioral ngspice check: 15,000 RPM (4.0 ms period) + damped ringing + +/-15V ground bounce
 * Run: ngspice -b rpm_tach_sim.cir
 
-.title RaceBox RPM Pod v1.0 — 15000 RPM + Ringing Blanking Check
+.title RaceBox RPM Pod v2.0 — Full Isolated 15000 RPM + +/-15V Ground Bounce
 
-* Host RaceBox J4 supply (3V3_SYS nominal = 3.45 V)
+* Host RaceBox J4 supply (3V3_SYS nominal = 3.45 V, host ground = 0)
 Vhost vdd_mcu 0 3.45
+Rfb1 vdd_mcu vdd_dcdc_in 0.05
+Lfb1 vdd_mcu vdd_dcdc_in 220n
+C7 vdd_dcdc_in 0 4.7u
+C8 vdd_dcdc_in 0 0.1u
+C9 vdd_mcu 0 0.1u
 
-* Simplified ferrite bead model (BLM18KG221SH1D: ~0.05R DC + 220nH/220R HF damping)
-Rfb1 vdd_mcu vdd_3v3 0.05
-Lfb1 vdd_mcu vdd_3v3 220n
-Rfb2 gnd_s 0 0.05
-Lfb2 gnd_s 0 220n
+* Stress: +/-15 V engine-side ground bounce relative to RaceBox host ground
+Vbounce gnd_iso 0 SIN(0 15 1000)
 
-* Decoupling (sensor domain & MCU domain)
-C5 vdd_3v3 gnd_s 10u
-C6 vdd_3v3 gnd_s 0.1u
-C4 vdd_3v3 gnd_s 0.1u
-C7 vdd_mcu 0 0.1u
+* Behavioral isolated DC-DC (U2 B0303XT-1WR3: regulates ~3.40 V across gnd_iso with R6 preload)
+Biso vdd_iso gnd_iso V = 3.40
+R6 vdd_iso gnd_iso 220
+C5 vdd_iso gnd_iso 10u
+C6 vdd_iso gnd_iso 0.1u
+C4 vdd_iso gnd_iso 0.1u
 
 * Simulated spark-plug HV wire ringing (2 kV pk, 50 kHz ring, 4.0 ms = 15,000 RPM)
-* Two bursts shown: t=0.5ms and t=4.5ms
-Bspark hv_wire 0 V = (time > 0.5m && time < 1.0m) ? 2000*exp(-(time-0.5m)/80u)*sin(2*3.14159*50k*(time-0.5m)) : ((time > 4.5m && time < 5.0m) ? 2000*exp(-(time-4.5m)/80u)*sin(2*3.14159*50k*(time-4.5m)) : 0)
+Bspark hv_wire gnd_iso V = (time > 0.5m && time < 1.0m) ? 2000*exp(-(time-0.5m)/80u)*sin(2*3.14159*50k*(time-0.5m)) : ((time > 4.5m && time < 5.0m) ? 2000*exp(-(time-4.5m)/80u)*sin(2*3.14159*50k*(time-4.5m)) : 0)
 
 * Non-contact capacitive pickup coupling (ANT_PAD ~ 2 pF illustrative)
 Cpick hv_wire sense_in 2p
 
-* Input protection & NPN pulse shaping
+* Input protection & NPN pulse shaping (all referenced to gnd_iso)
 R4 sense_in q1_base 100k
-R5 q1_base gnd_s 1.6Meg
-D1 gnd_s q1_base D_CLAMP
-Q1 pulse_in q1_base gnd_s Q_3904
+R5 q1_base gnd_iso 1.6Meg
+D1 gnd_iso q1_base D_CLAMP
+Q1 pulse_in q1_base gnd_iso Q_3904
 
-* R1/C1 supply filter + R2/C2 blanking (T = 0.51 ms)
-R1 vdd_3v3 filt_3v3 10
-C1 filt_3v3 gnd_s 0.1u
-R2 filt_3v3 pulse_in 510k
-C2 pulse_in gnd_s 1n
+* R1/C1 filter + R2/C2 blanking (T = 0.51 ms)
+R1 vdd_iso filt_iso 10
+C1 filt_iso gnd_iso 0.1u
+R2 filt_iso pulse_in 510k
+C2 pulse_in gnd_iso 1n
 
-* Behavioral SN74LVC1G14 Schmitt trigger inverter (VT+ ~ 0.56*VCC, VT- ~ 0.36*VCC)
-* Simple hysteresis state via latch behavioral model
-Bschmitt pulse_rpm_o gnd_s V = (v(pulse_in, gnd_s) < 0.36*v(vdd_3v3, gnd_s)) ? v(vdd_3v3, gnd_s) : ((v(pulse_in, gnd_s) > 0.56*v(vdd_3v3, gnd_s)) ? 0 : 0.5*v(vdd_3v3, gnd_s))
+* Behavioral SN74LVC1G14 Schmitt inverter (sensor domain)
+Bschmitt pulse_rpm_iso gnd_iso V = (v(pulse_in, gnd_iso) < 0.36*v(vdd_iso, gnd_iso)) ? v(vdd_iso, gnd_iso) : ((v(pulse_in, gnd_iso) > 0.56*v(vdd_iso, gnd_iso)) ? 0 : 0)
 
-* Output EMI filter & RaceBox J4.3 load (R5 220R + ESP32 input ~5 pF)
-R3 pulse_rpm_o pulse_rpm 10
-C3 pulse_rpm gnd_s 0.1u
+* Behavioral digital isolator (U3 CA-IS3720LS / NSI8220 / ISO7720) — rejects +/-15V gnd_iso bounce!
+Bisol pulse_rpm_raw 0 V = (v(pulse_rpm_iso, gnd_iso) > 0.5*v(vdd_iso, gnd_iso)) ? v(vdd_mcu, 0) : 0
+
+* Host-side output EMI filter & RaceBox J4.3 load (R5 220R + ESP32 input ~5 pF)
+R3 pulse_rpm_raw pulse_rpm 33
+C3 pulse_rpm 0 1n
 Rhost pulse_rpm ext_io1_mcu 220
 Chost ext_io1_mcu 0 5p
 
@@ -55,6 +59,6 @@ Chost ext_io1_mcu 0 5p
 .tran 2u 8m
 .control
 run
-echo "Simulation complete: check pulse_in and pulse_rpm for 2 clean pulses (0.5ms & 4.5ms)"
+echo "Simulation complete: verify ext_io1_mcu stays clean 0..3.45V with 2 pulses despite +/-15V gnd_iso bounce"
 .endc
 .end
