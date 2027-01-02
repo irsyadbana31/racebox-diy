@@ -1,0 +1,60 @@
+* RaceBox External Capacitive Ignition Tachometer Pod v1.0
+* Reference: DovesDataLogger good_schematic.PDF (Wang v1.0)
+* Behavioral ngspice verification at 15,000 RPM (4.0 ms period) with damped coil ringing
+* Run: ngspice -b rpm_tach_sim.cir
+
+.title RaceBox RPM Pod v1.0 — 15000 RPM + Ringing Blanking Check
+
+* Host RaceBox J4 supply (3V3_SYS nominal = 3.45 V)
+Vhost vdd_mcu 0 3.45
+
+* Simplified ferrite bead model (BLM18KG221SH1D: ~0.05R DC + 220nH/220R HF damping)
+Rfb1 vdd_mcu vdd_3v3 0.05
+Lfb1 vdd_mcu vdd_3v3 220n
+Rfb2 gnd_s 0 0.05
+Lfb2 gnd_s 0 220n
+
+* Decoupling (sensor domain & MCU domain)
+C5 vdd_3v3 gnd_s 10u
+C6 vdd_3v3 gnd_s 0.1u
+C4 vdd_3v3 gnd_s 0.1u
+C7 vdd_mcu 0 0.1u
+
+* Simulated spark-plug HV wire ringing (2 kV pk, 50 kHz ring, 4.0 ms = 15,000 RPM)
+* Two bursts shown: t=0.5ms and t=4.5ms
+Bspark hv_wire 0 V = (time > 0.5m && time < 1.0m) ? 2000*exp(-(time-0.5m)/80u)*sin(2*3.14159*50k*(time-0.5m)) : ((time > 4.5m && time < 5.0m) ? 2000*exp(-(time-4.5m)/80u)*sin(2*3.14159*50k*(time-4.5m)) : 0)
+
+* Non-contact capacitive pickup coupling (ANT_PAD ~ 2 pF illustrative)
+Cpick hv_wire sense_in 2p
+
+* Input protection & NPN pulse shaping
+R4 sense_in q1_base 100k
+R5 q1_base gnd_s 1.6Meg
+D1 gnd_s q1_base D_CLAMP
+Q1 pulse_in q1_base gnd_s Q_3904
+
+* R1/C1 supply filter + R2/C2 blanking (T = 0.51 ms)
+R1 vdd_3v3 filt_3v3 10
+C1 filt_3v3 gnd_s 0.1u
+R2 filt_3v3 pulse_in 510k
+C2 pulse_in gnd_s 1n
+
+* Behavioral SN74LVC1G14 Schmitt trigger inverter (VT+ ~ 0.56*VCC, VT- ~ 0.36*VCC)
+* Simple hysteresis state via latch behavioral model
+Bschmitt pulse_rpm_o gnd_s V = (v(pulse_in, gnd_s) < 0.36*v(vdd_3v3, gnd_s)) ? v(vdd_3v3, gnd_s) : ((v(pulse_in, gnd_s) > 0.56*v(vdd_3v3, gnd_s)) ? 0 : 0.5*v(vdd_3v3, gnd_s))
+
+* Output EMI filter & RaceBox J4.3 load (R5 220R + ESP32 input ~5 pF)
+R3 pulse_rpm_o pulse_rpm 10
+C3 pulse_rpm gnd_s 0.1u
+Rhost pulse_rpm ext_io1_mcu 220
+Chost ext_io1_mcu 0 5p
+
+.model D_CLAMP D(Is=2.5n Rs=0.5 N=1.75 BV=75)
+.model Q_3904 NPN(Is=6.7f Bf=200 Vaf=74 Cje=4.5p Cjc=3.5p)
+
+.tran 2u 8m
+.control
+run
+echo "Simulation complete: check pulse_in and pulse_rpm for 2 clean pulses (0.5ms & 4.5ms)"
+.endc
+.end
