@@ -66,10 +66,10 @@
 ## 4. Transparent Pre-Order Checklist (JLCPCB)
 
 - Upload **`Gerber_PCB1_2026-12-26.zip` + `bom_jlc_smt_only.csv` + `cpl_jlc.csv`**.
-- Board specs: **4-layer, `JLC04161H-3313`, `100.00 × 100.00 mm`, 1-sided Top SMT**, **POFV (epoxy-filled & capped via-in-pad)** for thermal EP arrays `U2_25` (5×) & `U6_15` (3×).
+- Historical Phase 4.3 board specs, superseded by Phase 5.6: **4-layer, `JLC04161H-3313`, `100.00 × 100.00 mm`, 1-sided Top SMT**, **POFV (epoxy-filled & capped via-in-pad)** for thermal EP arrays `U2_25` (5×) & `U6_15` (3×).
 - Confirm the **`6` DNP parts (`BT1, J2, J5, J6, TP1, U1`)** remain unpopulated (`bom_jlc_smt_only.csv` already excludes them; `cpl_jlc.csv` lists them for reference).
 - **Silkscreen overhang (benign, clipped by JLCPCB):** `GTO` has `J2` SMA barrel outline up to `Y = 109.39 mm`; `GBO` has `U1` outline up to `Y = 100.89 mm`.
 - **RF CPWG (`0.145 mm`):** `49.80 Ω` from `G36` polygon vertex (`0.3582 mm` gap) / **`48.61 Ω` (`-2.8%`)** accounting for EasyEDA's `0.2032 mm` pour boundary stroke (`0.2566 mm` copper edge gap) — estimate based on `JLC04161H-3313` nominal `H=0.0994 mm, Dk=4.1, T=0.035 mm`.
 - **Vias & min trace:** `379` vias include `115× 0.203 mm` (8 mil) vias — check JLCPCB 4-layer surcharge tier at checkout. Min trace width is `0.1143 mm` (4.5 mil, within JLCPCB 4-layer standard `≥ 0.09 mm`).
 - **Live ERC & live LCSC stock:** Live schematic ERC across all 6 sheets reports **`0` error, `6` warnings (`1× ATTRMATCHCODE` per sheet)** — no netlist or fabrication impact. Schematic text & title blocks were synced to Phase 4.3 (`AO3401A`, `SK6812mini-012`, `Version = Phase 4.3`) without modifying PCB1. Re-verify live LCSC stock on JLCPCB checkout page before paying.
-- **POFV + ENIG & PCBA Tier:** Keep **POFV (Epoxy Filled & Capped)** for thermal EP arrays `U2_25` (5× vias, 2A charger) and `U6_15` (3× vias, buck-boost). Even though all 6 non-EP SMT via-in-pad defects are eliminated, leaving EP vias unfilled (*Tented*) risks solder wicking during reflow and degrades thermal/ground contact on `U2`/`U6`. Verify final pricing and whether **POFV + ENIG** requires **Standard PCBA** (instead of Economic PCBA) on the JLCPCB 4-layer order form.
+- **Superseded fabrication target.** The owner removed U2/U6 EP vias on 2 January 2027. Use the [current Economic PCBA + HASL checklist](JLCPCB_CHECKOUT_CHECKLIST.md). Thermal requalification is pending.

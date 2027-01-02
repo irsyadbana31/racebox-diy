@@ -213,7 +213,7 @@ Simulation #1 is **100% COMPLETE** on `b95bad1` using datasheet-calibrated model
 ### 8.3 Still Pending (After Dot VM Finishes Simulation #2)
 1. **Dot VM redo of Simulation #2:** Full-resolution conformal-mask + air `openEMS` runs for RF (`J2 → U4.11`, `1.0–2.5 GHz`) and USB (`DP`/`DM`, `Z_diff`, `SDD11/SDD21/SCD21`), plus decision on whether any RF/USB copper edit is needed.
 2. **Batched EasyEDA update:** Apply mandatory **`R24 = 22 kΩ`** (`0402`, e.g. `C25768`) BOM/schematic fix (plus any RF/USB tweak Dot identifies), cold-reopen, re-export, and run `make check`.
-3. **Fabrication holds before JLCPCB order:** `U8` (`C919459`) pilot allocation (`canPresaleNumber = 0` in `stock.csv`), POFV confirmation (`U2`/`U6`), `F1` stencil review, owner visual sign-off, and physical bench qualification gates.
+3. **Fabrication holds before JLCPCB order:** `U8` (`C919459`) pilot allocation (`canPresaleNumber = 0` in `stock.csv`), thermal requalification of the via-free U2/U6 lands for Economic PCBA + HASL, `F1` stencil review, owner visual sign-off, and physical bench qualification gates.
 
 ---
 

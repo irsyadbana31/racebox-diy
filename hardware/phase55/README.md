@@ -6,7 +6,7 @@ Estimated USD per board from Phase 5.4 prices with owner F1 and U8 prices and on
 
     28.0096 - 0.1953 + 0.0867 - 0.2945 + 0.3731 + 0.0176 = 27.9972
 
-At ten extra C7472904 devices × 0.0263, estimate 28.2602 per board or 141.3010 for five. Excludes manual parts, PCB, POFV, assembly, minimums, loss, tax and delivery. Refresh against released placements.
+At ten extra C7472904 devices × 0.0263, estimate 28.2602 per board or 141.3010 for five. Excludes manual parts, PCB, assembly, minimums, loss, tax and delivery. Refresh against released placements.
 
 ## Superseding review
 

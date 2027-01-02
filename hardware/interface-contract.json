@@ -3,7 +3,7 @@
   "project": "RaceBox DIY MyChron6",
   "phase": "5.6",
   "frozen_date": "2027-01-02",
-  "source": "hardware/output/pcb1-phase5.6-stitch-20270102",
+  "source": "hardware/output/pcb1-phase5.6-hasl-20270102",
   "board": {
     "width_mm": 132.0,
     "height_mm": 68.0,
@@ -367,13 +367,14 @@
     "mounting_style": "PARKED",
     "max_component_height_top_mm": "TBD"
   },
-  "status": "Phase 5.6 with GND stitching pending owner visual sign-off. Fabrication remains on hold for POFV, stencil and bench qualification.",
+  "status": "Phase 5.6 Economic PCBA + HASL target pending owner visual sign-off, F1 stencil review and bench qualification including revised U2/U6 heat spreading.",
   "bench_tests": [
     "Antenna bias startup/load-release peaks",
     "BT1 selected cell cold loaded voltage, retention, reverse current and high-temperature qualification",
     "Cell simulator startup, overcharge, cutoff, reversal and USB hot-plug qualification",
     "Cell-contact RT1 thermal response and charger cutoff",
     "Reverse cell with USB isolation using a current-limited simulator",
+    "Verify U2 and U6 temperature rise and ground drop under load without EP vias before release",
     "L1/L2 thermal and saturation qualification",
     "VBUS four-wire resistance and loaded voltage drop",
     "MAX17048 shutdown, residual drain and USB recovery",
@@ -463,7 +464,7 @@
   },
   "battery_requirement": "J5 BH-21700-B1BJ001, standard 70 mm unprotected flat-top 21700 only. No DW01A.",
   "phase55": {
-    "provenance": "Limits from owner. Both native device bindings and assembly files use C25879 for R9 and R10. Geometry rechecked against the Phase 5.6 stitching export. tuned_tuning_results retains the 2026-12-31 estimates.",
+    "provenance": "Limits from owner. Both native device bindings and assembly files use C25879 for R9 and R10. Geometry rechecked against the Phase 5.6 HASL export. tuned_tuning_results retains the 2026-12-31 estimates.",
     "pilot_units": 5,
     "spec": "docs/2026-12-31-phase55-spec.md",
     "F1": {
@@ -507,10 +508,7 @@
     },
     "esd_candidate": "C7472904",
     "global_fiducials": 3,
-    "POFV": [
-      "U2",
-      "U6"
-    ],
+    "POFV": [],
     "esd_placed": {
       "lcsc": "C461221",
       "refs": [
@@ -643,8 +641,21 @@
     }
   },
   "phase56": {
+    "fabrication": {
+      "assembly_target": "Economic PCBA",
+      "finish_target": "HASL",
+      "basis": "Owner decision on 2027-01-02. Remove thermal vias inside both exposed pads. Vendor acceptance and thermal qualification pending.",
+      "ep_vias_removed": {"U2.25": 13, "U6.15": 3},
+      "ep_vias_allowed": 0,
+      "removed_coordinates": "removed.csv",
+      "top_gnd_paths": {
+        "U2.25": "Existing 0.254 mm Top copper via pins 18 and 9 into GND_TOP",
+        "U6.15": "Existing 0.254 mm Top copper west and east into GND_TOP, plus pin 2 connection"
+      },
+      "thermal_note": "Initial heat spreading through Top copper only. The U2 layout departs from TI guidance for thermal vias. Retain phase55.limits and requalify both ICs under load."
+    },
     "ground_stitching": {
-      "basis": "Rectangular GND grid and dimensions from owner. Centered on the envelope. Counts measured after cold reopen against cf80cc2. Clearance excludes the connecting GND pours.",
+      "basis": "Rectangular GND grid and dimensions from owner. Centered on the envelope. Grid from 2990626, totals measured after EP via removal and cold reopen. Clearance excludes the connecting GND pours.",
       "net": "GND",
       "pattern": "rectangular",
       "pitch_mm": 2.54,
@@ -656,8 +667,8 @@
       "rows": 27,
       "placed": 532,
       "skipped": 872,
-      "total_vias": 917,
-      "gnd_vias": 663,
+      "total_vias": 901,
+      "gnd_vias": 647,
       "minimum_measured_clearance_mm": 0.204219,
       "minimum_edge_clearance_mm": 0.467994,
       "contact_layers": ["GTL", "G1", "G2", "GBL"]

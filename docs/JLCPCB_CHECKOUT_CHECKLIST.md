@@ -1,42 +1,43 @@
-# Checklist Checkout JLCPCB — RaceBox DIY Compact v3 (Phase 4.3)
+# Checklist Checkout JLCPCB — RaceBox Phase 5.6
 
-**Release Bundle:** `hardware/output/pcb1-phase4.3-20261226/`  
-**Board:** `100.00 × 100.00 mm`, 4-Layer (`JLC04161H-3313`), 1-Sided Top SMT (`131` SMT Top + `6` DNP)  
-**Gate Status:** Native DRC `0/0` · Live ERC `0 error / 6 warning (ATTRMATCHCODE)` · Cold Reopen PASS · `0` non-EP SMT via-in-pad · `make check` exit `0`
+**Produksi ditahan sampai tinjauan visual pemilik, pemeriksaan stencil, alokasi U8 dan uji termal selesai.**
 
----
+[Berkas dan hasil pemeriksaan](../hardware/output/pcb1-phase5.6-hasl-20270102/REVIEW.md) · [Kontrak](../hardware/interface-contract.json)
 
-## 1. Upload File Bundle
-- [ ] **Gerber:** `Gerber_PCB1_2026-12-26.zip` (`428,478 B`, 18 entries, SHA-256: `5f33aa5259c9381dcb36eeff010aa114162f06cc4b33a0200c3eae23a24a72a0`)
-- [ ] **BOM:** `bom_jlc_smt_only.csv` (`56` baris unik / `131` part SMT Top: `18` Basic + `38` Extended; `6` DNP sudah difilter)
-- [ ] **CPL:** `cpl_jlc.csv` (`137` baris, Layer `Top`/`Bottom`, `0` OOB)
+Hasil setelah buka ulang dari EasyEDA menunjukkan DRC 0/0, ERC 0 kesalahan dan 1 peringatan F1, serta 0 via pada pad SMT.
 
-## 2. Parameter Fabrikasi PCB
-- [ ] **Layers:** `4 Layers` · **Dimensions:** `100.00 × 100.00 mm` (cek notch antena atas `19.2 × 5.6 mm` di Gerber preview)
-- [ ] **PCB Thickness:** `1.6 mm` · **Impedance Control:** `Yes` · **Stackup:** **`JLC04161H-3313`** (CPWG 50 Ω `GNSS_RF_IN` `0.145 mm` & `USB_DP/DM`)
-- [ ] **Copper Weight:** `1 oz` Outer / `0.5 oz` Inner
-- [ ] **Via Covering:** **Epoxy Filled & Capped (POFV / Via-in-Pad) — WAJIB DISARANKAN** untuk thermal EP array `U2_25` (`5×` vias, charger 2A) dan `U6_15` (`3×` vias, buck-boost). **Jangan asal turun ke Tented:** meski `0` non-EP SMT via-in-pad, via EP yang tidak diisi tetap berisiko menyedot solder saat reflow dan mengurangi sambungan termal/ground `U2`/`U6`. Cek total biaya & tipe PCBA (Economic vs Standard) di form JLCPCB saat memilih **POFV + ENIG**.
-- [ ] **Surface Finish:** **ENIG** (disarankan untuk QFN `0.5 mm` `U2/U5/U6`, `SOD-962` `D7`, dan castellated `U1`) · **Remove Order Number:** `Yes`
-- [ ] **Vias:** `379` vias (termasuk `115× 0.203 mm` / `8 mil` — cek tier biaya via 4-layer saat checkout)
+## 1. Verifikasi berkas
 
-## 3. Parameter PCBA (1-Sided Top SMT)
-- [ ] **PCBA Type:** `Economic PCBA`
-- [ ] **Assembly Side:** **`Top Side` ONLY** (`131` SMT di Top, `0` SMT di Bottom)
-- [ ] **Tooling Holes:** `Added by JLCPCB` · **Confirm Parts Placement:** `Yes`
+- [ ] **Gerber_PCB1.zip** — Cocokkan SHA-256 dengan manifest.json dan periksa keempat lapisan beserta berkas bor.
+- [ ] **bom_jlc_smt_only.csv** — 57 nomor komponen unik untuk 146 penempatan SMT.
+- [ ] **smt-cpl.csv** — 146 posisi di sisi atas. Gunakan cpl.csv hanya sebagai acuan lengkap untuk 157 referensi.
 
-## 4. Verifikasi BOM Matcher & Placement Viewer
-- [ ] Pastikan 3 kode LCSC tersinkron: `C15 = C1546` (Basic), `C17 = C19666` (Basic), `U4 = C49652916` (`NEO-M9N-00B-00`)
-- [ ] Pastikan part utama Phase 4.2/4.3: `Q2/Q3 = C15127` (`AO3401A` Basic), `LED1–5 = C2886570` (`SK6812mini-012`), `D7 = C461221`, `U5 = C22461202`
-- [ ] Cek orientasi Pin 1 & polaritas di JLCPCB 2D/3D Placement Viewer (`U2–U11`, tantalum `C1/C2`, dioda `D1–D8`, `LED1–LED5`)
-- [ ] Abaikan peringatan clip silkscreen tepi (`GTO` barrel `J2` di `Y = 109.39 mm`, `GBO` outline `U1` di `Y = 100.89 mm` — otomatis di-clip JLCPCB)
+## 2. Fabrikasi PCB
 
-## 5. Hand-Solder 6 Part DNP (Setelah Board Tiba)
+- [ ] **Empat lapisan, 132 × 68 mm** — Periksa takikan antena U1 di X 24,5–44,5 dan Y 62,3–68,0 mm dengan radius 1,35 mm.
+- [ ] **Tebal 1,6 mm dan stackup JLC04161H-3313** — Konfirmasi kontrol impedansi untuk GNSS dan USB serta ketersediaan stackup pada layanan Economic.
+- [ ] **Tembaga luar 1 oz dan dalam 0,5 oz** — Konfirmasi dengan pabrik sebelum produksi.
+- [ ] **901 via, termasuk 532 via grid GND** — Pemilik menghapus 13 via pada U2 dan 3 pada U6. Kedua pad termal bebas via. POFV tidak diperlukan.
+- [ ] **Target HASL** — Konfirmasi jenis HASL, warna hijau, dan opsi penghapusan nomor pesanan. Nama footprint TP2 masih memuat ENIG.
 
-| Ref | Komponen | LCSC | Sisi | Posisi (mm) | Rotasi | Catatan |
-|---|---|---|---|---:|---:|---|
-| **`U1`** | `ESP32-S3-WROOM-1-N16R8` | `C2913202` | Bottom (`B`) | `(23.00, 84.50)` | `180°` | Hand-solder castellated; antena pas di notch |
-| **`J5`** | `BH-21700-B1BJ001` | `C20606791` | Bottom (`B`) | `(51.50, 44.00)` | `0°` | Holder 21700; cek polaritas `BAT_RAW` / `B_NEG` |
-| **`BT1`** | `CR1220-A1` | `C48601334` | Bottom (`B`) | `(68.50, 68.00)` | `0°` | Coin cell backup `NEO-M9N` |
-| **`J2`** | `KH-SMA-KE8-G` | `C530661` | Top (`T`) | `(88.00, 97.20)` | `0°` | SMA-J antena aktif `QUESCAN QU1712B` |
-| **`J6`** | `HDR-TH_14P-P2.54-V-F-2` | `C54803364` | Top (`T`) | `(3.00, 52.17)` | `270°` | Header female 14-pin `MSP3520` 3.5" SPI TFT |
-| **`TP1`** | `5017` (Test Point) | `C9900015874` | Top (`T`) | `(93.50, 56.69)` | `0°` | Opsional; pad `GPS_SAFEBOOT_N` terbuka (`0.52 mm` dari `U4.1`) |
+## 3. Perakitan SMT
+
+- [ ] **Economic PCBA, SMT hanya di sisi atas** — Verifikasi kompatibilitas seluruh BOM dan persetujuan pabrik untuk konfigurasi ini.
+- [ ] **Periksa stencil F1, U2 dan U6** — Periksa tiga fidusial dan posisi lubang perkakas bersama pabrik.
+
+## 4. Pemeriksaan komponen
+
+- [ ] **Periksa BOM dan alokasi U8** — R9, R10 dan R46 menggunakan C25879, 2,2 kΩ. Konfirmasi ketersediaan U8 C919459.
+- [ ] **Periksa D7 dan D10–D19** — C461221, sebanyak 11 komponen. Periksa U4 C49652916 dan U5 C22461202.
+- [ ] **Periksa orientasi dan polaritas** — Periksa pin 1 IC, C1/C2, dioda dan LED1–LED5 pada penampil penempatan.
+- [ ] **Uji termal U2 dan U6 sebelum rilis** — Panas menyebar dahulu melalui tembaga atas. U2 terhubung ke GND lewat pin 18 dan 9, U6 ke barat dan timur. ICHG standar 1,0 A, maksimum 1,5 A hanya di ruangan sejuk. Pengisian 2,0 A dilarang.
+
+## 5. Pemasangan manual
+
+- [ ] **U1 · ESP32-S3-WROOM-1-N16R8** — Bawah, (34,5 / 52,5) mm, 180°. Periksa posisi antena terhadap takikan.
+- [ ] **J5 · BH-21700-B1BJ001** — Bawah, (70 / 26,37) mm, 0°. Periksa polaritas sel.
+- [ ] **BT1 · CR1220-A1** — Bawah, (70 / 52) mm, 0°. Lihat pilihan sel di manual-bom.csv.
+- [ ] **J2 · KH-SMA-KE8-G** — Atas, (112,5 / 65,2) mm, 0°.
+- [ ] **J6 · Header MSP3520** — Atas, (19 / 30,37) mm, 270°.
+- [ ] **TP1 opsional dan TP2** — TP1 di atas, (114,6 / 43,2) mm, 90°. Biarkan pad cadangan TP2 terbuka.
+- [ ] **RT1 · 103AT-2** — Gunakan kabel berisolasi dan penahan tarikan. Rekatkan sensor ke sel di sisi bawah.

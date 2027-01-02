@@ -32,15 +32,15 @@ Measured on 2026-12-31 UTC from EasyEDA project `4208571c8bd9425db59c62cdd44b830
 - **InnerLayer1 (G1 / L15):** **`0`** signal tracks (`checks_extra.log`).
 - **ESP32_ANT_KEEPOUT:** **`0.0 mm²`** copper across all 4 layers (`reference.log` + `check_contract.py`).
 - **GNSS_RF_* CPWG:** **`0.145 mm`** trace width preserved (`checks_extra.log`).
-- **Non-EP SMT via overlaps:** **`0`** (`16` EP overlaps remain strictly on `U2.25` and `U6.15`; fabricator POFV confirmation pending).
+- **Non-EP SMT via overlaps:** **`0`** (`16` EP overlaps remain strictly on `U2.25` and `U6.15`; the owner removed these in the Phase 5.6 Economic PCBA + HASL revision).
 - **Locked decisions preserved:** Pi-pad `R41` 18 ohm, `R42=R43` 300 ohm; `CR1220` stays; `ESP32-S3` Bottom DNP hand-solder; no teardrops; IMU remains `LSM6DSV32XTR` (`C22461202`).
 
 ## Estimates, Sourcing & Remaining Holds
 
 - **DC copper resistance model (`resistance.py`):** 0.05 mm square mesh over measured native traces, fills, pads, and vias assuming 35 um outer foil, 17.5 um inner foil, 20 um barrel plating, 1.4/0.2 mm spans, ideal equipotential pads/rims, and 20 °C / 60 °C copper resistivity (`1.1572x`). Excludes contact, component, etch, and manufacturing tolerances. Physical four-wire `J1 -> U2` VBUS resistance (`< 40 mΩ` including transitions) and loaded thermal verification remain bench gates.
-- **BOM & cost estimate:** Measured `157` design references, `146` Top SMT placements (`57` SMT part numbers); `RT1` (`103AT-2`) is manual hand-fit; `FID1`–`FID3` are optical marks. Estimated **`$28.4295` / board** (`$142.1475` for 5 boards; `$149.8471` pilot including catalog floor and loss) from `stock.csv` snapshot (excludes manual parts, PCB fab, assembly, POFV, setup, shipping, and taxes).
+- **BOM & cost estimate:** Measured `157` design references, `146` Top SMT placements (`57` SMT part numbers); `RT1` (`103AT-2`) is manual hand-fit; `FID1`–`FID3` are optical marks. Estimated **`$28.4295` / board** (`$142.1475` for 5 boards; `$149.8471` pilot including catalog floor and loss) from `stock.csv` snapshot (excludes manual parts, PCB fab, assembly, setup, shipping, and taxes).
 - **Pilot sourcing hold (`U8` `C919459`):** Refreshed `stock.csv` (2026-12-31 12:02 UTC) shows `stock = 1158` but `available_order_qty (canPresaleNumber) = 0` versus estimated pilot need `6`. Confirm allocation / presale before ordering.
-- **Other open holds:** Owner visual sign-off on `top.png`, `bottom.png`, and `canvas.png`; fabricator POFV confirmation on `U2`/`U6` and F1 stencil aperture review; bench qualification tests listed in `hardware/interface-contract.json`.
+- **Other open holds:** Owner visual sign-off on `top.png`, `bottom.png`, and `canvas.png`; thermal requalification of `U2`/`U6` and F1 stencil aperture review; bench qualification tests listed in `hardware/interface-contract.json`.
 
 ## Deterministic Gate
 

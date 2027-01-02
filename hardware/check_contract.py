@@ -189,6 +189,13 @@ def main() -> int:
             required.update({"cpl-native.csv", "Component.json", "bom-native.csv",
                              "erc-detail.json", "ratlines.json", "pour-links.json",
                              "interface-contract.json", "Line.json", "Fill.json"})
+            fab = contract["phase56"].get("fabrication")
+            if fab:
+                required.update({"removed.csv", "ep.log", "U2-EP.png", "U6-EP.png",
+                                 "U2-copper.png", "U6-copper.png", "protected.log"})
+                if (fab["assembly_target"] != "Economic PCBA" or fab["finish_target"] != "HASL"
+                        or fab["ep_vias_allowed"] != 0 or contract["phase55"]["POFV"]):
+                    errors.append("FABRICATION_TARGET_MISMATCH")
             if "ground_stitching" in contract["phase56"]:
                 required.update({"Via.json", "grid.csv", "contacts.csv", "top-grid.png",
                                  "bottom-grid.png", "antenna-after.csv", "refill.json"})
@@ -545,7 +552,19 @@ def main() -> int:
                 if stitch:
                     check_stitching(root, stitch, vias, z, layer_map, errors)
                 mil = 0.0254
-                ep_allow = {"U2_25", "U6_15"}
+                # Older bundles explicitly permitted thermal vias inside these pads.
+                ep_allow = {f"{ref}_{pin}" for ref, pin in (("U2", 25), ("U6", 15))
+                            if ref in contract.get("phase55", {}).get("POFV", ["U2", "U6"])}
+                if contract.get("phase56", {}).get("fabrication"):
+                    ep_allow.clear()
+                    with (root / "removed.csv").open(newline="") as stream:
+                        removed = list(csv.DictReader(stream))
+                    coords = {(float(r["x_mm"]), float(r["y_mm"])) for r in removed}
+                    if (len(coords) != 16 or len(removed) != 16
+                            or sum(r["pad"] == "U2.25" for r in removed) != 13
+                            or sum(r["pad"] == "U6.15" for r in removed) != 3
+                            or coords.intersection((x, y) for _, x, y in vias)):
+                        errors.append("EP_REMOVAL_MISMATCH")
                 vip_bad = []
                 for p in pins:
                     if (p["HOLE_SIZE"] or 0) > 0:
@@ -569,7 +588,7 @@ def main() -> int:
                         if gap < 0.0:
                             vip_bad.append(f"{p['PIN_NAME']}({gap:+.3f}mm)")
                 if vip_bad:
-                    errors.append(f"NON_EP_SMT_VIA_OVERLAP: {sorted(set(vip_bad))}")
+                    errors.append(f"SMT_VIA_OVERLAP: {sorted(set(vip_bad))}")
 
     print(
         f"[contract] export={args.export_dir} cpl={len(cpl_rows)} "
