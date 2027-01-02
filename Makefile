@@ -1,4 +1,4 @@
-EXPORT_DIR ?= hardware/output/pcb1-phase5.6-hasl-20270102
+EXPORT_DIR ?= hardware/output/pcb1-phase5.6-perimeter-20270102
 CONTRACT   ?= hardware/interface-contract.json
 WIDTH_MM   ?= 132.0
 HEIGHT_MM  ?= 68.0

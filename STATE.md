@@ -1,8 +1,12 @@
 # RaceBox DIY Phase 5.6 Execution State
 
+## Perimeter thermal vias · 2 January 2027
+
+[Current review](hardware/output/pcb1-phase5.6-perimeter-20270102/REVIEW.md) supersedes the earlier Top-only thermal strategy. U2 has five perimeter GND vias and U6 has eight. All 914 vias are outside SMT lands. Three GND spreaders supplement 31 power fills. Native DRC 0/0, ERC 0/1 (F1 only), 489 matching pins on 93 nets, zero ratlines and 4/4 pours. Economic PCBA + HASL remains the target. Verify the silicone pad bridge to the rear wall and bench temperatures before release.
+
 ## Economic PCBA + HASL · 2 January 2027
 
-[Current review](hardware/output/pcb1-phase5.6-hasl-20270102/REVIEW.md) supersedes the earlier fabrication instructions. Owner removed thermal vias on U2.25 (13) and U6.15 (3). Top connections remain through U2 pins 18 and 9 and the west and east U6 returns. Measured 901 vias, 647 GND, all 532 grid vias retained, no SMT via overlaps. Native DRC 0/0, ERC 0/1 (F1 only), 489 matching pins on 93 nets, zero ratlines and 4/4 pours. Requalify thermal performance before release. No order placed.
+[Earlier review](hardware/output/pcb1-phase5.6-hasl-20270102/REVIEW.md) supersedes the earlier fabrication instructions. Owner removed thermal vias on U2.25 (13) and U6.15 (3). Top connections remain through U2 pins 18 and 9 and the west and east U6 returns. Measured 901 vias, 647 GND, all 532 grid vias retained, no SMT via overlaps. Native DRC 0/0, ERC 0/1 (F1 only), 489 matching pins on 93 nets, zero ratlines and 4/4 pours. Requalify thermal performance before release. No order placed.
 
 ## GND stitching · 2 January 2027
 

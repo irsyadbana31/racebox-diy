@@ -1,0 +1,9 @@
+drills 914 Counter({0.25: 13})
+GTL flashes 914 Counter({0.5: 13})
+min GND overlap mm2 0.123387 no contact []
+G1 flashes 914 Counter({0.5: 13})
+min GND overlap mm2 0.125541 no contact []
+G2 flashes 914 Counter({0.5: 13})
+min GND overlap mm2 0.106383 no contact []
+GBL flashes 914 Counter({0.5: 13})
+min GND overlap mm2 0.125541 no contact []

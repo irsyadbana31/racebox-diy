@@ -2,7 +2,7 @@
 
 **Produksi ditahan sampai tinjauan visual pemilik, pemeriksaan stencil, alokasi U8 dan uji termal selesai.**
 
-[Berkas dan hasil pemeriksaan](../hardware/output/pcb1-phase5.6-hasl-20270102/REVIEW.md) · [Kontrak](../hardware/interface-contract.json)
+[Berkas dan hasil pemeriksaan](../hardware/output/pcb1-phase5.6-perimeter-20270102/REVIEW.md) · [Kontrak](../hardware/interface-contract.json)
 
 Hasil setelah buka ulang dari EasyEDA menunjukkan DRC 0/0, ERC 0 kesalahan dan 1 peringatan F1, serta 0 via pada pad SMT.
 
@@ -17,7 +17,7 @@ Hasil setelah buka ulang dari EasyEDA menunjukkan DRC 0/0, ERC 0 kesalahan dan 1
 - [ ] **Empat lapisan, 132 × 68 mm** — Periksa takikan antena U1 di X 24,5–44,5 dan Y 62,3–68,0 mm dengan radius 1,35 mm.
 - [ ] **Tebal 1,6 mm dan stackup JLC04161H-3313** — Konfirmasi kontrol impedansi untuk GNSS dan USB serta ketersediaan stackup pada layanan Economic.
 - [ ] **Tembaga luar 1 oz dan dalam 0,5 oz** — Konfirmasi dengan pabrik sebelum produksi.
-- [ ] **901 via, termasuk 532 via grid GND** — Pemilik menghapus 13 via pada U2 dan 3 pada U6. Kedua pad termal bebas via. POFV tidak diperlukan.
+- [ ] **914 via, termasuk 532 via grid GND** — Periksa 5 via di luar pad U2 dan 8 di luar pad U6. Kedua pad termal bebas via. POFV tidak diperlukan.
 - [ ] **Target HASL** — Konfirmasi jenis HASL, warna hijau, dan opsi penghapusan nomor pesanan. Nama footprint TP2 masih memuat ENIG.
 
 ## 3. Perakitan SMT
@@ -30,7 +30,7 @@ Hasil setelah buka ulang dari EasyEDA menunjukkan DRC 0/0, ERC 0 kesalahan dan 1
 - [ ] **Periksa BOM dan alokasi U8** — R9, R10 dan R46 menggunakan C25879, 2,2 kΩ. Konfirmasi ketersediaan U8 C919459.
 - [ ] **Periksa D7 dan D10–D19** — C461221, sebanyak 11 komponen. Periksa U4 C49652916 dan U5 C22461202.
 - [ ] **Periksa orientasi dan polaritas** — Periksa pin 1 IC, C1/C2, dioda dan LED1–LED5 pada penampil penempatan.
-- [ ] **Uji termal U2 dan U6 sebelum rilis** — Panas menyebar dahulu melalui tembaga atas. U2 terhubung ke GND lewat pin 18 dan 9, U6 ke barat dan timur. ICHG standar 1,0 A, maksimum 1,5 A hanya di ruangan sejuk. Pengisian 2,0 A dilarang.
+- [ ] **Uji termal U2 dan U6 sebelum rilis** — Via perimeter terhubung ke empat lapisan GND. Verifikasi kontak dan tekanan pad termal silikon ke dinding belakang serta suhu saat berbeban. ICHG standar 1,0 A, maksimum 1,5 A hanya di ruangan sejuk. Pengisian 2,0 A dilarang.
 
 ## 5. Pemasangan manual
 

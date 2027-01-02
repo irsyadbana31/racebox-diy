@@ -1,9 +1,9 @@
 """
-RaceBox DIY Phase 5.6 (MyChron 6 Compact — c3cac6f, 132x68 mm, R=8 mm)
+RaceBox DIY Phase 5.6 (MyChron 6 Compact — perimeter vias, 132x68 mm, R=8 mm)
 Blender Assembly & Exploded-View Animation Generator (15 s @ 30 fps = 450 frames)
 
 Pembaruan Phase 5.6:
-- Referensi export: hardware/output/pcb1-phase5.6-hasl-20270102/ (top.png; fallback ke audit)
+- Referensi export: hardware/output/pcb1-phase5.6-perimeter-20270102/ (top.png; fallback ke audit)
 - Mendukung import .glb, .gltf, DAN .stl dari SolidCraft maupun OpenSCAD
 - LED1-LED5 seragam di X=62/69/76/83/90 mm (pusat 76.0 mm, lebar slot 34.0 mm)
 - Termasuk Thermal_Pads_U2_U6 (Sim #3B) & cutout antena U1 (X=24.5..44.5, Y=62.3..68.0)
@@ -23,8 +23,10 @@ from mathutils import Vector
 CAD_DIR = Path.home() / "RaceBox_CAD"
 _REPO_ROOT = Path(__file__).resolve().parents[2]
 _CANDIDATE_DIRS = [
+    _REPO_ROOT / "hardware" / "output" / "pcb1-phase5.6-perimeter-20270102",
     _REPO_ROOT / "hardware" / "output" / "pcb1-phase5.6-hasl-20270102",
     _REPO_ROOT / "hardware" / "output" / "pcb1-phase5.6-audit-20270102",
+    Path.home() / "repos" / "racebox-diy" / "hardware" / "output" / "pcb1-phase5.6-perimeter-20270102",
     Path.home() / "repos" / "racebox-diy" / "hardware" / "output" / "pcb1-phase5.6-hasl-20270102",
     Path.home() / "repos" / "racebox-diy" / "hardware" / "output" / "pcb1-phase5.6-audit-20270102",
 ]

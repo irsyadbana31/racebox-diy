@@ -3,7 +3,7 @@
   "project": "RaceBox DIY MyChron6",
   "phase": "5.6",
   "frozen_date": "2027-01-02",
-  "source": "hardware/output/pcb1-phase5.6-hasl-20270102",
+  "source": "hardware/output/pcb1-phase5.6-perimeter-20270102",
   "board": {
     "width_mm": 132.0,
     "height_mm": 68.0,
@@ -464,7 +464,7 @@
   },
   "battery_requirement": "J5 BH-21700-B1BJ001, standard 70 mm unprotected flat-top 21700 only. No DW01A.",
   "phase55": {
-    "provenance": "Limits from owner. Both native device bindings and assembly files use C25879 for R9 and R10. Geometry rechecked against the Phase 5.6 HASL export. tuned_tuning_results retains the 2026-12-31 estimates.",
+    "provenance": "Limits from owner. Both native device bindings and assembly files use C25879 for R9 and R10. Geometry rechecked against the Phase 5.6 perimeter export. tuned_tuning_results retains the 2026-12-31 estimates.",
     "pilot_units": 5,
     "spec": "docs/2026-12-31-phase55-spec.md",
     "F1": {
@@ -644,18 +644,29 @@
     "fabrication": {
       "assembly_target": "Economic PCBA",
       "finish_target": "HASL",
-      "basis": "Owner decision on 2027-01-02. Remove thermal vias inside both exposed pads. Vendor acceptance and thermal qualification pending.",
+      "basis": "Owner decision on 2027-01-02. Retain via-free lands and add perimeter thermal vias and Top GND spreaders. Vendor acceptance and thermal qualification pending.",
       "ep_vias_removed": {"U2.25": 13, "U6.15": 3},
       "ep_vias_allowed": 0,
       "removed_coordinates": "removed.csv",
       "top_gnd_paths": {
-        "U2.25": "Existing 0.254 mm Top copper via pins 18 and 9 into GND_TOP",
-        "U6.15": "Existing 0.254 mm Top copper west and east into GND_TOP, plus pin 2 connection"
+        "U2.25": "Top GND to pins 17/18 north (0.88 mm) and pin 9 east (0.38 mm)",
+        "U6.15": "Top GND west and east (1.44 mm each), plus pin 2 connection"
       },
-      "thermal_note": "Initial heat spreading through Top copper only. The U2 layout departs from TI guidance for thermal vias. Retain phase55.limits and requalify both ICs under load."
+      "perimeter": {
+        "net": "GND",
+        "drill_mm": 0.25,
+        "copper_mm": 0.50,
+        "count": {"U2": 5, "U6": 8},
+        "ground_fills": 3,
+        "locations": "perimeter.csv",
+        "measured_ep_copper_gap_mm": {"U2": [1.63216, 2.59183], "U6": [0.47999, 1.23996]},
+        "courtyard_margin_mm": 0.25,
+        "basis": "Measured after cold reopen. Courtyard is the component body and pad envelope expanded by the selected design margin."
+      },
+      "thermal_note": "Top spreaders feed perimeter vias to all four GND pours. Target electrically insulating silicone thermal pads to the rear wall. Mechanical bridge and compression unverified. U2 differs from TI under-IC guidance. Retain phase55.limits and requalify both ICs under load."
     },
     "ground_stitching": {
-      "basis": "Rectangular GND grid and dimensions from owner. Centered on the envelope. Grid from 2990626, totals measured after EP via removal and cold reopen. Clearance excludes the connecting GND pours.",
+      "basis": "Rectangular GND grid and dimensions from owner. Centered on the envelope. Grid from 2990626, totals measured after perimeter additions and cold reopen. Clearance excludes the connecting GND pours.",
       "net": "GND",
       "pattern": "rectangular",
       "pitch_mm": 2.54,
@@ -667,8 +678,8 @@
       "rows": 27,
       "placed": 532,
       "skipped": 872,
-      "total_vias": 901,
-      "gnd_vias": 647,
+      "total_vias": 914,
+      "gnd_vias": 660,
       "minimum_measured_clearance_mm": 0.204219,
       "minimum_edge_clearance_mm": 0.467994,
       "contact_layers": ["GTL", "G1", "G2", "GBL"]
@@ -690,8 +701,8 @@
     ],
     "c16_gto_gts_overlaps": 0,
     "polygons_before_after": [
-      30,
-      31
+      31,
+      34
     ],
     "pours_present": "4/4",
     "native_drc": [

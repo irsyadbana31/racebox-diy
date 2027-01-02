@@ -1,6 +1,6 @@
 # RaceBox DIY Phase 5.6 — Blueprint Casing & Dokumentasi 3D
 
-> **Basis data terverifikasi:** Commit **`c3cac6f`** di repo `~/repos/racebox-diy` (**Phase 5.6 Economic PCBA + HASL**, `hardware/output/pcb1-phase5.6-hasl-20270102/`).
+> **Basis data terverifikasi:** Revisi via perimeter setelah **`8ccccae`** di repo `~/repos/racebox-diy` (**Phase 5.6 Economic PCBA + HASL**, `hardware/output/pcb1-phase5.6-perimeter-20270102/`).
 > **Dimensi PCB:** **`132.00 × 68.00 × 1.60 mm`**, sudut **`R = 8.00 mm`**, 4-layer `JLC04161H-3313`, SMT 1-sisi Top (**Economic PCBA + HASL, `0` EP vias di `U2`/`U6`** — tanpa POFV!).
 > **Cutout antena `U1`:** **`X = [24.50..44.50]`, `Y = [62.30..68.00] mm`**, fillet sudut dalam **`R = 1.35 mm`**.
 > **Model 3D layar siap import:** [`MSP3520_accurate_20261227.step`](../hardware/mechanical/MSP3520_accurate_20261227.step) (`AP214`, `32 solids`).
@@ -9,7 +9,7 @@
 > - Animasi & render: [`RaceBox_Phase56_Blender_Assembly.py`](../hardware/mechanical/RaceBox_Phase56_Blender_Assembly.py) (Blender)
 
 ### Perubahan Penting dari Blueprint Lama Phase 5.0 → Phase 5.6
-| Item | Phase 5.0 (Lama) | **Phase 5.6 (Final `c3cac6f`)** | Dampak ke Casing |
+| Item | Phase 5.0 (Lama) | **Phase 5.6 (via perimeter)** | Dampak ke Casing |
 |---|---|---|---|
 | **`LED1–LED5` Shift-Light** | `55, 64, 73, 82, 91 mm` (pitch `9 mm`) | **`62, 69, 76, 83, 90 mm`** (`Y = 63.27`, pitch **`7.0 mm`**, pusat **`76.0 mm`**) | Slot diffuser menyempit jadi **`34.0 × 4.6 mm`** + 5 sekat cahaya |
 | **`BZ1` Buzzer (`MLT-5020`)** | `(61.5, 45.7)` | **`(112.0, 14.5) mm`** Top | Lubang ventilasi akustik pindah ke sudut kanan-bawah |
@@ -91,10 +91,14 @@ Konvensi sumbu bersama (dipakai identik di **OpenSCAD**, **SolidCraft**, dan **B
 - **Konfigurasi B — `J6` low-profile `5.5 mm` (mendekati MyChron 6 `36.6 mm`):**
   - `B2B gap = 8.04 mm` (`U4 ↔ SD = +2.64 mm`, tetap bebas bentrok) → menghemat **`3.00 mm`** (**`~39–41.8 mm`**).
 
-### Manajemen Panas (Sesuai Hasil Sim #3B + HASL `c3cac6f` — Tanpa CNC Aluminum Backplate)
-- Karena target **`Economic PCBA + HASL` (`c3cac6f`) menghapus EP vias di `U2` (13) & `U6` (3)** untuk menghindari biaya POFV, **silicone thermal pad (`3–6 W/m·K`, tebal `1.5–2.0 mm`)** di atas **`U2` (`46.5, 10.5`)** dan **`U6` (`66.5, 11.5`)** menjadi **wajib** dan wajib diverifikasi suhu naiknya saat uji beban (*bench test*).
+### Manajemen panas dengan via perimeter dan pad silikon
+
+- Hasil pengukuran Gerber menunjukkan 5 via GND di luar pad U2 dan 8 di luar pad U6. Diameter tembaga 0,50 mm dan bor 0,25 mm. Semua via ini terhubung ke empat lapisan GND. Lebar jalur keluar pad U2 menjadi 0,88 mm ke utara dan 0,38 mm ke timur. Pada U6 lebarnya 1,44 mm ke barat dan timur.
+- Targetkan jalur termal ke dinding belakang melalui pad silikon isolator listrik. Ukuran 10 × 10 × 1,5–2,0 mm dan konduktivitas 3–6 W/m·K masih merupakan target desain. Periksa ruang bebas terhadap komponen sekitar, sel, dudukan baterai, dan pintu servis.
+- **Kontak ke dinding belakang belum terbukti.** Pada model OpenSCAD pad silikon berada di atas PCB (Z +2,4 hingga +3,9 mm). Dudukan di sisi belakang berada di bawah PCB (Z −4,0 hingga −1,8 mm) dan belum tersambung ke dinding bagian dalam (Z −20,4 mm di luar bukaan pintu). Rancang dan ukur penghubung termal serta tekanan kontak sebelum memperhitungkan pendinginan melalui casing. Jangan membebani komponen atau melenturkan PCB.
+- Uji kenaikan suhu kedua IC, penurunan tegangan GND, regulasi termal dan cutoff saat pengisian dan beban konverter bersamaan dalam casing tertutup. Hasil simulasi sebelumnya belum memvalidasi revisi ini.
 - Untuk `U1` (`(34.5, 52.5)` Bottom), aktifkan `CONFIG_SPIRAM_ECC_ENABLE=y` (`85 °C`) dan beri ruang/pad tipis pada **kaleng RF logam saja** (bukan di area antena `Y ≥ 62.3 mm`).
-- **Pengecasan aman di casing tertutup:** `ICHG = 960 mA` (`IINDPM ≤ 1.2 A`) dan cutoff di `TS WARM` (~44.6 °C). `2.0 A` **dilarang**.
+- **Batas ICHG dari pemilik** adalah 1,0 A secara default, maksimum 1,5 A hanya di ruangan sejuk, dan 2,0 A dilarang. Titik uji simulasi casing tertutup tetap 960 mA dengan IINDPM ≤ 1,2 A dan cutoff TS WARM (~44,6 °C).
 
 ### Dudukan Belakang `M8` (Tahan Getaran Gokart)
 - **JANGAN** menanam mur/stud `M8` langsung di `Battery_Door` yang tipis.
@@ -134,7 +138,7 @@ Konvensi sumbu bersama (dipakai identik di **OpenSCAD**, **SolidCraft**, dan **B
 ### B. Blender — `RaceBox_Phase56_Blender_Assembly.py`
 1. Export masing-masing part ke `.stl` (dari OpenSCAD) **atau** `.glb`/`.gltf` (dari SolidCraft) ke folder `~/RaceBox_CAD/` (script otomatis menerima `.glb`, `.gltf`, dan `.stl`!).
 2. Jika folder masih kosong, script otomatis membuat **dummy box skala 1:1 akurat Phase 5.6** lengkap dengan notch `U1` & LED `62–90 mm`.
-3. Tekstur PCB otomatis diambil dari `hardware/output/pcb1-phase5.6-hasl-20270102/top.png` di repo lokal!
+3. Tekstur PCB otomatis diambil dari `hardware/output/pcb1-phase5.6-perimeter-20270102/top.png` di repo lokal!
 4. Jalankan di Blender (`Scripting → Open → Run Script`) atau headless:
    ```bash
    blender --background --python hardware/mechanical/RaceBox_Phase56_Blender_Assembly.py
@@ -145,6 +149,6 @@ Konvensi sumbu bersama (dipakai identik di **OpenSCAD**, **SolidCraft**, dan **B
 
 ## 6. Checklist Sebelum Cetak Full Shell
 - [ ] Ukur pakai **caliper** tinggi riil **`BH-21700-B1BJ001` + sel `21700`** dan **`CR1220-A1`** → sesuaikan `CELL_BAY_DEPTH` di skrip `.scad` & isi `max_component_height_bottom_mm` di `hardware/interface-contract.json`.
-- [ ] Cetak **`PART = "test_fit_jig"`** dulu dan cocokkan dengan PCB `c3cac6f` + layar `MSP3520` begitu PCB tiba.
+- [ ] Cetak **`PART = "test_fit_jig"`** dulu dan cocokkan dengan PCB revisi via perimeter + layar `MSP3520` begitu PCB tiba.
 - [ ] Pastikan `M8` insert/stud **≥ 15 mm jauh dari keepout antena `U1` (`X = 10..58.5, Y ≥ 62.2 mm`)**.
 - [ ] Pastikan kabel **`RT1`** (`103AT-2`) masuk lewat alur NTC dan menempel rapat ke dinding sel `21700` tanpa terjepit `Battery_Door`.

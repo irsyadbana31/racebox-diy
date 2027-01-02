@@ -97,7 +97,7 @@ def parse_excellon_mm(txt: str):
     return holes
 
 
-def check_stitching(root, spec, drills, archive, layer_map, errors):
+def check_stitching(root, spec, drills, archive, layer_map, errors, perimeter=None):
     """Match the plan to native GND vias, Excellon holes and EasyEDA 4.5 flashes."""
     def xy(row):
         return float(row["x_mm"]), float(row["y_mm"])
@@ -134,10 +134,31 @@ def check_stitching(root, spec, drills, archive, layer_map, errors):
             or set(spec["contact_layers"]) != set(layer_map)
             or any(not float(r[layer + "_mm2"]) > 0 for r in contacts for layer in layer_map)):
         errors.append("STITCH_POUR_CONTACT")
+    thermal = set()
+    if perimeter:
+        with (root / "perimeter.csv").open(newline="") as stream:
+            inventory = list(csv.DictReader(stream))
+        thermal = {xy(r) for r in inventory}
+        counts = perimeter["count"]
+        if (len(thermal) != sum(counts.values()) or len(inventory) != len(thermal)
+                or any(sum(r["land"] == pin for r in inventory) != counts[ref]
+                       for ref, pin in (("U2", "U2.25"), ("U6", "U6.15")))
+                or thermal & placed or not thermal <= through
+                or not thermal <= {(x, y) for d, x, y in drills if d == perimeter["drill_mm"]}):
+            errors.append("PERIMETER_VIA_MISMATCH")
+        gaps = ("ep_copper_gap_mm", "pad_gap_mm", "mask_gap_mm", "courtyard_gap_mm")
+        if any(not float(r[k]) > 0 for r in inventory for k in gaps):
+            errors.append("PERIMETER_CLEARANCE")
+        with (root / "perimeter-contacts.csv").open(newline="") as stream:
+            contacts = list(csv.DictReader(stream))
+        if (len(contacts) != len(thermal) or {xy(r) for r in contacts} != thermal
+                or any(not float(r[layer + "_mm2"]) > 0 for r in contacts for layer in layer_map)):
+            errors.append("PERIMETER_POUR_CONTACT")
+        print(f"[perimeter] vias={len(thermal)} contacts={len(contacts)*len(layer_map)}")
     for layer, member in layer_map.items():
         data = archive.read(member).decode()
         circles = dict(re.findall(r"%ADD(\d+)C,([0-9.]+)\*%", data))
-        flashes = set()
+        flashes, perimeter_flashes = set(), set()
         aperture = None
         section = data.partition("G04 Via Start*")[2].partition("G04 Via End*")[0]
         for line in section.splitlines():
@@ -147,6 +168,10 @@ def check_stitching(root, spec, drills, archive, layer_map, errors):
             hit = re.search(r"X(\d+)Y(\d+)D03\*", line)
             if hit and aperture == spec["copper_mm"]:
                 flashes.add((int(hit[1])/100000, int(hit[2])/100000))
+            if hit and perimeter and aperture == perimeter["copper_mm"]:
+                perimeter_flashes.add((int(hit[1])/100000, int(hit[2])/100000))
+        if not thermal <= perimeter_flashes:
+            errors.append(f"PERIMETER_COPPER_MISMATCH {layer}")
         if not placed <= flashes:
             errors.append(f"STITCH_COPPER_MISMATCH {layer}")
     print(f"[stitching] grid={len(grid)} placed={len(placed)} drills={len(drills)}")
@@ -193,6 +218,13 @@ def main() -> int:
             if fab:
                 required.update({"removed.csv", "ep.log", "U2-EP.png", "U6-EP.png",
                                  "U2-copper.png", "U6-copper.png", "protected.log"})
+                if "perimeter" in fab:
+                    required.update({"perimeter.csv", "perimeter-contacts.csv", "ep-before.log",
+                                     "bodies.json", "thermal.json"})
+                    fills = json.loads((root / "Fill.json").read_text())
+                    spreaders = [f for f in fills if f["Net"] == "GND" and f["Layer"] == 1]
+                    if len(spreaders) != fab["perimeter"]["ground_fills"]:
+                        errors.append("THERMAL_FILL_MISMATCH")
                 if (fab["assembly_target"] != "Economic PCBA" or fab["finish_target"] != "HASL"
                         or fab["ep_vias_allowed"] != 0 or contract["phase55"]["POFV"]):
                     errors.append("FABRICATION_TARGET_MISMATCH")
@@ -550,7 +582,8 @@ def main() -> int:
                 vias = parse_excellon_mm(z.read("Drill_PTH_Through_Via.DRL").decode("utf-8", errors="replace"))
                 stitch = contract.get("phase56", {}).get("ground_stitching")
                 if stitch:
-                    check_stitching(root, stitch, vias, z, layer_map, errors)
+                    perimeter = contract["phase56"].get("fabrication", {}).get("perimeter")
+                    check_stitching(root, stitch, vias, z, layer_map, errors, perimeter)
                 mil = 0.0254
                 # Older bundles explicitly permitted thermal vias inside these pads.
                 ep_allow = {f"{ref}_{pin}" for ref, pin in (("U2", 25), ("U6", 15))

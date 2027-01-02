@@ -1,0 +1,12 @@
+TopLayer.GTL 285
+InnerLayer1.G1 273
+InnerLayer2.G2 157
+BottomLayer.GBL 186
+Mapped Counter({'Via': 914, 'Pad': 499}) nets 93
+shared copper {} split nets {}
+completed
+unassigned 1 0 0 []
+unassigned 15 0 0 []
+unassigned 16 0 0 []
+unassigned 2 0 0 []
+All fills single and connected to their designated net 34
